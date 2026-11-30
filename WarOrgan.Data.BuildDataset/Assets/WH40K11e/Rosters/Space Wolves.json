@@ -7265,7 +7265,7 @@
     },
     {
       "Title": "Curse of the Wulfen",
-      "Text": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER model (excluding WULFEN models) or within 12\" of a friendly WOLF PRIEST model, if this unit is not battle-shocked:\n\n- If this unit has INFANTRY, this unit has +1 OC.\n- If this unit has VEHICLE, this unit has +3 OC.\nBestial Forms: For the purposes of transport capacity, each WULFEN model takes up the space of 2 models.\n\nezstandalone.cmd.push(function() {ezstandalone.showAds(116)});"
+      "Text": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER model (excluding WULFEN models) or within 12\" of a friendly WOLF PRIEST model, if this unit is not battle-shocked:\n\n- If this unit has INFANTRY, this unit has +1 OC.\n- If this unit has VEHICLE, this unit has +3 OC.\n\nBestial Forms: For the purposes of transport capacity, each WULFEN model takes up the space of 2 models."
     }
   ]
 }
