@@ -49,6 +49,10 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 - Chaos Knights: 1.5.36 audits army rules, detachments, roster and Leader/Support links (issues 204-208), and adds Chaos Questoris Knight Magaera. Iconoclast Damned allies remain tracked separately (issue 326).
 - Death Guard: 1.5.36 audits army rules, detachments and roster (issues 210-213). Dual-leader behavior and Crucible entries remain unresolved (issues 323, 324).
 - Thousand Sons: 1.5.36 audits army rules, detachments, roster and Leader/Support links (issues 222-226). Cross-option wargear restrictions remain text-only pending confirmation (issue 327).
+- Dark Angels: 1.5.38 audits the chapter roster (issue 124). Shared grenade-launcher limits and all-or-none weapon swaps remain text-only pending confirmation (issue 347).
+- Deathwatch: 1.5.38 audits Black Spear Task Force and the roster (issues 128, 132) and confirms Veteran Recruits (issue 127). Unit exclusions and conditional composition limits remain text-only (issues 348, 349).
+- Space Wolves: 1.5.38 audits Curse of the Wulfen, all detachments and the roster (issues 167-169, 172). Conditional effects, leader links, enhancement eligibility and Headtaker pricing remain open (issues 350-353).
+- Space Marines: 1.5.38 corrects Invader ATV points and adds the Eradicator multi-melta option (issues 338, 339).
 - Blood Angels: 1.5.37 audits detachments (issues 113, 114) and the roster (issue 117) and corrects Legends profiles (issue 329); conditional wargear enforcement awaits confirmation (issue 330).
 - Dark Angels: 1.5.37 audits Wrath of the Rock and Darkflight Pursuit (issues 120, 121). The chapter roster audit remains open (issue 124).
 - Chaos Space Marines, World Eaters and Emperor's Children: 1.5.37 corrects the Chaos Terminators composition (issues 332, 340, 341).

@@ -2,7 +2,15 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.37.0
+## Coverage in 1.5.38.0
+
+- 1.5.38 Dark Angels: roster audited, with Deathwing Command Squad added to Legends, Deathwing Terminator points and Cyclone limits, Ravenwing Black Knights composition and points, Strikemaster loadouts and Watcher selections corrected.
+
+- 1.5.38 Deathwatch: Black Spear Task Force gains the Thief of Secrets weapon and clean stratagem text; roster compositions, points, loadouts, cyclone launcher price and Talonstrike Intercessor statline corrected.
+
+- 1.5.38 Space Wolves: Curse of the Wulfen text cleaned; detachment stratagems and enhancements (A Giant Amongst Giants, Wolf-Touched, Grimnar's Mark, Skjald's Foretelling) corrected; roster points, paid shields, defaults and Hunting Wolf profile corrected.
+
+- 1.5.38 Space Marines: Invader ATV costs 65/130 points with +10 for a third unit and +5 per multi-melta; Eradicator multi-melta option added, 1 per 3 models up to 2.
 
 - 1.5.37 Blood Angels: detachments audited (Prescient Flash costs 25 points, Blazing Icon's unsupported Infantry restriction removed, Wrath of the Doomed cleaned up) and roster audited (Sanguinary Guard pricing, Death Company and captain/Dreadnought loadouts and keywords corrected; three Legends datasheets added, existing Legends profiles corrected against faction pack 1.2).
 
