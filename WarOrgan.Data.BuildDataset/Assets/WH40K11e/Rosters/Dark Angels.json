@@ -677,6 +677,16 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "watcher in the dark"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -719,6 +729,14 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "watcher in the dark",
+            "DisplayName": "Watcher in the Dark",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Watcher in the Dark"
+            ]
           }
         ]
       },
@@ -973,7 +991,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 10,
+                    "Max": 1,
                     "Replaces": [
                       "power fist"
                     ],
@@ -992,11 +1010,21 @@
                     ]
                   },
                   {
-                    "Max": 10,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
                           "terminator honours upgrade"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "watcher in the dark"
                         ]
                       }
                     ]
@@ -1063,7 +1091,8 @@
                           "heavy flamer"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 5
                   }
                 ]
               }
@@ -1075,6 +1104,19 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "cyclone missile launcher - frag",
+            "DisplayName": "Cyclone Missile Launcher - frag",
+            "Cost": 10
+          },
+          {
+            "Key": "watcher in the dark",
+            "DisplayName": "Watcher in the Dark",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Watcher in the Dark"
+            ]
           }
         ]
       },
@@ -1519,7 +1561,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 380
+          "Cost": 190
         },
         {
           "UnitCount": 1,
@@ -1529,7 +1571,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 380
+          "Cost": 190
         },
         {
           "UnitCount": 2,
@@ -1539,7 +1581,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 420
+          "Cost": 230
         },
         {
           "UnitCount": 3,
@@ -3136,8 +3178,8 @@
         "ModelCompositions": [
           {
             "Limit": {
-              "Min": 3,
-              "Max": 6
+              "Min": 1,
+              "Max": 1
             },
             "ModelName": "Ravenwing Huntmaster",
             "StatlineRef": "Ravenwing Black Knight",
@@ -3152,7 +3194,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 6,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -3162,7 +3204,7 @@
                     ]
                   },
                   {
-                    "Max": 6,
+                    "Max": 1,
                     "Replaces": [
                       "plasma talon - standard",
                       "plasma talon - supercharged"
@@ -3174,7 +3216,8 @@
                           "grenade launcher - frag"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 3
                   }
                 ]
               }
@@ -3182,8 +3225,8 @@
           },
           {
             "Limit": {
-              "Min": 3,
-              "Max": 6
+              "Min": 2,
+              "Max": 5
             },
             "ModelName": "Ravenwing Black Knight",
             "StatlineRef": "Ravenwing Black Knight",
@@ -3210,7 +3253,8 @@
                           "grenade launcher - frag"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 3
                   }
                 ]
               }
@@ -3501,13 +3545,18 @@
       "Points": [
         {
           "UnitCount": 1,
-          "ModelCount": 6,
-          "Cost": 170
+          "ModelCount": 3,
+          "Cost": 85
         },
         {
           "UnitCount": 1,
-          "ModelCount": 12,
+          "ModelCount": 6,
           "Cost": 170
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 3,
+          "Cost": 85
         },
         {
           "UnitCount": 2,
@@ -3515,18 +3564,13 @@
           "Cost": 170
         },
         {
-          "UnitCount": 2,
-          "ModelCount": 12,
-          "Cost": 170
+          "UnitCount": 3,
+          "ModelCount": 3,
+          "Cost": 95
         },
         {
           "UnitCount": 3,
           "ModelCount": 6,
-          "Cost": 180
-        },
-        {
-          "UnitCount": 3,
-          "ModelCount": 12,
           "Cost": 180
         }
       ]
@@ -3567,7 +3611,8 @@
                           "grenade launcher - frag"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 3
                   }
                 ]
               }
@@ -3603,7 +3648,8 @@
                           "grenade launcher - frag"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 3
                   }
                 ]
               }
@@ -3639,7 +3685,8 @@
                           "grenade launcher - frag"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 3
                   }
                 ]
               }
