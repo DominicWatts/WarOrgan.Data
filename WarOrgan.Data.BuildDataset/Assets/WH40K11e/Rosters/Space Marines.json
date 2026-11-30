@@ -9133,27 +9133,24 @@
                   "melta rifle hunter:monster/vehicle",
                   "melta rifle"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 0,
-              "Max": 0
-            },
-            "ModelName": "Eradicator with Multi-melta",
-            "StatlineRef": "Eradicator Squad with Melta Rifles",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "multi-melta",
-                  "multi-melta hunter:monster/vehicle",
-                  "ceramite fists",
-                  "bolt pistol"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 2,
+                    "PerXModels": 3,
+                    "Replaces": [
+                      "melta rifle hunter:monster/vehicle",
+                      "melta rifle"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "multi-melta",
+                          "multi-melta hunter:monster/vehicle"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
