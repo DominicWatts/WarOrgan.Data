@@ -13518,32 +13518,32 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 0
+          "Cost": 65
         },
         {
           "UnitCount": 1,
           "ModelCount": 2,
-          "Cost": 0
+          "Cost": 130
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 0
+          "Cost": 65
         },
         {
           "UnitCount": 2,
           "ModelCount": 2,
-          "Cost": 0
+          "Cost": 130
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 10
+          "Cost": 75
         },
         {
           "UnitCount": 3,
           "ModelCount": 2,
-          "Cost": 10
+          "Cost": 140
         }
       ]
     },
