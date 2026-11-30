@@ -6220,9 +6220,9 @@
           "Category": "Saga of the Great Wolf Stratagem",
           "CPCost": 1,
           "Phase": "Fight",
-          "When": "Fight phase, when a friendly <k>Adeptus Astartes Infantry/Mounted</k> unit is <b>selected to fight</b>.",
-          "Target": "That <k>Adeptus Astartes Infantry/Mounted</k> unit.",
-          "Effect": "Your unit’s melee attacks have <k>[Precision]</k>."
+          "When": "Fight phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to fight.",
+          "Target": "That Adeptus Astartes Infantry/Mounted unit.",
+          "Effect": "Your unit’s melee attacks have [Precision]."
         },
         {
           "Name": "Grimnar's Command",
@@ -6230,44 +6230,44 @@
           "CPCost": 1,
           "Phase": "Command",
           "When": "Your Command phase.",
-          "Target": "One friendly <k>Adeptus Astartes</k> unit (excluding <k>Monster/Vehicle</k> units).",
-          "Effect": "Select one <b>combat doctrine</b>. That <b>combat doctrine</b> is active for your unit until the start of your next Command phase."
+          "Target": "One friendly Adeptus Astartes unit (excluding Monster/Vehicle units).",
+          "Effect": "Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase."
         },
         {
           "Name": "Fenrisian Ferocity",
           "Category": "Saga of the Great Wolf Stratagem",
           "CPCost": 1,
           "Phase": "Movement or Charge",
-          "When": "Your Movement/Charge phase, when a friendly <k>Adeptus Astartes Mounted/Walker</k> unit is <b>selected to move</b> or <b>declares a charge</b>.",
-          "Target": "That <k>Adeptus Astartes Mounted/Walker</k> unit.",
-          "Effect": "Your unit has <k>Mobile</k>."
+          "When": "Your Movement/Charge phase, when a friendly Adeptus Astartes Mounted/Walker unit is selected to move or declares a charge.",
+          "Target": "That Adeptus Astartes Mounted/Walker unit.",
+          "Effect": "Your unit has Mobile."
         },
         {
           "Name": "Eye of the Pack",
           "Category": "Saga of the Great Wolf Stratagem",
           "CPCost": 1,
           "Phase": "Shooting or Fight",
-          "When": "Your Shooting phase, or the Fight phase, when a friendly <k>Adeptus Astartes Infantry</k> unit is <b>selected to attack</b>.",
-          "Target": "That <k>Adeptus Astartes Infantry</k> unit.",
-          "Effect": "Your unit’s attacks can re-roll <b>wound rolls</b> of 1 and 2."
+          "When": "Your Shooting phase, or the Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to attack.",
+          "Target": "That Adeptus Astartes Infantry unit.",
+          "Effect": "Your unit’s attacks can re-roll wound rolls of 1 and 2."
         },
         {
           "Name": "Wolf Totems",
           "Category": "Saga of the Great Wolf Stratagem",
           "CPCost": 1,
           "Phase": "Any",
-          "When": "Any phase, when a friendly <k>Adeptus Astartes Infantry/Mounted</k> unit suffers a <b>mortal wound</b>.",
-          "Target": "That <k>Adeptus Astartes Infantry/Mounted</k> unit.",
-          "Effect": "Your unit has <b>Feel No Pain 5+</b> against <b>mortal wounds</b>."
+          "When": "Any phase, when a friendly Adeptus Astartes Infantry/Mounted unit suffers a mortal wound.",
+          "Target": "That Adeptus Astartes Infantry/Mounted unit.",
+          "Effect": "Your unit has Feel No Pain 5+ against mortal wounds."
         },
         {
           "Name": "Battle Instincts",
           "Category": "Saga of the Great Wolf Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly <b>unengaged</b> <k>Adeptus Astartes Infantry/Mounted</k> unit has shot.",
-          "Target": "That <k>Adeptus Astartes Infantry/Mounted</k> unit.",
-          "Effect": "Your unit can make a <b>normal move</b> of up to D3+3”."
+          "When": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Adeptus Astartes Infantry/Mounted unit has shot.",
+          "Target": "That Adeptus Astartes Infantry/Mounted unit.",
+          "Effect": "Your unit can make a normal move of up to D3+3”."
         }
       ],
       "Enhancements": [
@@ -6277,11 +6277,11 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [],
-          "RequiredOneOfKeywords": [
+          "RequiredKeywords": [
             "Terminator",
             "Captain"
           ],
+          "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
         },
@@ -6314,8 +6314,18 @@
           "Description": "Wolf Guard Battle Leader model only. This unit’s melee attacks have [Lance].",
           "Cost": 20,
           "Features": "None",
+          "WeaponStatAdjustments": [
+            {
+              "Value": "Lance",
+              "Type": "Add",
+              "Scope": "Unit",
+              "TargetStatId": "Keywords",
+              "WeaponSetId": "MELEE WEAPONS"
+            }
+          ],
           "RequiredUnitNames": [],
           "RequiredKeywords": [
+            "Wolf Guard",
             "Battle Leader"
           ],
           "RequiredOneOfKeywords": [],
