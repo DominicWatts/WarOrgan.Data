@@ -10582,7 +10582,7 @@
           "Category": "Haloscreed Battleclade Stratagem",
           "CPCost": 1,
           "Phase": "Movement",
-          "When": "Your Movement phase, just after an ADEPTUS MECHANICUS unit from your army is selected to make a Fall Back move.",
+          "When": "Your Movement phase, when a friendly ADEPTUS MECHANICUS unit is selected to make a fall-back move.",
           "Target": "That ADEPTUS MECHANICUS unit.",
           "Effect": "▫ If your unit is a HALO OVERRIDE unit, your unit can re-roll hazard rolls.\n▫ That fall-back move does not prevent your unit from:\n▫ Being eligible to shoot.\n▫ Being eligible to declare a charge."
         },
@@ -10645,7 +10645,10 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [],
-          "RequiredOneOfKeywords": [],
+          "RequiredOneOfKeywords": [
+            "Dominus",
+            "Manipulus"
+          ],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
         }
@@ -10826,6 +10829,19 @@
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
+        },
+        {
+          "Name": "Stealth-screened Cybercanids (Upgrade)",
+          "Description": "SERBERYS RAIDERS unit only. This unit has Lone Operative 15\".",
+          "Cost": 15,
+          "Features": "Upgrade",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Serberys Raiders"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
         }
       ],
       "Effects": []
@@ -10845,7 +10861,7 @@
           "Name": "SCRIPTURAL PROGNOSIS",
           "Category": "Lords of the Forge Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "Shooting or Fight",
           "When": "In your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TECH-PRIEST unit that is within range of an objective.",
           "Target": "That TECH-PRIEST unit.",
           "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
@@ -10885,7 +10901,7 @@
         },
         {
           "Name": "TL-409",
-          "Description": "",
+          "Description": "TECH-PRIEST model only. This model has the following weapon: TL-4ø9 [DEVASTATING WOUNDS, HAZARDOUS] — Range 24\", Attacks 3, BS 2+, Strength 11, AP -2, Damage D3+2.",
           "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -10917,17 +10933,17 @@
           "Name": "ECHOES OF THE CONDUIT WARS",
           "Category": "Luminen Auto-choir Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "Shooting or Fight",
           "When": "Your Shooting phase or the Fight phase, when a friendly ELECTRO-PRIESTS unit is selected to attack.",
           "Target": "That ELECTRO-PRIESTS unit.",
-          "Effect": "Your unit’s attacks that target a unit within range of an objective can: Re-roll hit rolls of 1. Re-roll wound rolls of 1."
+          "Effect": "Your unit’s attacks that target a unit within range of an objective can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1."
         },
         {
           "Name": "CHANT OF ELECTROTRACTION",
           "Category": "Luminen Auto-choir Stratagem",
           "CPCost": 1,
           "Phase": "Movement",
-          "When": "Your Movement phase, when a friendly ELECTRO-PRIESTS unit is selected to make an advance move.",
+          "When": "Your Movement phase, when a friendly ELECTRO-PRIESTS BATTLECLADE unit is selected to make an advance move.",
           "Target": "That ELECTRO-PRIESTS unit.",
           "Effect": "That move does not prevent your unit from being eligible to declare a charge."
         },
