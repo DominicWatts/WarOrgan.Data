@@ -44,11 +44,21 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- Chaos Space Marines and World Eaters: 1.5.39 corrects Forgefiend default weapons and ectoplasma cannon costs (issue 335).
+- Adeptus Custodes: 1.5.39 corrects Anathema Blademastery and Purgation Sweep title casing. Psy-Chaff Volley and Aleya's conditional Feel No Pain remain unresolved (issue 309).
+- Agents of the Imperium: 1.5.39 gives Legends Daemonhosts 40/80-point tiers for one/two models (issue 311).
 - Black Templars: 1.5.36 audits army rules, detachments and roster (issues 104, 105, 108, 109). Execrator cross-option enforcement awaits confirmation (issue 328).
 - Space Marines: 1.5.36 corrects model-count costs for Firestrike Servo-Turrets, Attack Bike Squad and Tarantula Sentry Battery, and sets Land Speeder Storm to 70 points (issue 314).
 - Chaos Knights: 1.5.36 audits army rules, detachments, roster and Leader/Support links (issues 204-208), and adds Chaos Questoris Knight Magaera. Iconoclast Damned allies remain tracked separately (issue 326).
 - Death Guard: 1.5.36 audits army rules, detachments and roster (issues 210-213). Dual-leader behavior and Crucible entries remain unresolved (issues 323, 324).
 - Thousand Sons: 1.5.36 audits army rules, detachments, roster and Leader/Support links (issues 222-226). Cross-option wargear restrictions remain text-only pending confirmation (issue 327).
+- Dark Angels: 1.5.38 audits the chapter roster (issue 124). Shared grenade-launcher limits and all-or-none weapon swaps remain text-only pending confirmation (issue 347).
+- Deathwatch: 1.5.38 audits Black Spear Task Force and the roster (issues 128, 132) and confirms Veteran Recruits (issue 127). Unit exclusions and conditional composition limits remain text-only (issues 348, 349).
+- Space Wolves: 1.5.38 audits Curse of the Wulfen, all detachments and the roster (issues 167-169, 172). Conditional effects, leader links, enhancement eligibility and Headtaker pricing remain open (issues 350-353).
+- Space Marines: 1.5.38 corrects Invader ATV points and adds the Eradicator multi-melta option (issues 338, 339).
+- Blood Angels: 1.5.37 audits detachments (issues 113, 114) and the roster (issue 117) and corrects Legends profiles (issue 329); conditional wargear enforcement awaits confirmation (issue 330).
+- Dark Angels: 1.5.37 audits Wrath of the Rock and Darkflight Pursuit (issues 120, 121). The chapter roster audit remains open (issue 124).
+- Chaos Space Marines, World Eaters and Emperor's Children: 1.5.37 corrects the Chaos Terminators composition (issues 332, 340, 341).
 - Raven Guard, Salamanders, Ultramarines and White Scars: 1.5.35 audits the chapter rosters against current GW data (issues 156, 164, 179, 187). Ultramarines keeps all 16 published unit IDs, split between 8 current and 8 Legends records.
 - T'au Empire: 1.5.35 lets every Crisis model select its own drone loadout and gives Fireknife and Starscythe models both default guns with the source-supported swap (issues 320, 322). Other T'au "up to two" options that are still single-select are tracked in issue 321.
 - Drukhari: 1.5.35 audits Spectacle of Spite, Exhibition of Slaughter, Kabalite Agonysts and Tools of Torment (issue 242).

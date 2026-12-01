@@ -7248,7 +7248,7 @@
       ],
       "Stratagems": [
         {
-          "Name": "ANATHEMA BLADEMASTERY",
+          "Name": "Anathema Blademastery",
           "Category": "Null Maiden Vigil Stratagem",
           "CPCost": 1,
           "Phase": "Fight",
@@ -7266,7 +7266,7 @@
           "Effect": "Select one enemy unit hit by those attacks. That unit is prosecuted until the end of the turn: Attacks that target a prosecuted unit have +1 AP."
         },
         {
-          "Name": "PURGATION SWEEP",
+          "Name": "Purgation Sweep",
           "Category": "Null Maiden Vigil Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",

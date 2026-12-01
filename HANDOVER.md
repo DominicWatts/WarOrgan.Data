@@ -78,3 +78,4 @@ Faction work happens on four long-lived group branches, one per group. Issues ke
 - Other agents may be working in the main checkout. Use `git worktree` for your own branches, never a bare `git stash`, and leave their uncommitted files alone. A worktree is only another checkout of the existing shared branch; do not invent a replacement branch for it.
 - GitHub issues are the owner's bug reports and the task list: fix on the right branch, comment with the commit and test version, and close only when they agree.
 - `bsdata.zip` in the repository root is the pinned BSData dump and `FactionPack/` the faction pack cache (both gitignored).
+- For a `blocked` issue, check how the WarOrgan v2 app's built-in dataset represents the same rule; it shows what the app supports. Extract it into the gitignored `OldVersion/` with `tools/extract-v2-dataset.cs` (steps in `tools/V2-DATASET.md`). Use it as evidence only: never commit or copy v2 data.

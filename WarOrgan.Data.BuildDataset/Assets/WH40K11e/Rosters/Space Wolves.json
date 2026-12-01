@@ -568,7 +568,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 20,
+                    "Max": 1,
                     "Replaces": [
                       "bolt pistol"
                     ],
@@ -582,7 +582,7 @@
                     ]
                   },
                   {
-                    "Max": 20,
+                    "Max": 1,
                     "Replaces": [
                       "chainsword"
                     ],
@@ -595,7 +595,7 @@
                     ]
                   },
                   {
-                    "Max": 20,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -849,7 +849,7 @@
       "Points": [
         {
           "ModelCount": 10,
-          "Cost": 290
+          "Cost": 150
         },
         {
           "ModelCount": 20,
@@ -1037,7 +1037,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 10,
+                    "Max": 1,
                     "Replaces": [
                       "chainsword"
                     ],
@@ -1055,7 +1055,7 @@
                     ]
                   },
                   {
-                    "Max": 10,
+                    "Max": 1,
                     "Replaces": [
                       "bolt pistol"
                     ],
@@ -1069,7 +1069,7 @@
                     ]
                   },
                   {
-                    "Max": 10,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -2581,8 +2581,7 @@
                 "InitialWargear": [
                   "wolf guard weapon",
                   "teeth and claws",
-                  "boltgun",
-                  "storm shield"
+                  "bolt pistol"
                 ],
                 "Options": [
                   {
@@ -2596,30 +2595,30 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 6,
                     "Replaces": [
-                      "boltgun",
-                      "storm shield"
+                      "bolt pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "boltgun",
+                          "storm shield"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 2,
+                    "PerXModels": 3,
+                    "Replaces": [
+                      "bolt pistol"
                     ],
                     "Options": [
                       {
                         "Items": [
                           "plasma pistol (supercharge)",
                           "plasma pistol (standard)"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 6,
-                    "Replaces": [
-                      "boltgun",
-                      "storm shield"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "bolt pistol"
                         ]
                       }
                     ]
@@ -2633,7 +2632,7 @@
           {
             "Key": "storm shield",
             "DisplayName": "Storm shield",
-            "Cost": 0,
+            "Cost": 5,
             "GrantsAbilities": [
               "Storm Shield"
             ]
@@ -3205,6 +3204,10 @@
                           "blizzard shield"
                         ]
                       }
+                    ],
+                    "Replaces": [
+                      "assault cannon",
+                      "dreadnought fist"
                     ]
                   },
                   {
@@ -3653,7 +3656,8 @@
               {
                 "InitialWargear": [
                   "master-crafted power weapon",
-                  "storm shield"
+                  "plasma pistol (supercharge)",
+                  "plasma pistol (standard)"
                 ],
                 "Options": [
                   {
@@ -3672,13 +3676,13 @@
                   {
                     "Max": 1,
                     "Replaces": [
-                      "storm shield"
+                      "plasma pistol (supercharge)",
+                      "plasma pistol (standard)"
                     ],
                     "Options": [
                       {
                         "Items": [
-                          "plasma pistol (supercharge)",
-                          "plasma pistol (standard)"
+                          "storm shield"
                         ]
                       }
                     ]
@@ -3951,21 +3955,20 @@
             "Wargear": [
               {
                 "InitialWargear": [
-                  "master-crafted power weapon",
-                  "storm shield",
+                  "paired master-crafted power weapons",
                   "heavy bolt pistol"
                 ],
                 "Options": [
                   {
                     "Max": 6,
                     "Replaces": [
-                      "master-crafted power weapon",
-                      "storm shield"
+                      "paired master-crafted power weapons"
                     ],
                     "Options": [
                       {
                         "Items": [
-                          "paired master-crafted power weapons"
+                          "master-crafted power weapon",
+                          "storm shield"
                         ]
                       }
                     ]
@@ -3980,7 +3983,7 @@
               "Max": 6
             },
             "ModelName": "Hunting Wolves",
-            "StatlineRef": "Wolf Guard Headtaker (Storm Shield)",
+            "StatlineRef": "Hunting Wolf",
             "Keywords": [],
             "Wargear": [
               {
@@ -4071,7 +4074,7 @@
               "Value": "40"
             }
           ],
-          "Features": "None"
+          "Features": "AlwaysShow"
         },
         {
           "StatName": "Wolf Guard Headtaker",
@@ -4103,6 +4106,40 @@
             {
               "Id": "Base",
               "Value": "40"
+            }
+          ],
+          "Features": "None"
+        },
+        {
+          "StatName": "Hunting Wolf",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "10\""
+            },
+            {
+              "Id": "T",
+              "Value": "4"
+            },
+            {
+              "Id": "Sv",
+              "Value": "6+"
+            },
+            {
+              "Id": "W",
+              "Value": "1"
+            },
+            {
+              "Id": "LD",
+              "Value": "8+"
+            },
+            {
+              "Id": "OC",
+              "Value": "0"
+            },
+            {
+              "Id": "Base",
+              "Value": "60x35.5"
             }
           ],
           "Features": "None"
@@ -4369,7 +4406,8 @@
                           "assault cannon"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 5
                   },
                   {
                     "Max": 9,
@@ -4393,7 +4431,7 @@
           {
             "Key": "storm shield",
             "DisplayName": "Storm shield",
-            "Cost": 0,
+            "Cost": 5,
             "GrantsAbilities": [
               "Storm Shield"
             ]
@@ -4753,6 +4791,636 @@
       ]
     },
     {
+      "Id": "WOLF SCOUTS (CURRENT)",
+      "DisplayName": "Wolf Scouts",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Wolf Scout Pack Leader",
+            "StatlineRef": "Wolf Scout",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "plasma pistol (supercharge)",
+                  "plasma pistol (standard)",
+                  "power weapon"
+                ],
+                "Options": []
+              }
+            ]
+          },
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 2
+            },
+            "ModelName": "Hunting Wolf",
+            "StatlineRef": "Hunting Wolf",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "teeth and claws"
+                ],
+                "Options": []
+              }
+            ]
+          },
+          {
+            "Limit": {
+              "Min": 4,
+              "Max": 9
+            },
+            "ModelName": "Wolf Scout",
+            "StatlineRef": "Wolf Scout",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "plasma pistol (supercharge)",
+                  "plasma pistol (standard)",
+                  "combat knife"
+                ],
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "plasma pistol (supercharge)",
+                      "plasma pistol (standard)"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "instigator bolt carbine"
+                        ]
+                      }
+                    ],
+                    "PerXModels": 12
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "plasma pistol (supercharge)",
+                      "plasma pistol (standard)"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "plasma gun - standard",
+                          "plasma gun - supercharge"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "haywire mine"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "plasma pistol (supercharge)",
+                      "plasma pistol (standard)",
+                      "combat knife"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "runic stave",
+                          "thunderclap",
+                          "bolt pistol"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": [
+          {
+            "Key": "haywire mine",
+            "DisplayName": "Haywire Mine",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Haywire Mine"
+            ]
+          }
+        ]
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Deadly Stalkers",
+          "Text": "This unit's attacks that target an enemy unit more than 6\" from any other enemy units have +1 to wound rolls."
+        },
+        {
+          "Title": "Hunting Hounds",
+          "Text": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER MODEL (EXCLUDING WULFEN), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
+        },
+        {
+          "Title": "Haywire Mine",
+          "Text": "Haywire Mine (Once per battle, per unit)\nIn your Shooting phase, select up to one visible enemy unit within 6\" of this unit and roll one D6. On a 2+:\n\n\n- That enemy unit suffers D3 mortal wounds.\n- Or: If that enemy unit is a VEHICLE unit, that enemy unit suffers 2D3 mortal wounds."
+        }
+      ],
+      "Infos": [],
+      "Keywords": [
+        "Infantry",
+        "Smoke",
+        "Imperium",
+        "Phobos",
+        "Wolf Scouts",
+        "Explosives",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Infiltrators",
+        "Scouts 8\""
+      ],
+      "FactionKeywords": [
+        "Adeptus Astartes",
+        "Space Wolves"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Hunting Wolf",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "10\""
+            },
+            {
+              "Id": "T",
+              "Value": "4"
+            },
+            {
+              "Id": "Sv",
+              "Value": "6+"
+            },
+            {
+              "Id": "W",
+              "Value": "1"
+            },
+            {
+              "Id": "LD",
+              "Value": "8+"
+            },
+            {
+              "Id": "OC",
+              "Value": "0"
+            },
+            {
+              "Id": "Base",
+              "Value": "60x35.5"
+            }
+          ],
+          "Features": "None"
+        },
+        {
+          "StatName": "Wolf Scout",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "8\""
+            },
+            {
+              "Id": "T",
+              "Value": "4"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "W",
+              "Value": "2"
+            },
+            {
+              "Id": "LD",
+              "Value": "6+"
+            },
+            {
+              "Id": "OC",
+              "Value": "1"
+            },
+            {
+              "Id": "Base",
+              "Value": "32"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "bolt pistol",
+              "DisplayName": "Bolt pistol",
+              "Keywords": "Close-quarters",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "instigator bolt carbine",
+              "DisplayName": "Instigator Bolt Carbine",
+              "Keywords": "Lethal Hits: non-Monster/Vehicle, Precision",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "plasma gun - standard",
+              "DisplayName": "Plasma gun - standard",
+              "Keywords": "Rapid Fire 1",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "plasma gun - supercharge",
+              "DisplayName": "Plasma gun - supercharge",
+              "Keywords": "Hazardous, Rapid Fire 1",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "plasma pistol (standard)",
+              "DisplayName": "Plasma pistol (Standard)",
+              "Keywords": "Close-quarters",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "plasma pistol (supercharge)",
+              "DisplayName": "Plasma pistol (Supercharge)",
+              "Keywords": "Close-quarters, Hazardous",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "thunderclap",
+              "DisplayName": "Thunderclap",
+              "Keywords": "Blast 1, Psychic",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "combat knife",
+              "DisplayName": "Combat Knife",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "4"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "power weapon",
+              "DisplayName": "Power weapon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "runic stave",
+              "DisplayName": "Runic Stave",
+              "Keywords": "Psychic",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "teeth and claws",
+              "DisplayName": "Teeth and Claws",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "4"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "UnitCount": 1,
+          "ModelCount": 6,
+          "Cost": 95
+        },
+        {
+          "UnitCount": 1,
+          "ModelCount": 12,
+          "Cost": 190
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 6,
+          "Cost": 95
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 12,
+          "Cost": 190
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 6,
+          "Cost": 105
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 12,
+          "Cost": 200
+        }
+      ]
+    },
+    {
       "Id": "WOLF PRIEST",
       "DisplayName": "Wolf Priest",
       "Flags": 0,
@@ -4962,8 +5630,8 @@
             "Wargear": [
               {
                 "InitialWargear": [
-                  "stormfrag auto-launcher",
-                  "wulfen weapons"
+                  "wulfen weapons",
+                  "death totem"
                 ],
                 "Options": [
                   {
@@ -4972,6 +5640,19 @@
                       {
                         "Items": [
                           "terminator honours upgrade"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 10,
+                    "Replaces": [
+                      "death totem"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "stormfrag auto-launcher"
                         ]
                       }
                     ]
@@ -4986,6 +5667,14 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "death totem",
+            "DisplayName": "Death Totem",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Death Totem"
+            ]
           }
         ]
       },
@@ -5177,7 +5866,9 @@
               {
                 "InitialWargear": [
                   "great wolf claw",
-                  "storm bolter"
+                  "storm bolter",
+                  "fenrisian great axe - strike",
+                  "fenrisian great axe - sweep"
                 ],
                 "Options": [
                   {
@@ -5198,15 +5889,13 @@
                     "Options": [
                       {
                         "Items": [
-                          "fenrisian great axe - strike",
-                          "fenrisian great axe - sweep"
-                        ]
-                      },
-                      {
-                        "Items": [
                           "blizzard shield"
                         ]
                       }
+                    ],
+                    "Replaces": [
+                      "fenrisian great axe - strike",
+                      "fenrisian great axe - sweep"
                     ]
                   }
                 ]
@@ -5501,7 +6190,8 @@
                 "InitialWargear": [
                   "storm shield",
                   "thunder hammer",
-                  "thunder hammer (hunter: monster/vehicle)"
+                  "thunder hammer (hunter: monster/vehicle)",
+                  "stormfrag auto-launcher"
                 ],
                 "Options": [
                   {
@@ -5516,10 +6206,13 @@
                   },
                   {
                     "Max": 10,
+                    "Replaces": [
+                      "stormfrag auto-launcher"
+                    ],
                     "Options": [
                       {
                         "Items": [
-                          "stormfrag auto-launcher"
+                          "death totem"
                         ]
                       }
                     ]
@@ -5542,6 +6235,14 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "death totem",
+            "DisplayName": "Death Totem",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Death Totem"
+            ]
           }
         ]
       },
@@ -5753,12 +6454,12 @@
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 145
+          "Cost": 155
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 270
+          "Cost": 280
         }
       ]
     }
@@ -6037,7 +6738,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "The Great Wolf Watches",
-        "Text": "Friendly Adeptus Astartes Character units have the following ability:\n\n\nCountercharge: (Once per battle round, per unit) When you target this unit with the Heroic Intervention stratagem, that use is -1CP."
+        "Text": "Friendly Adeptus Astartes Character units have the following ability:\n\nCountercharge: (Once per battle round, per unit) When you target this unit with the Heroic Intervention stratagem, that use is -1CP."
       },
       "Tags": [
         "TERMINATOR DETACHMENT"
@@ -6051,9 +6752,9 @@
           "Category": "Champions of Fenris Stratagem",
           "CPCost": 2,
           "Phase": "Shooting or Fight",
-          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <k>Adeptus Astartes Character</k> unit.",
-          "Target": "That <k>Adeptus Astartes Character</k> unit.",
-          "Effect": "Attacks that target your unit have ‑1 <b>D</b> until that enemy unit has attacked."
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes Character unit.",
+          "Target": "That Adeptus Astartes Character unit.",
+          "Effect": "Attacks that target your unit have ‑1 D until that enemy unit has attacked."
         },
         {
           "Name": "Birth of a Saga",
@@ -6061,25 +6762,42 @@
           "CPCost": 1,
           "Phase": "Command",
           "When": "Your Command phase.",
-          "Target": "One friendly <k>Adeptus Astartes</k> unit (excluding <k>Monster/Vehicle</k> units).",
-          "Effect": "Until the start of your next Command phase, your unit has <k>Character</k>."
+          "Target": "One friendly Adeptus Astartes unit (excluding Monster/Vehicle units).",
+          "Effect": "Until the start of your next Command phase, your unit has Character."
         },
         {
           "Name": "Champion's Guidance",
           "Category": "Champions of Fenris Stratagem",
           "CPCost": 1,
           "Phase": "Fight",
-          "When": "Fight phase, when a friendly <k>Adeptus Astartes Character</k> unit is <b>selected to fight</b>.",
-          "Target": "That <k>Adeptus Astartes Character</k> unit.",
-          "Effect": "Your unit’s melee attacks can re-roll <b>hit rolls</b> of 1 and <b>wound rolls</b> of 1."
+          "When": "Fight phase, when a friendly Adeptus Astartes Character unit is selected to fight.",
+          "Target": "That Adeptus Astartes Character unit.",
+          "Effect": "Your unit’s melee attacks can re-roll hit rolls of 1 and wound rolls of 1."
         }
       ],
       "Enhancements": [
         {
           "Name": "A Giant Amongst Giants",
-          "Description": "ADEPTUS ASTARTES INFANTRY model only.\n\n\n▪ This model has +2 W.\n▪ This model’s melee attacks have +1 S",
+          "Description": "Adeptus Astartes Infantry model only.\n- This model has +2 W.\n- This model’s melee attacks have +1 S.",
           "Cost": 15,
           "Features": "None",
+          "StatAdjustments": [
+            {
+              "TargetStatId": "W",
+              "Type": "Add",
+              "Scope": "Model",
+              "Value": "2"
+            }
+          ],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "S",
+              "WeaponSetId": "MELEE WEAPONS"
+            }
+          ],
           "RequiredUnitNames": [],
           "RequiredKeywords": [
             "Infantry"
@@ -6090,7 +6808,7 @@
         },
         {
           "Name": "Preyslayer",
-          "Description": "ADEPTUS ASTARTES INFANTRY model only. This unit can re‑roll charge rolls",
+          "Description": "Adeptus Astartes Infantry model only. This unit can re-roll charge rolls.",
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -6120,9 +6838,9 @@
           "Category": "Saga of the Beastslayer Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly <b>unengaged</b> <k>Blood Claws/Thunderwolf Cavalry/Wulfen</k> unit has shot.",
-          "Target": "That <k>Blood Claws/Thunderwolf Cavalry/Wulfen</k> unit.",
-          "Effect": "Your unit can make a <b>surge move</b> of up to D6”."
+          "When": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Blood Claws/Thunderwolf Cavalry/Wulfen unit has shot.",
+          "Target": "That Blood Claws/Thunderwolf Cavalry/Wulfen unit.",
+          "Effect": "Your unit can make a surge move of up to D6”."
         },
         {
           "Name": "Co-ordinated Strike",
@@ -6130,25 +6848,43 @@
           "CPCost": 1,
           "Phase": "Fight",
           "When": "End of your opponent’s Fight phase.",
-          "Target": "One <b>unengaged</b> <k>Blood Claws/Thunderwolf Cavalry/Wulfen</k> unit that is within 9\" of one or more battlefield edges.",
-          "Effect": "Place your unit in <b>strategic reserves</b>."
+          "Target": "One unengaged Blood Claws/Thunderwolf Cavalry/Wulfen unit that is within 9\" of one or more battlefield edges.",
+          "Effect": "Place your unit in strategic reserves."
         },
         {
           "Name": "Unbridled Feroicity",
           "Category": "Saga of the Beastslayer Stratagem",
           "CPCost": 1,
           "Phase": "Fight",
-          "When": "Fight phase, when a friendly <k>Blood Claws/Thunderwolf Cavalry/Wulfen</k> unit is <b>selected to fight</b>.",
-          "Target": "That <k>Blood Claws/Thunderwolf Cavalry/Wulfen</k> unit.",
-          "Effect": "Your unit’s melee attacks have <k>[LANCE]</k>."
+          "When": "Fight phase, when a friendly Blood Claws/Thunderwolf Cavalry/Wulfen unit is selected to fight.",
+          "Target": "That Blood Claws/Thunderwolf Cavalry/Wulfen unit.",
+          "Effect": "Your unit’s melee attacks have [LANCE]."
         }
       ],
       "Enhancements": [
         {
           "Name": "Wolf-Touched",
-          "Description": "Adeptus Astartes model only. This unit has:\n\n\n▪ Wulfen.\n▪ +2”M.",
+          "Description": "Adeptus Astartes model only. This unit has:\n- Wulfen.\n- +2” M.",
           "Cost": 15,
           "Features": "None",
+          "StatAdjustments": [
+            {
+              "TargetStatId": "M",
+              "Type": "Add",
+              "Scope": "Unit",
+              "Value": "2"
+            }
+          ],
+          "DatasheetAdjustments": [
+            {
+              "Target": "Keywords",
+              "Type": "Add",
+              "Scope": "Unit",
+              "Values": [
+                "Wulfen"
+              ]
+            }
+          ],
           "RequiredUnitNames": [],
           "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
@@ -6185,9 +6921,9 @@
           "Category": "Saga of the Great Wolf Stratagem",
           "CPCost": 1,
           "Phase": "Fight",
-          "When": "Fight phase, when a friendly <k>Adeptus Astartes Infantry/Mounted</k> unit is <b>selected to fight</b>.",
-          "Target": "That <k>Adeptus Astartes Infantry/Mounted</k> unit.",
-          "Effect": "Your unit’s melee attacks have <k>[Precision]</k>."
+          "When": "Fight phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to fight.",
+          "Target": "That Adeptus Astartes Infantry/Mounted unit.",
+          "Effect": "Your unit’s melee attacks have [Precision]."
         },
         {
           "Name": "Grimnar's Command",
@@ -6195,44 +6931,44 @@
           "CPCost": 1,
           "Phase": "Command",
           "When": "Your Command phase.",
-          "Target": "One friendly <k>Adeptus Astartes</k> unit (excluding <k>Monster/Vehicle</k> units).",
-          "Effect": "Select one <b>combat doctrine</b>. That <b>combat doctrine</b> is active for your unit until the start of your next Command phase."
+          "Target": "One friendly Adeptus Astartes unit (excluding Monster/Vehicle units).",
+          "Effect": "Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase."
         },
         {
           "Name": "Fenrisian Ferocity",
           "Category": "Saga of the Great Wolf Stratagem",
           "CPCost": 1,
           "Phase": "Movement or Charge",
-          "When": "Your Movement/Charge phase, when a friendly <k>Adeptus Astartes Mounted/Walker</k> unit is <b>selected to move</b> or <b>declares a charge</b>.",
-          "Target": "That <k>Adeptus Astartes Mounted/Walker</k> unit.",
-          "Effect": "Your unit has <k>Mobile</k>."
+          "When": "Your Movement/Charge phase, when a friendly Adeptus Astartes Mounted/Walker unit is selected to move or declares a charge.",
+          "Target": "That Adeptus Astartes Mounted/Walker unit.",
+          "Effect": "Your unit has Mobile."
         },
         {
           "Name": "Eye of the Pack",
           "Category": "Saga of the Great Wolf Stratagem",
           "CPCost": 1,
           "Phase": "Shooting or Fight",
-          "When": "Your Shooting phase, or the Fight phase, when a friendly <k>Adeptus Astartes Infantry</k> unit is <b>selected to attack</b>.",
-          "Target": "That <k>Adeptus Astartes Infantry</k> unit.",
-          "Effect": "Your unit’s attacks can re-roll <b>wound rolls</b> of 1 and 2."
+          "When": "Your Shooting phase, or the Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to attack.",
+          "Target": "That Adeptus Astartes Infantry unit.",
+          "Effect": "Your unit’s attacks can re-roll wound rolls of 1 and 2."
         },
         {
           "Name": "Wolf Totems",
           "Category": "Saga of the Great Wolf Stratagem",
           "CPCost": 1,
           "Phase": "Any",
-          "When": "Any phase, when a friendly <k>Adeptus Astartes Infantry/Mounted</k> unit suffers a <b>mortal wound</b>.",
-          "Target": "That <k>Adeptus Astartes Infantry/Mounted</k> unit.",
-          "Effect": "Your unit has <b>Feel No Pain 5+</b> against <b>mortal wounds</b>."
+          "When": "Any phase, when a friendly Adeptus Astartes Infantry/Mounted unit suffers a mortal wound.",
+          "Target": "That Adeptus Astartes Infantry/Mounted unit.",
+          "Effect": "Your unit has Feel No Pain 5+ against mortal wounds."
         },
         {
           "Name": "Battle Instincts",
           "Category": "Saga of the Great Wolf Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly <b>unengaged</b> <k>Adeptus Astartes Infantry/Mounted</k> unit has shot.",
-          "Target": "That <k>Adeptus Astartes Infantry/Mounted</k> unit.",
-          "Effect": "Your unit can make a <b>normal move</b> of up to D3+3”."
+          "When": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Adeptus Astartes Infantry/Mounted unit has shot.",
+          "Target": "That Adeptus Astartes Infantry/Mounted unit.",
+          "Effect": "Your unit can make a normal move of up to D3+3”."
         }
       ],
       "Enhancements": [
@@ -6242,11 +6978,11 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [],
-          "RequiredOneOfKeywords": [
+          "RequiredKeywords": [
             "Terminator",
             "Captain"
           ],
+          "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
         },
@@ -6279,8 +7015,18 @@
           "Description": "Wolf Guard Battle Leader model only. This unit’s melee attacks have [Lance].",
           "Cost": 20,
           "Features": "None",
+          "WeaponStatAdjustments": [
+            {
+              "Value": "Lance",
+              "Type": "Add",
+              "Scope": "Unit",
+              "TargetStatId": "Keywords",
+              "WeaponSetId": "MELEE WEAPONS"
+            }
+          ],
           "RequiredUnitNames": [],
           "RequiredKeywords": [
+            "Wolf Guard",
             "Battle Leader"
           ],
           "RequiredOneOfKeywords": [],
@@ -7265,7 +8011,7 @@
     },
     {
       "Title": "Curse of the Wulfen",
-      "Text": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER model (excluding WULFEN models) or within 12\" of a friendly WOLF PRIEST model, if this unit is not battle-shocked:\n\n- If this unit has INFANTRY, this unit has +1 OC.\n- If this unit has VEHICLE, this unit has +3 OC.\nBestial Forms: For the purposes of transport capacity, each WULFEN model takes up the space of 2 models.\n\nezstandalone.cmd.push(function() {ezstandalone.showAds(116)});"
+      "Text": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER model (excluding WULFEN models) or within 12\" of a friendly WOLF PRIEST model, if this unit is not battle-shocked:\n\n- If this unit has INFANTRY, this unit has +1 OC.\n- If this unit has VEHICLE, this unit has +3 OC.\n\nBestial Forms: For the purposes of transport capacity, each WULFEN model takes up the space of 2 models."
     }
   ]
 }

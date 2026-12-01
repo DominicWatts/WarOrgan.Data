@@ -9133,27 +9133,24 @@
                   "melta rifle hunter:monster/vehicle",
                   "melta rifle"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 0,
-              "Max": 0
-            },
-            "ModelName": "Eradicator with Multi-melta",
-            "StatlineRef": "Eradicator Squad with Melta Rifles",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "multi-melta",
-                  "multi-melta hunter:monster/vehicle",
-                  "ceramite fists",
-                  "bolt pistol"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 2,
+                    "PerXModels": 3,
+                    "Replaces": [
+                      "melta rifle hunter:monster/vehicle",
+                      "melta rifle"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "multi-melta",
+                          "multi-melta hunter:monster/vehicle"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -13518,32 +13515,32 @@
         {
           "UnitCount": 1,
           "ModelCount": 1,
-          "Cost": 0
+          "Cost": 65
         },
         {
           "UnitCount": 1,
           "ModelCount": 2,
-          "Cost": 0
+          "Cost": 130
         },
         {
           "UnitCount": 2,
           "ModelCount": 1,
-          "Cost": 0
+          "Cost": 65
         },
         {
           "UnitCount": 2,
           "ModelCount": 2,
-          "Cost": 0
+          "Cost": 130
         },
         {
           "UnitCount": 3,
           "ModelCount": 1,
-          "Cost": 10
+          "Cost": 75
         },
         {
           "UnitCount": 3,
           "ModelCount": 2,
-          "Cost": 10
+          "Cost": 140
         }
       ]
     },

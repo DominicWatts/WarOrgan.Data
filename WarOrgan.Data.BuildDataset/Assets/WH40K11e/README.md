@@ -2,7 +2,27 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.36.0
+## Coverage in 1.5.39.0
+
+- 1.5.39 Chaos Space Marines and World Eaters: Forgefiends default to two Hades autocannons where applicable, and ectoplasma cannons cost 5 points each.
+
+- 1.5.39 Adeptus Custodes: Anathema Blademastery and Purgation Sweep use GW title casing.
+
+- 1.5.39 Agents of the Imperium Legends: Daemonhosts cost 40 points for one model and 80 points for two.
+
+- 1.5.38 Dark Angels: roster audited, with Deathwing Command Squad added to Legends, Deathwing Terminator points and Cyclone limits, Ravenwing Black Knights composition and points, Strikemaster loadouts and Watcher selections corrected.
+
+- 1.5.38 Deathwatch: Black Spear Task Force gains the Thief of Secrets weapon and clean stratagem text; roster compositions, points, loadouts, cyclone launcher price and Talonstrike Intercessor statline corrected.
+
+- 1.5.38 Space Wolves: Curse of the Wulfen text cleaned; detachment stratagems and enhancements (A Giant Amongst Giants, Wolf-Touched, Grimnar's Mark, Skjald's Foretelling) corrected; roster points, paid shields, defaults and Hunting Wolf profile corrected.
+
+- 1.5.38 Space Marines: Invader ATV costs 65/130 points with +10 for a third unit and +5 per multi-melta; Eradicator multi-melta option added, 1 per 3 models up to 2.
+
+- 1.5.37 Blood Angels: detachments audited (Prescient Flash costs 25 points, Blazing Icon's unsupported Infantry restriction removed, Wrath of the Doomed cleaned up) and roster audited (Sanguinary Guard pricing, Death Company and captain/Dreadnought loadouts and keywords corrected; three Legends datasheets added, existing Legends profiles corrected against faction pack 1.2).
+
+- 1.5.37 Dark Angels: Wrath of the Rock chapter restriction and enhancement eligibility corrected; Ravenwing Darkflight Pursuit's Thundercowl Turbines now require Ravenwing and Fly or Mounted.
+
+- 1.5.37 Chaos Space Marines, World Eaters and Emperor's Children: Chaos Terminators start as 1 Terminator Champion plus 4 Chaos Terminators, up to 10 models, with the per-five-model weapon limits kept as rule text.
 
 - 1.5.36 Death Guard: army rules, detachments, points and wargear have been audited; several conditional wargear and Leader restrictions remain text-only or need app verification.
 
@@ -90,7 +110,7 @@ These 31 factions are drafts converted automatically from the November 2026 BSDa
 - Versions 1.5.14 and 1.5.15 added 725 stratagems and 12 enhancements. Sanctified Orators, Brute Bosses and Wurrband still have empty stratagem lists. See FACTIONS.md for coverage. Some enhancement, detachment and leader effects are represented as rule text.
 - Space Marine chapters are separate factions. Each can also take the Space Marines datasheets and has the generic Space Marine detachments alongside its own.
 - Where BSData's wargear could not be converted exactly, weapons are offered as swaps for a starting weapon of the same type, so some units allow loadouts their datasheet does not. Build units to the datasheet.
-- BSData datasheets that no longer exist in 11th Edition (Tactical Squad, Furioso Dreadnought, older Death Company, Deathwing Command Squad and Wolf Guard variants) are left out.
+- Some BSData datasheets without a current replacement (such as Tactical Squad, Deathwing Command Squad and Wolf Guard variants) are left out. Blood Angels' Furioso Dreadnought and older Death Company squads are included as Legends.
 
 - Adepta Sororitas: 33 datasheets, 5 Legends, 8 detachments, 24 enhancements.
 - Adeptus Custodes: 29 datasheets, 7 Legends, 13 detachments, 29 enhancements.
@@ -100,7 +120,7 @@ These 31 factions are drafts converted automatically from the November 2026 BSDa
 - Imperial Knights: 22 datasheets, 8 detachments, 26 enhancements.
 - Space Marines: 72 datasheets, 72 Legends, 16 detachments, 32 enhancements.
 - Black Templars: 16 datasheets, 18 detachments, 36 enhancements.
-- Blood Angels: 14 datasheets, 8 Legends, 19 detachments, 40 enhancements.
+- Blood Angels: 14 datasheets, 11 Legends, 19 detachments, 40 enhancements. Death Company squad loadout limits and the jump-pack captain's shield combination should be checked against their datasheets when building a roster.
 - Dark Angels: 16 datasheets, 2 Legends, 19 detachments, 40 enhancements.
 - Deathwatch: 10 datasheets, 16 detachments, 36 enhancements.
 - Imperial Fists: 3 datasheets, 17 detachments, 36 enhancements.

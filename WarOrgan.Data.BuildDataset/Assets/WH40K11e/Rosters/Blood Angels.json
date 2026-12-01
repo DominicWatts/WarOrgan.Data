@@ -52,12 +52,12 @@
         "Epic Hero",
         "Character",
         "Infantry",
-        "Grenades",
         "Fly",
         "Jump Pack",
         "Imperium",
         "Chaplain",
-        "Astorath"
+        "Astorath",
+        "Tacticus"
       ],
       "CoreAbilities": [
         "Invulnerable Save",
@@ -636,7 +636,7 @@
       "Keywords": [
         "Infantry",
         "Character",
-        "Grenades",
+        "Explosives",
         "Imperium",
         "Captain",
         "Tacticus"
@@ -916,7 +916,8 @@
         "Tacticus",
         "Psyker",
         "Chief Librarian Mephiston",
-        "Explosives"
+        "Explosives",
+        "Imperium"
       ],
       "CoreAbilities": [
         "Invulnerable Save",
@@ -1704,11 +1705,6 @@
                         "Items": [
                           "relic weapon"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "thunder hammer"
-                        ]
                       }
                     ]
                   },
@@ -1720,11 +1716,6 @@
                     "Options": [
                       {
                         "Items": [
-                          "relic shield"
-                        ]
-                      },
-                      {
-                        "Items": [
                           "hand flamer"
                         ]
                       },
@@ -1732,6 +1723,27 @@
                         "Items": [
                           "plasma pistol (supercharge)",
                           "plasma pistol (standard)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "astartes chainsword",
+                      "heavy bolt pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "astartes chainsword",
+                          "relic shield"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "thunder hammer",
+                          "relic shield"
                         ]
                       }
                     ]
@@ -1780,7 +1792,12 @@
         ],
         "Features": 0
       },
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Wargear restriction",
+          "Text": "The relic shield must be paired with either the Astartes chainsword or the thunder hammer; neither can be combined with a replacement pistol."
+        }
+      ],
       "Keywords": [
         "Character",
         "Infantry",
@@ -2135,18 +2152,18 @@
               {
                 "InitialWargear": [
                   "twin heavy bolter",
-                  "twin icarus ironhail heavy stubber"
+                  "twin icarus ironhail heavy stubber",
+                  "blood fists",
+                  "blood fist bolt rifles"
                 ],
                 "Options": [
                   {
                     "Max": 1,
+                    "Replaces": [
+                      "blood fists",
+                      "blood fist bolt rifles"
+                    ],
                     "Options": [
-                      {
-                        "Items": [
-                          "blood fists",
-                          "blood fist bolt rifles"
-                        ]
-                      },
                       {
                         "Items": [
                           "blood talons"
@@ -2163,11 +2180,6 @@
                       {
                         "Items": [
                           "twin multi-melta"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "twin heavy bolter"
                         ]
                       }
                     ]
@@ -2486,12 +2498,12 @@
             "Wargear": [
               {
                 "InitialWargear": [
-                  "eviscerator",
+                  "chainsword",
                   "heavy bolt pistol"
                 ],
                 "Options": [
                   {
-                    "Max": 10,
+                    "Max": 1,
                     "Replaces": [
                       "heavy bolt pistol"
                     ],
@@ -2517,7 +2529,7 @@
                   {
                     "Max": 10,
                     "Replaces": [
-                      "eviscerator"
+                      "chainsword"
                     ],
                     "Options": [
                       {
@@ -2531,21 +2543,23 @@
                   },
                   {
                     "Max": 2,
+                    "PerXModels": 5,
                     "Replaces": [
-                      "eviscerator"
+                      "chainsword"
                     ],
                     "Options": [
                       {
                         "Items": [
-                          "chainsword"
+                          "eviscerator"
                         ]
                       }
                     ]
                   },
                   {
                     "Max": 2,
+                    "PerXModels": 5,
                     "Replaces": [
-                      "eviscerator"
+                      "chainsword"
                     ],
                     "Options": [
                       {
@@ -2560,9 +2574,9 @@
                     ]
                   },
                   {
-                    "Max": 10,
+                    "Max": 1,
                     "Replaces": [
-                      "eviscerator"
+                      "chainsword"
                     ],
                     "Options": [
                       {
@@ -2602,7 +2616,7 @@
       "Infos": [],
       "Keywords": [
         "Infantry",
-        "Grenades",
+        "Explosives",
         "Imperium",
         "Death Company Marines",
         "Tacticus",
@@ -3198,7 +3212,35 @@
                 ],
                 "Options": [
                   {
-                    "Max": 10,
+                    "Max": 2,
+                    "PerXModels": 5,
+                    "Replaces": [
+                      "heavy bolt pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "hand flamer"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 2,
+                    "PerXModels": 5,
+                    "Replaces": [
+                      "heavy bolt pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "inferno pistol"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 4,
                     "Replaces": [
                       "heavy bolt pistol"
                     ],
@@ -3208,21 +3250,11 @@
                           "plasma pistol (supercharge)",
                           "plasma pistol (standard)"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "hand flamer"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "inferno pistol"
-                        ]
                       }
                     ]
                   },
                   {
-                    "Max": 10,
+                    "Max": 4,
                     "Replaces": [
                       "chainsword"
                     ],
@@ -3231,12 +3263,30 @@
                         "Items": [
                           "power weapon"
                         ]
-                      },
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 2,
+                    "PerXModels": 5,
+                    "Replaces": [
+                      "chainsword"
+                    ],
+                    "Options": [
                       {
                         "Items": [
                           "power fist"
                         ]
-                      },
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 2,
+                    "PerXModels": 5,
+                    "Replaces": [
+                      "chainsword"
+                    ],
+                    "Options": [
                       {
                         "Items": [
                           "eviscerator"
@@ -3261,7 +3311,12 @@
           "Text": "- This unit's melee attacks can re-roll hit rolls of 1.\n- While this unit is not within 6\" of one or more friendly BLOOD ANGELS CHARACTER models, or not within 12\" of one or more friendly CHAPLAIN models, it cannot make a fall-back move and its OC is modified to 0."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Wargear restriction",
+          "Text": "For every 5 models, up to 2 can take plasma pistols and up to 2 can take power weapons."
+        }
+      ],
       "Keywords": [
         "Infantry",
         "Imperium",
@@ -3707,7 +3762,9 @@
         "Chaplain",
         "Lemartes",
         "Jump Pack",
-        "Explosives"
+        "Explosives",
+        "Tacticus",
+        "Death Company"
       ],
       "CoreAbilities": [
         "Invulnerable Save",
@@ -3887,7 +3944,8 @@
                           "inferno pistol"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 3
                   }
                 ]
               }
@@ -4095,7 +4153,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 6,
-          "Cost": 135
+          "Cost": 275
         },
         {
           "UnitCount": 2,
@@ -4105,7 +4163,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 6,
-          "Cost": 135
+          "Cost": 275
         },
         {
           "UnitCount": 3,
@@ -4115,7 +4173,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 6,
-          "Cost": 150
+          "Cost": 290
         }
       ]
     },
@@ -4750,9 +4808,9 @@
           "Category": "Angelic Inheritors Stratagem",
           "CPCost": 1,
           "Phase": "Fight",
-          "When": "Fight phase, when a friendly <k>ADEPTUS ASTARTES</k> unit is <b>selected to fight</b>.",
-          "Target": "That <k>ADEPTUS ASTARTES</k> unit.",
-          "Effect": "Your unit’s melee attacks: <ul><li>Have <k>[LETHAL HITS]</k>.</li><li><u>Or:</u> If your unit is a <k>Character</k> unit, have <k>[LETHAL HITS]</k>, <k>[LANCE]</k>.</li></ul>"
+          "When": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Your unit’s melee attacks:\n- Have [LETHAL HITS].\n- Or: If your unit is a Character unit, have [LETHAL HITS], [LANCE]."
         },
         {
           "Name": "Instant of Grace",
@@ -4760,8 +4818,8 @@
           "CPCost": 1,
           "Phase": "Command",
           "When": "Your Command phase.",
-          "Target": "One friendly <k>Adeptus Astartes Infantry</k> unit.",
-          "Effect": "Your unit has <k>Character</k> until the start of your next Command phase."
+          "Target": "One friendly Adeptus Astartes Infantry unit.",
+          "Effect": "Your unit has Character until the start of your next Command phase."
         },
         {
           "Name": "Unto the Burning Skies",
@@ -4769,26 +4827,26 @@
           "CPCost": 1,
           "Phase": "Fight",
           "When": "End of your opponent’s Fight phase.",
-          "Target": "One friendly <k>The Sanguinor</k>/<b>unengaged</b> <k>Adeptus Astartes Jump Pack</k> unit.",
-          "Effect": "Place your unit in <b>strategic reserves</b>."
+          "Target": "One friendly The Sanguinor/unengaged Adeptus Astartes Jump Pack unit.",
+          "Effect": "Place your unit in strategic reserves."
         },
         {
           "Name": "In the Shadow of Great Wings",
           "Category": "Angelic Inheritors Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your opponent's Shooting phase, when an enemy unit targets a friendly <k>Adeptus Astartes Character</k> unit.",
-          "Target": "That <k>Adeptus Astartes Character</k> unit.",
-          "Effect": "Your unit has:<ul><li><b>Stealth</b>.</li><li>-3\" <b>detection range</b>.</li></ul>."
+          "When": "Your opponent's Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Character unit.",
+          "Target": "That Adeptus Astartes Character unit.",
+          "Effect": "Your unit has:\n- Stealth.\n- -3\" detection range."
         },
         {
           "Name": "Strike Now for Glory",
           "Category": "Angelic Inheritors Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your Shooting phase when a friendly <k>Adeptus Astartes</k> unit is selected to attack.",
-          "Target": "That <k>Adeptus Astartes</k> unit.",
-          "Effect": "Your unit’s ranged attacks have <k>[SUSTAINED HITS 1]</k>."
+          "When": "Your Shooting phase when a friendly Adeptus Astartes unit is selected to attack.",
+          "Target": "That Adeptus Astartes unit.",
+          "Effect": "Your unit’s ranged attacks have [SUSTAINED HITS 1]."
         },
         {
           "Name": "Measured Strategist",
@@ -4796,15 +4854,15 @@
           "CPCost": 1,
           "Phase": "Command",
           "When": "Your Command phase.",
-          "Target": "One friendly <k>Adeptus Astartes Character</k> unit.",
-          "Effect": "Select one <b>combat doctrine</b>. That <b>combat doctrine</b> is active for your unit until the start of your next Command phase."
+          "Target": "One friendly Adeptus Astartes Character unit.",
+          "Effect": "Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase."
         }
       ],
       "Enhancements": [
         {
           "Name": "Prescient Flash",
           "Description": "Adeptus Astartes model only. This unit has Scouts 6”.",
-          "Cost": 20,
+          "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [],
@@ -4829,9 +4887,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Infantry"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -4866,27 +4922,27 @@
           "Category": "Encarmine Speartip Stratagem",
           "CPCost": 1,
           "Phase": "Charge",
-          "When": "Your Charge phase, when a friendly <k>Sanguinary Guard</k> unit form your army ends a <b>charge move</b>.",
-          "Target": "That <k>Sanguinary Guard</k> unit.",
-          "Effect": "Select one enemy unit <b>engaged</b> with your unit. Roll one D6 for each model in your unit <b>engaged</b> with that enemy unit:<ul><li>For each 3+, that enemy unit suffers 1 <b>mortal wound</b>.</li></ul>"
+          "When": "Your Charge phase, when a friendly Sanguinary Guard unit from your army ends a charge move.",
+          "Target": "That Sanguinary Guard unit.",
+          "Effect": "Select one enemy unit engaged with your unit. Roll one D6 for each model in your unit engaged with that enemy unit:\n- For each 3+, that enemy unit suffers 1 mortal wound."
         },
         {
           "Name": "Inexorable Valour",
           "Category": "Encarmine Speartip Stratagem",
           "CPCost": 1,
           "Phase": "Movement",
-          "When": "Your opponent's Movement phase, when an enemy unit that was <b>engaged</b> with a friendly <k>Sanguinary Guard</k> unit ends a <b>fall-back move</b>, if that <k>Sanguinary Guard</k> unit is <b>unengaged</b>.",
-          "Target": "That <k>Sanguinary Guard</k> unit.",
-          "Effect": "Your unit can make a <b>normal move</b> of up to D3+3\"."
+          "When": "Your opponent's Movement phase, when an enemy unit that was engaged with a friendly Sanguinary Guard unit ends a fall-back move, if that Sanguinary Guard unit is unengaged.",
+          "Target": "That Sanguinary Guard unit.",
+          "Effect": "Your unit can make a normal move of up to D3+3\"."
         },
         {
           "Name": "Blinding Blurs of Vengeance",
           "Category": "Encarmine Speartip Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your opponent's Shooting phase, when an enemy unit targets a friendly <k>Sanguinary Guard</k> unit.",
-          "Target": "That <k>Sanguinary Guard</k> unit.",
-          "Effect": "Your unit has:<ul><li><b>Stealth</b>.</li><li>-3\" <b>detection range</b>.</li></ul>."
+          "When": "Your opponent's Shooting phase, when an enemy unit targets a friendly Sanguinary Guard unit.",
+          "Target": "That Sanguinary Guard unit.",
+          "Effect": "Your unit has:\n- Stealth.\n- -3\" detection range."
         }
       ],
       "Enhancements": [
@@ -4924,7 +4980,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Sanguinius' Fury",
-        "Text": "Friendly DEATH COMPANY units have the following:\n- At the start of each phase, the assault doctrine is active for this unit.\n- The devastator/tactical doctrine cannot be active for this unit.\n\n*This means that, regardless of any other rules, Death Company units can never have an active doctrine other than the assault doctrine.*\n\nRestrictions: Your army can include Blood Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter."
+        "Text": "Friendly DEATH COMPANY units have the following:\n- At the start of each phase, the assault doctrine is active for this unit.\n- The devastator/tactical doctrine cannot be active for this unit.\n\nThis means that, regardless of any other rules, Death Company units can never have an active doctrine other than the assault doctrine.\n\nRestrictions: Your army can include Blood Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter."
       },
       "Tags": [
         "DOOMED"
@@ -4938,27 +4994,27 @@
           "Category": "Wrath of the Doomed Stratagem",
           "CPCost": 1,
           "Phase": "Movement or Charge",
-          "When": "Your Movement or your Charge phase, when a friendly <k>Death Company Dreadnought</k> unit is selected to make a <b>normal/advance/charge move</b>.",
-          "Target": "That <k>Death Company Dreadnought</k> unit.",
-          "Effect": "Your unit has <k>Mobile</k>."
+          "When": "Your Movement or your Charge phase, when a friendly Death Company Dreadnought unit is selected to make a normal/advance/charge move.",
+          "Target": "That Death Company Dreadnought unit.",
+          "Effect": "Your unit has Mobile."
         },
         {
           "Name": "Rage-fuelled Response",
           "Category": "Wrath of the Doomed Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your opponent's Shooting phase, when an enemy unit that targeted a friendly <b>unengaged</b> <k>Death Company</k> unit has shot.",
-          "Target": "That <k>Death Company</k> unit.",
-          "Effect": "Your unit can make a <b>surge move</b> of up to D6\"."
+          "When": "Your opponent's Shooting phase, when an enemy unit that targeted a friendly unengaged Death Company unit has shot.",
+          "Target": "That Death Company unit.",
+          "Effect": "Your unit can make a surge move of up to D6\"."
         },
         {
           "Name": "Death Begets Vengeance",
           "Category": "Wrath of the Doomed Stratagem",
           "CPCost": 1,
           "Phase": "Any",
-          "When": "Any phase, when a friendly <k>Death Company</k> unit is <b>destroyed</b> by an enemy unit.",
+          "When": "Any phase, when a friendly Death Company unit is destroyed by an enemy unit.",
           "Target": "That enemy unit.",
-          "Effect": "That enemy unit is <b>hated</b> until the end of the battle:<ul><li>While a unit is <b>hated</b>, friendly <k>Death Company</k> units' attacks that target that unit have +1 to <b>wound rolls</b>. </li></ul>"
+          "Effect": "That enemy unit is hated until the end of the battle:\n- While a unit is hated, friendly Death Company units' attacks that target that unit have +1 to wound rolls."
         }
       ],
       "Enhancements": [
