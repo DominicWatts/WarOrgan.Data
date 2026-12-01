@@ -12,7 +12,7 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 | Astra Militarum | 72/72 (100%) | 63/63 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/4 (100%) |
 | Adepta Sororitas | 33/33 (100%) | 5/5 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 (100%) |
 | Adeptus Custodes | 29/29 (100%) | 7/7 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/3 (67%) |
-| Adeptus Mechanicus | 34/34 (100%) | 3/3 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 2/7 (29%) |
+| Adeptus Mechanicus | 34/34 (100%) | 3/3 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/7 (29%) |
 | Agents of the Imperium | 29/29 (100%) | 11/11 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 2/7 (29%) |
 | Grey Knights | 26/26 (100%) | 5/5 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/8 (38%) |
 | Imperial Knights | 22/22 (100%) | 0/0 (n/a) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/9 (33%) |
@@ -44,6 +44,7 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- Adeptus Mechanicus: 1.5.40 audits all ten detachments and the roster (issues 75-77). Leader/Support links are blocked (issue 78) and the X-101 Legends datasheet is tracked separately (issue 355).
 - Chaos Space Marines and World Eaters: 1.5.39 corrects Forgefiend default weapons and ectoplasma cannon costs (issue 335).
 - Adeptus Custodes: 1.5.39 corrects Anathema Blademastery and Purgation Sweep title casing. Psy-Chaff Volley and Aleya's conditional Feel No Pain remain unresolved (issue 309).
 - Agents of the Imperium: 1.5.39 gives Legends Daemonhosts 40/80-point tiers for one/two models (issue 311).
