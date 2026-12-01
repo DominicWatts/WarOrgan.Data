@@ -9528,22 +9528,22 @@
             "Wargear": [
               {
                 "InitialWargear": [
-                  "ectoplasma cannon",
-                  "ectoplasma cannon",
+                  "hades autocannon",
+                  "hades autocannon",
                   "forgefiend jaws"
                 ],
                 "Options": [
                   {
                     "Max": 1,
                     "Replaces": [
-                      "ectoplasma cannon",
-                      "ectoplasma cannon"
+                      "hades autocannon",
+                      "hades autocannon"
                     ],
                     "Options": [
                       {
                         "Items": [
-                          "hades autocannon",
-                          "hades autocannon"
+                          "ectoplasma cannon",
+                          "ectoplasma cannon"
                         ]
                       }
                     ]
@@ -9598,6 +9598,10 @@
           }
         ],
         "WargearDefinitions": [
+          {
+            "Key": "ectoplasma cannon",
+            "Cost": 5
+          },
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",

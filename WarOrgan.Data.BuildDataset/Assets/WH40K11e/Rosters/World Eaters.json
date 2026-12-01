@@ -3728,7 +3728,12 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "ectoplasma cannon",
+            "Cost": 5
+          }
+        ]
       },
       "UnitAbilities": [
         {
