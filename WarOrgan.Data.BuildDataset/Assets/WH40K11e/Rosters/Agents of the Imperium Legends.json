@@ -184,11 +184,11 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 0
+          "Cost": 40
         },
         {
           "ModelCount": 2,
-          "Cost": 0
+          "Cost": 80
         }
       ]
     },
