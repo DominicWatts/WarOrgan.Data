@@ -44,6 +44,9 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- Chaos Space Marines and World Eaters: 1.5.39 corrects Forgefiend default weapons and ectoplasma cannon costs (issue 335).
+- Adeptus Custodes: 1.5.39 corrects Anathema Blademastery and Purgation Sweep title casing. Psy-Chaff Volley and Aleya's conditional Feel No Pain remain unresolved (issue 309).
+- Agents of the Imperium: 1.5.39 gives Legends Daemonhosts 40/80-point tiers for one/two models (issue 311).
 - Black Templars: 1.5.36 audits army rules, detachments and roster (issues 104, 105, 108, 109). Execrator cross-option enforcement awaits confirmation (issue 328).
 - Space Marines: 1.5.36 corrects model-count costs for Firestrike Servo-Turrets, Attack Bike Squad and Tarantula Sentry Battery, and sets Land Speeder Storm to 70 points (issue 314).
 - Chaos Knights: 1.5.36 audits army rules, detachments, roster and Leader/Support links (issues 204-208), and adds Chaos Questoris Knight Magaera. Iconoclast Damned allies remain tracked separately (issue 326).

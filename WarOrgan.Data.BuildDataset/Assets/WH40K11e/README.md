@@ -2,7 +2,13 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.38.0
+## Coverage in 1.5.39.0
+
+- 1.5.39 Chaos Space Marines and World Eaters: Forgefiends default to two Hades autocannons where applicable, and ectoplasma cannons cost 5 points each.
+
+- 1.5.39 Adeptus Custodes: Anathema Blademastery and Purgation Sweep use GW title casing.
+
+- 1.5.39 Agents of the Imperium Legends: Daemonhosts cost 40 points for one model and 80 points for two.
 
 - 1.5.38 Dark Angels: roster audited, with Deathwing Command Squad added to Legends, Deathwing Terminator points and Cyclone limits, Ravenwing Black Knights composition and points, Strikemaster loadouts and Watcher selections corrected.
 
