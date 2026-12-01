@@ -2085,7 +2085,7 @@
               "Min": 1,
               "Max": 3
             },
-            "ModelName": "Ironstrider Ballistarius (Twin cognis autocannon)",
+            "ModelName": "Ironstrider Ballistarius",
             "StatlineRef": "Ironstrider Ballistarii",
             "Keywords": [],
             "Wargear": [
@@ -2097,33 +2097,17 @@
                 "Options": [
                   {
                     "Max": 3,
+                    "Replaces": [
+                      "twin cognis autocannon"
+                    ],
                     "Options": [
                       {
                         "Items": [
-                          "totemic presence upgrade"
+                          "twin cognis lascannon"
                         ]
                       }
                     ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 1,
-              "Max": 3
-            },
-            "ModelName": "Ironstrider Ballistarius (Twin cognis lascannon)",
-            "StatlineRef": "Ironstrider Ballistarii",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "twin cognis lascannon",
-                  "ironstrider feet"
-                ],
-                "Options": [
+                  },
                   {
                     "Max": 3,
                     "Options": [
@@ -2144,6 +2128,10 @@
             "Key": "totemic presence upgrade",
             "DisplayName": "Totemic Presence upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "twin cognis lascannon",
+            "Cost": 10
           }
         ]
       },
@@ -2331,33 +2319,48 @@
       "Points": [
         {
           "UnitCount": 1,
-          "ModelCount": 2,
+          "ModelCount": 1,
           "Cost": 80
         },
         {
           "UnitCount": 1,
-          "ModelCount": 6,
+          "ModelCount": 2,
+          "Cost": 160
+        },
+        {
+          "UnitCount": 1,
+          "ModelCount": 3,
+          "Cost": 250
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 1,
           "Cost": 80
         },
         {
           "UnitCount": 2,
           "ModelCount": 2,
-          "Cost": 80
+          "Cost": 160
         },
         {
           "UnitCount": 2,
-          "ModelCount": 6,
-          "Cost": 80
+          "ModelCount": 3,
+          "Cost": 250
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 1,
+          "Cost": 95
         },
         {
           "UnitCount": 3,
           "ModelCount": 2,
-          "Cost": 95
+          "Cost": 175
         },
         {
           "UnitCount": 3,
-          "ModelCount": 6,
-          "Cost": 95
+          "ModelCount": 3,
+          "Cost": 265
         }
       ]
     },
@@ -2789,7 +2792,7 @@
               "Min": 3,
               "Max": 6
             },
-            "ModelName": "Kataphron Breacher (Heavy arc rifle & arc claw)",
+            "ModelName": "Kataphron Breacher",
             "StatlineRef": "Kataphron Breachers",
             "Keywords": [],
             "Wargear": [
@@ -2798,61 +2801,34 @@
                   "arc claw",
                   "heavy arc rifle"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 6
-            },
-            "ModelName": "Kataphron Breacher (Heavy arc rifle & hydraulic claw)",
-            "StatlineRef": "Kataphron Breachers",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "hydraulic claw",
-                  "heavy arc rifle"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 6
-            },
-            "ModelName": "Kataphron Breacher (Torsion cannon & arc claw)",
-            "StatlineRef": "Kataphron Breachers",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "arc claw",
-                  "torsion cannon"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 6
-            },
-            "ModelName": "Kataphron Breacher (Torsion cannon & hydraulic claw)",
-            "StatlineRef": "Kataphron Breachers",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "hydraulic claw",
-                  "torsion cannon"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 6,
+                    "Replaces": [
+                      "heavy arc rifle"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "torsion cannon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 6,
+                    "Replaces": [
+                      "arc claw"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "hydraulic claw"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -3068,11 +3044,11 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 12,
-          "Cost": 290
+          "ModelCount": 3,
+          "Cost": 140
         },
         {
-          "ModelCount": 24,
+          "ModelCount": 6,
           "Cost": 290
         }
       ]
@@ -3088,26 +3064,7 @@
               "Min": 3,
               "Max": 6
             },
-            "ModelName": "Kataphron Destroyer (Heavy grav-cannon & Cognis flamer)",
-            "StatlineRef": "Kataphron Destroyers",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "heavy grav-cannon",
-                  "cognis flamer",
-                  "close combat weapon"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 6
-            },
-            "ModelName": "Kataphron Destroyer (Heavy grav-cannon & phosphor blaster)",
+            "ModelName": "Kataphron Destroyer",
             "StatlineRef": "Kataphron Destroyers",
             "Keywords": [],
             "Wargear": [
@@ -3117,47 +3074,35 @@
                   "phosphor blaster",
                   "close combat weapon"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 6
-            },
-            "ModelName": "Kataphron Destroyer (Kataphron plasma culverin & Phosphor blaster)",
-            "StatlineRef": "Kataphron Destroyers",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "phosphor blaster",
-                  "close combat weapon",
-                  "kataphron plasma culverin - standard",
-                  "kataphron plasma culverin - supercharge"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 6
-            },
-            "ModelName": "Kataphron Destroyer (Kataphron plasma culverin & Cognis flamer)",
-            "StatlineRef": "Kataphron Destroyers",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "close combat weapon",
-                  "cognis flamer",
-                  "kataphron plasma culverin - standard",
-                  "kataphron plasma culverin - supercharge"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 6,
+                    "Replaces": [
+                      "heavy grav-cannon"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "kataphron plasma culverin - standard",
+                          "kataphron plasma culverin - supercharge"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 6,
+                    "Replaces": [
+                      "phosphor blaster"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "cognis flamer"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -3436,11 +3381,11 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 12,
-          "Cost": 200
+          "ModelCount": 3,
+          "Cost": 100
         },
         {
-          "ModelCount": 24,
+          "ModelCount": 6,
           "Cost": 200
         }
       ]
@@ -4779,7 +4724,7 @@
               "Min": 2,
               "Max": 5
             },
-            "ModelName": "Serberys Sulphurhound (Twin phosphor pistols)",
+            "ModelName": "Serberys Sulphurhound",
             "StatlineRef": "Serberys Sulphurhounds",
             "Keywords": [],
             "Wargear": [
@@ -4790,27 +4735,24 @@
                   "phosphor pistol",
                   "sulphur breath"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 2,
-              "Max": 5
-            },
-            "ModelName": "Serberys Sulphurhound (Phosphor blast carbine & Phosphor pistol)",
-            "StatlineRef": "Serberys Sulphurhounds",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "phosphor blast carbine",
-                  "phosphor pistol",
-                  "clawed limbs",
-                  "sulphur breath"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 2,
+                    "PerXModels": 3,
+                    "Replaces": [
+                      "phosphor pistol",
+                      "phosphor pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "phosphor blast carbine",
+                          "phosphor pistol"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -5091,11 +5033,11 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 5,
-          "Cost": 95
+          "ModelCount": 3,
+          "Cost": 55
         },
         {
-          "ModelCount": 11,
+          "ModelCount": 6,
           "Cost": 95
         }
       ]
@@ -5126,10 +5068,10 @@
           },
           {
             "Limit": {
-              "Min": 2,
-              "Max": 2
+              "Min": 1,
+              "Max": 1
             },
-            "ModelName": "Gun Servitor",
+            "ModelName": "Gun Servitor (heavy arc rifle)",
             "StatlineRef": "Combat Servitor",
             "Keywords": [],
             "Wargear": [
@@ -5138,21 +5080,25 @@
                   "heavy arc rifle",
                   "servo-claw"
                 ],
-                "Options": [
-                  {
-                    "Max": 1,
-                    "Replaces": [
-                      "heavy arc rifle"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "heavy bolter"
-                        ]
-                      }
-                    ]
-                  }
-                ]
+                "Options": []
+              }
+            ]
+          },
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Gun Servitor (heavy bolter)",
+            "StatlineRef": "Combat Servitor",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "heavy bolter",
+                  "servo-claw"
+                ],
+                "Options": []
               }
             ]
           },
@@ -5600,7 +5546,7 @@
               "Min": 1,
               "Max": 1
             },
-            "ModelName": "Sicarian Infiltrator Princeps (Power weapon & stub carbine)",
+            "ModelName": "Sicarian Infiltrator Princeps",
             "StatlineRef": "Sicarian Infiltrators",
             "Keywords": [],
             "Wargear": [
@@ -5609,25 +5555,23 @@
                   "power weapon",
                   "stubcarbine"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 1,
-              "Max": 1
-            },
-            "ModelName": "Sicarian Infiltrator Princeps (Taser goad & flechette blaster)",
-            "StatlineRef": "Sicarian Infiltrators",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "taser goad",
-                  "flechette blaster"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "power weapon",
+                      "stubcarbine"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "taser goad",
+                          "flechette blaster"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -5636,7 +5580,7 @@
               "Min": 4,
               "Max": 9
             },
-            "ModelName": "Sicarian Infiltrator (Power weapon & stubcarbine)",
+            "ModelName": "Sicarian Infiltrator",
             "StatlineRef": "Sicarian Infiltrators",
             "Keywords": [],
             "Wargear": [
@@ -5645,25 +5589,23 @@
                   "power weapon",
                   "stubcarbine"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 4,
-              "Max": 9
-            },
-            "ModelName": "Sicarian Infiltrator (Taser goad & flechette blaster)",
-            "StatlineRef": "Sicarian Infiltrators",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "flechette blaster",
-                  "taser goad"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 9,
+                    "Replaces": [
+                      "power weapon",
+                      "stubcarbine"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "taser goad",
+                          "flechette blaster"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -5882,13 +5824,18 @@
       "Points": [
         {
           "UnitCount": 1,
-          "ModelCount": 10,
-          "Cost": 155
+          "ModelCount": 5,
+          "Cost": 75
         },
         {
           "UnitCount": 1,
-          "ModelCount": 20,
+          "ModelCount": 10,
           "Cost": 155
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 5,
+          "Cost": 75
         },
         {
           "UnitCount": 2,
@@ -5896,18 +5843,13 @@
           "Cost": 155
         },
         {
-          "UnitCount": 2,
-          "ModelCount": 20,
-          "Cost": 155
+          "UnitCount": 3,
+          "ModelCount": 5,
+          "Cost": 85
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 165
-        },
-        {
-          "UnitCount": 3,
-          "ModelCount": 20,
           "Cost": 165
         }
       ]
@@ -5923,24 +5865,7 @@
               "Min": 1,
               "Max": 1
             },
-            "ModelName": "Sicarian Ruststalker Princeps (Transonic blades & chordclaw)",
-            "StatlineRef": "Sicarian Ruststalkers",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "transonic blades & chordclaw"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 1,
-              "Max": 1
-            },
-            "ModelName": "Sicarian Ruststalker Princeps (Transonic razor & chordclaw)",
+            "ModelName": "Sicarian Ruststalker Princeps",
             "StatlineRef": "Sicarian Ruststalkers",
             "Keywords": [],
             "Wargear": [
@@ -5948,7 +5873,21 @@
                 "InitialWargear": [
                   "transonic razor & chordclaw"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "transonic razor & chordclaw"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "transonic blades & chordclaw"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -5957,7 +5896,7 @@
               "Min": 4,
               "Max": 9
             },
-            "ModelName": "Sicarian Ruststalker (Transonic razor & chordclaw)",
+            "ModelName": "Sicarian Ruststalker",
             "StatlineRef": "Sicarian Ruststalkers",
             "Keywords": [],
             "Wargear": [
@@ -5965,24 +5904,21 @@
                 "InitialWargear": [
                   "transonic razor & chordclaw"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 4,
-              "Max": 9
-            },
-            "ModelName": "Sicarian Ruststalker (Transonic blades)",
-            "StatlineRef": "Sicarian Ruststalkers",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "transonic blades"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 9,
+                    "Replaces": [
+                      "transonic razor & chordclaw"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "transonic blades"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -6163,13 +6099,18 @@
       "Points": [
         {
           "UnitCount": 1,
-          "ModelCount": 10,
-          "Cost": 160
+          "ModelCount": 5,
+          "Cost": 75
         },
         {
           "UnitCount": 1,
-          "ModelCount": 20,
+          "ModelCount": 10,
           "Cost": 160
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 5,
+          "Cost": 75
         },
         {
           "UnitCount": 2,
@@ -6177,18 +6118,13 @@
           "Cost": 160
         },
         {
-          "UnitCount": 2,
-          "ModelCount": 20,
-          "Cost": 160
+          "UnitCount": 3,
+          "ModelCount": 5,
+          "Cost": 85
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 170
-        },
-        {
-          "UnitCount": 3,
-          "ModelCount": 20,
           "Cost": 170
         }
       ]
@@ -6442,7 +6378,7 @@
           {
             "Limit": {
               "Min": 9,
-              "Max": 14
+              "Max": 9
             },
             "ModelName": "Skitarii Ranger",
             "StatlineRef": "Skitarii Rangers",
@@ -6501,12 +6437,7 @@
                         "Items": [
                           "enhanced data-tether"
                         ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Options": [
+                      },
                       {
                         "Items": [
                           "omnispex"
@@ -6556,7 +6487,12 @@
           "Text": "Ranged weapons equipped by models in the bearer’s unit have the IGNORES COVER ability."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Wargear restriction",
+          "Text": "The model equipped with an enhanced data-tether or omnispex must retain its galvanic rifle."
+        }
+      ],
       "Keywords": [
         "Rangers",
         "Imperium",
@@ -6883,10 +6819,6 @@
         {
           "ModelCount": 10,
           "Cost": 85
-        },
-        {
-          "ModelCount": 15,
-          "Cost": 85
         }
       ]
     },
@@ -6941,7 +6873,7 @@
           {
             "Limit": {
               "Min": 9,
-              "Max": 14
+              "Max": 9
             },
             "ModelName": "Skitarii Vanguard",
             "StatlineRef": "Skitarii Vanguard",
@@ -6998,17 +6930,12 @@
                     "Options": [
                       {
                         "Items": [
-                          "omnispex"
+                          "enhanced data-tether"
                         ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Options": [
+                      },
                       {
                         "Items": [
-                          "enhanced data-tether"
+                          "omnispex"
                         ]
                       }
                     ]
@@ -7055,7 +6982,12 @@
           "Text": "Each time you select the bearer’s unit as the target of a Stratagem, roll one D6: on a 5+, you gain 1CP."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Wargear restriction",
+          "Text": "The model equipped with an enhanced data-tether or omnispex must retain its radium carbine."
+        }
+      ],
       "Keywords": [
         "Vanguard",
         "Imperium",
@@ -7380,10 +7312,6 @@
       "Points": [
         {
           "ModelCount": 10,
-          "Cost": 85
-        },
-        {
-          "ModelCount": 15,
           "Cost": 85
         }
       ]
@@ -8114,6 +8042,10 @@
           "Cost": 55
         },
         {
+          "ModelCount": 2,
+          "Cost": 95
+        },
+        {
           "ModelCount": 3,
           "Cost": 140
         }
@@ -8319,6 +8251,10 @@
         {
           "ModelCount": 1,
           "Cost": 60
+        },
+        {
+          "ModelCount": 2,
+          "Cost": 120
         },
         {
           "ModelCount": 3,
