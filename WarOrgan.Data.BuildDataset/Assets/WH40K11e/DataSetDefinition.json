@@ -740,7 +740,7 @@
       "Description": "Apply the current Cleave weapon rule using the value shown."
     },
     {
-      "Regex": "^(?:Conversion|Harpooned|Hooked|Linked Fire|Overcharge|Psychic Assassin|Reverberating Summons)$",
+      "Regex": "^(?:Conversion|Doctrina Imperatives|Harpooned|Hooked|Linked Fire|Overcharge|Psychic Assassin|Reverberating Summons)$",
       "Description": "A faction weapon ability; see the faction's datasheet or army rules."
     }
   ],
