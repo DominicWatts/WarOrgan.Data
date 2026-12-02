@@ -12744,25 +12744,6 @@
                   "chainblade",
                   "bolt pistol"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 9,
-              "Max": 19
-            },
-            "ModelName": "Berzerker",
-            "StatlineRef": "Khorne Berzerkers",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "plasma pistol - standard",
-                  "plasma pistol - supercharge",
-                  "chainblade"
-                ],
                 "Options": [
                   {
                     "Max": 4,
@@ -12780,15 +12761,29 @@
                   {
                     "Max": 4,
                     "Replaces": [
-                      "plasma pistol - standard",
-                      "plasma pistol - supercharge",
-                      "chainblade"
+                      "chainblade",
+                      "bolt pistol"
                     ],
                     "Options": [
                       {
                         "Items": [
-                          "bolt pistol",
-                          "khornate eviscerator"
+                          "khornate eviscerator",
+                          "plasma pistol - standard",
+                          "plasma pistol - supercharge"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 4,
+                    "Replaces": [
+                      "bolt pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "plasma pistol - standard",
+                          "plasma pistol - supercharge"
                         ]
                       }
                     ]
@@ -13044,11 +13039,11 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 19,
-          "Cost": 330
+          "ModelCount": 10,
+          "Cost": 170
         },
         {
-          "ModelCount": 39,
+          "ModelCount": 20,
           "Cost": 330
         }
       ]
