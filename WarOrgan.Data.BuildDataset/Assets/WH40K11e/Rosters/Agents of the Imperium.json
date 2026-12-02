@@ -11439,7 +11439,7 @@
           "Category": "Daemon Hunters – Wargear Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your opponent’s Shooting phase orthe Fight phase, just after an enemy unit has selected its targets.",
+          "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One GREY KNIGHTS TERMINATOR SQUAD unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
         },
@@ -11699,19 +11699,19 @@
           "Phase": "Charge",
           "When": "End of your opponent’s Charge phase.",
           "Target": "One AGENTS OF THE IMPERIUM INFANTRY unit from your army that is within 6\" of one or more enemy units and would be eligible to declare a charge against one or more of those enemy units.",
-          "Effect": "Your unit can declare a charge. When doing so, you must select one or more of those enemy units as the targets of that charge. In addition, if it is a CALLIDUS ASSASSIN unit and it makes a Charge move as a result of this Stratagem, until the end of the turn, each time a model in your unit makes a melee attack, add 1 to the Wound roll"
+          "Effect": "Your unit can declare a charge. When doing so, you must select one or more of those enemy units as the targets of that charge. In addition, if it is a CALLIDUS ASSASSIN unit and it makes a Charge move as a result of this Stratagem, until the end of the turn, each time a model in your unit makes a melee attack, add 1 to the Wound roll."
         }
       ],
       "Enhancements": [
         {
           "Name": "Decoy Targets",
           "Description": "CALLIDUS ASSASSIN models only. Twice per battle, in your Movement phase, you can select one other friendly INFANTRY model that is on the battlefield and not within Engagement Range of one or more enemy units. The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and this model is removed from the battlefield and set up again as close as possible to where that destroyed model was and not within Engagement Range of one or more enemy units. This ability cannot be used more than once in the same battle round.",
-          "Cost": 15,
+          "Cost": 40,
           "Features": "None",
-          "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "DNU"
+          "RequiredUnitNames": [
+            "Callidus Assassin"
           ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -11719,25 +11719,25 @@
         {
           "Name": "Esoteric Explosives",
           "Description": "CULEXUS ASSASSIN models only. Each time this model is targeted with the Grenades Stratagem, 1 mortal wound is inflicted for each D6 roll of 3+ instead of for each 4+.",
-          "Cost": 10,
+          "Cost": 40,
           "Features": "None",
-          "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "DNU"
+          "RequiredUnitNames": [
+            "Culexus Assassin"
           ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
         },
         {
           "Name": "Intraneural Biotech",
-          "Description": "EVERSOR ASSASSIN models only. Once per battle round, you can target this model with the Heroic Intervention or Counter‑offensive Stratagem for 0CP, and can do so even if you have already used that Stratagem on a different unit this phase.",
-          "Cost": 15,
+          "Description": "EVERSOR ASSASSIN models only. You can target this unit with the Heroic Intervention Stratagem, regardless of any other uses of that Stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that Stratagem on other units this phase.",
+          "Cost": 35,
           "Features": "None",
-          "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "DNU"
+          "RequiredUnitNames": [
+            "Eversor Assassin"
           ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -11745,12 +11745,12 @@
         {
           "Name": "Micromelta Rounds",
           "Description": "VINDICARE ASSASSIN models only. This model’s exitus rifle has the [ANTI‑MONSTER 4+] and [ANTI‑VEHICLE 4+] abilities.",
-          "Cost": 20,
+          "Cost": 45,
           "Features": "None",
-          "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "DNU"
+          "RequiredUnitNames": [
+            "Vindicare Assassin"
           ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
