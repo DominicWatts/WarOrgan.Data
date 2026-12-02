@@ -7674,6 +7674,7 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
+            "Faction: World Eaters",
             "Infantry"
           ],
           "RequiredOneOfKeywords": [],
@@ -7715,7 +7716,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Blood Tithe",
-        "Text": "Each time a BLOOD LEGIONS or WORLD EATERS unit from your army destroys an enemy unit, roll one D6; on a 3+, you gain 1 Blood Tithe point (BTP). At the start of the Command phase, you can spend 1 or more of your BTP to activate one of the following abilities until the end of the battle.\n\n\n**Enraged Abjuration [2BTP]**\nBLOOD LEGIONS and WORLD EATERS models from your army have the Feel No Pain 5+ ability against Psychic Attacks and mortal wounds.\n\n\n**Daemonic Rage [3BTP]**\nMelee weapons equipped by BLOOD LEGIONS units from your army have the [Lance] ability.\n\n\n**Boon of Blood [4BTP]**\nBLOOD LEGIONS units from your army have a 4+ invulnerable save.\n\n\n**Might of Khorne [5BTP]**\nBLOOD LEGIONS units from your army gain the Blessings of Khorne ability."
+        "Text": "Each time a BLOOD LEGIONS or WORLD EATERS unit from your army destroys an enemy unit, roll one D6; on a 3+, you gain 1 Blood Tithe point (BTP). At the start of the Command phase, you can spend 1 or more of your BTP to activate one of the following abilities until the end of the battle.\n\n\n**Enraged Abjuration [2BTP]**\nBLOOD LEGIONS and WORLD EATERS models from your army have the Feel No Pain 5+ ability against Psychic Attacks and mortal wounds.\n\n\n**Daemonic Rage [3BTP]**\nMelee weapons equipped by BLOOD LEGIONS units from your army have the [LANCE] ability.\n\n\n**Boon of Blood [4BTP]**\nBLOOD LEGIONS units from your army have a 4+ invulnerable save.\n\n\n**Might of Khorne [5BTP]**\nBLOOD LEGIONS units from your army gain the Blessings of Khorne ability."
       },
       "ForceDispositions": [
         "Reconnaissance"
