@@ -7964,7 +7964,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Rush to the Fray",
-        "Text": "Each time a WORLD EATERS unit from your army disembarks from a TRANSPORT, until then end of the turn, add 1 to Charge rolls made for that unit and that unit's melee weapons have the [Lance] ability."
+        "Text": "Each time a WORLD EATERS unit from your army disembarks from a TRANSPORT, until the end of the turn, add 1 to Charge rolls made for that unit and that unit's melee weapons have the [LANCE] ability."
       },
       "ForceDispositions": [
         "Take and Hold"
@@ -8143,6 +8143,7 @@
           "Features": "Upgrade",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
+            "Faction: World Eaters",
             "Vehicle"
           ],
           "RequiredOneOfKeywords": [],
