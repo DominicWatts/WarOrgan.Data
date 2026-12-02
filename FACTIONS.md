@@ -9,11 +9,11 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 |---|---:|---:|---|---|---|---|---|---:|
 | Genestealer Cults | 24/24 (100%) | 1/1 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/2 (100%) |
 | Tyranids | 52/52 (100%) | 5/5 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/2 (100%) |
-| Astra Militarum | 72/72 (100%) | 63/63 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/4 (100%) |
+| Astra Militarum | 72/72 (100%) | 63/63 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/5 (80%) |
 | Adepta Sororitas | 33/33 (100%) | 5/5 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 (100%) |
 | Adeptus Custodes | 29/29 (100%) | 7/7 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/3 (67%) |
-| Adeptus Mechanicus | 34/34 (100%) | 3/3 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/7 (29%) |
-| Agents of the Imperium | 29/29 (100%) | 11/11 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 2/7 (29%) |
+| Adeptus Mechanicus | 34/34 (100%) | 4/4 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 6/7 (86%) |
+| Agents of the Imperium | 28/28 (100%) | 11/11 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/6 (33%) |
 | Grey Knights | 26/26 (100%) | 5/5 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/8 (38%) |
 | Imperial Knights | 22/22 (100%) | 0/0 (n/a) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/9 (33%) |
 | Space Marines | 72/72 (100%) | 72/72 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 14/16 (88%) |
@@ -44,7 +44,9 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
-- Adeptus Mechanicus: 1.5.40 audits all ten detachments and the roster (issues 75-77). Leader/Support links are blocked (issue 78) and the X-101 Legends datasheet is tracked separately (issue 355).
+- Adeptus Mechanicus: 1.5.41 adds the X-101 Legends datasheet (issue 355). Version 1.5.40 audits all ten detachments and the roster (issues 75-77). Leader/Support source conflicts remain documented in closed blocked issue 78.
+- Agents of the Imperium: 1.5.41 audits army rules, all five detachments, the roster and Leader/Support links (issues 80-83). Assigned Agents limits, Assassin enhancement eligibility and costs, Intraneural Biotech, Sanctifier loadouts and Damned Legionnaires spelling are corrected; Aquila Kill Team is removed in line with faction pack 1.3.
+- Astra Militarum: 1.5.41 gives Officers Feel No Pain 4+ while an Ogryn Bodyguard is attached (issue 302); app behaviour remains to be tested.
 - Chaos Space Marines and World Eaters: 1.5.39 corrects Forgefiend default weapons and ectoplasma cannon costs (issue 335).
 - Adeptus Custodes: 1.5.39 corrects Anathema Blademastery and Purgation Sweep title casing. Psy-Chaff Volley and Aleya's conditional Feel No Pain remain unresolved (issue 309).
 - Agents of the Imperium: 1.5.39 gives Legends Daemonhosts 40/80-point tiers for one/two models (issue 311).

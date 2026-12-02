@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-02 : 1.5.41.0 - Agents of the Imperium: army rules, all five detachments, roster and Leader/Support links audited; Assigned Agents limits, Assassin enhancement eligibility and costs, Intraneural Biotech, Sanctifier loadouts and Damned Legionnaires spelling corrected, and Aquila Kill Team removed under faction pack 1.3 (issues 80-83). Adeptus Mechanicus Legends: X-101 added at 40 points with its profiles, weapons and abilities (issue 355). Astra Militarum: an attached Ogryn Bodyguard gives Officer models Feel No Pain 4+ (issue 302).
+
 2026-12-01 : 1.5.40.0 - Adeptus Mechanicus: detachments audited, with Cantic Thrallnet and Veiled Hunter restricted to Skitarii Marshals, Inloaded Lethality to Dominus/Manipulus, the Serberys Raiders upgrade added, TL-4ø9 weapon text restored, stratagem phases and pack timing updates applied, and GW rule titles and Stealth text corrected (issues 75, 76). Roster audited, with model counts, points brackets, Dragoon brackets, Ironstrider lascannon cost, defaults and replacements, Gun Servitor weapons and Skitarii equipment corrected (issue 77).
 
 2026-12-01 : 1.5.39.0 - Chaos Space Marines and World Eaters: Forgefiends default to two Hades autocannons where applicable, and ectoplasma cannons cost 5 points each (issue 335). Adeptus Custodes: Anathema Blademastery and Purgation Sweep use GW title casing; Psy-Chaff Volley and Aleya's conditional Feel No Pain remain unresolved (issue 309). Agents of the Imperium Legends: Daemonhosts cost 40 points for one model and 80 points for two (issue 311).
