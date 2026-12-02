@@ -2,7 +2,13 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.41.0
+## Coverage in 1.5.42.0
+
+- 1.5.42 World Eaters: army rules, all eight detachments, roster and Leader/Support links audited; Blessings of Khorne, enhancement eligibility, Goretrack text and Angron's Wrathful Presence options corrected.
+
+- 1.5.42 Chaos Space Marines: allied Khorne Berzerkers now have the correct composition, points and weapon limits.
+
+- 1.5.42 Orks: Wartrakks renamed to Wartrakk to match GW.
 
 - 1.5.41 Agents of the Imperium: army rules, all five detachments, roster and Leader/Support links audited; Assigned Agents limits, Assassin enhancements, Sanctifier loadouts and faction-pack removals corrected.
 
