@@ -235,7 +235,16 @@
       "Allies": [
         {
           "FactionKeyword": "Adeptus Astartes",
-          "IsIncludedInPrimaryRoster": true
+          "IsIncludedInPrimaryRoster": true,
+          "UnitIncludeRules": [
+            {
+              "ExcludeKeywordFilter": [
+                "Scout Squad",
+                "Terminator Squad",
+                "Terminator Assault Squad"
+              ]
+            }
+          ]
         }
       ]
     },
