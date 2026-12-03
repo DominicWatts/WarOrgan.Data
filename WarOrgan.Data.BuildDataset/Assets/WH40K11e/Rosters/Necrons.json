@@ -12546,7 +12546,7 @@
       ],
       "Enhancements": [
         {
-          "Name": "Enlivened Sentinels",
+          "Name": "Enlivened Sentinels (Upgrade)",
           "Description": "Necron Warriors unit only. This unit has Scouts 5\".",
           "Cost": 20,
           "Features": "Upgrade",
@@ -12559,7 +12559,7 @@
           "RequiredAbilities": []
         },
         {
-          "Name": "Tools of Dominion",
+          "Name": "Tools of Dominion (Upgrade)",
           "Description": "Immortals unit only. This unit’s ranged attacks have [Rapid Fire 1].",
           "Cost": 15,
           "Features": "Upgrade",
@@ -12615,7 +12615,7 @@
       ],
       "Enhancements": [
         {
-          "Name": "Recursive Reanimation",
+          "Name": "Recursive Reanimation (Upgrade)",
           "Description": "Tomb Blades unit only. When this unit activates its Reanimation Protocols, +1 to the roll.",
           "Cost": 5,
           "Features": "Upgrade",
@@ -12628,7 +12628,7 @@
           "RequiredAbilities": []
         },
         {
-          "Name": "Deepening Madness",
+          "Name": "Deepening Madness (Upgrade)",
           "Description": "Destroyer Cult Mounted unit only. This unit’s ranged attacks have [Assault].",
           "Cost": 20,
           "Features": "Upgrade",
@@ -12697,6 +12697,11 @@
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
+        },
+        {
+          "Name": "Mortality Shroud (Aura) (Upgrade)",
+          "Cost": 10,
+          "Description": "Obelisk unit only. In your opponent’s Battle‑shock step, if an enemy unit within 8\" of this unit is below starting strength, that enemy unit makes a battle‑shock roll."
         }
       ],
       "Effects": []
