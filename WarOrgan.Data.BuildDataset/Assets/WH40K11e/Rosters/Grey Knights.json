@@ -1257,28 +1257,10 @@
                   "nemesis force weapon",
                   "storm bolter"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 9
-            },
-            "ModelName": "Terminator with Ancient's Banner",
-            "StatlineRef": "Terminator",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "ancient's banner",
-                  "storm bolter",
-                  "nemesis force weapon"
-                ],
                 "Options": [
                   {
-                    "Max": 9,
+                    "Max": 1,
+                    "PerXModels": 5,
                     "Replaces": [
                       "storm bolter"
                     ],
@@ -1290,67 +1272,56 @@
                       },
                       {
                         "Items": [
-                          "psycannon"
+                          "psilencer"
                         ]
                       },
                       {
                         "Items": [
-                          "psilencer"
+                          "psycannon"
                         ]
                       }
                     ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 9
-            },
-            "ModelName": "Terminator with Narthecium",
-            "StatlineRef": "Terminator",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "apothecary's narthecium",
-                  "nemesis force weapon"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 9
-            },
-            "ModelName": "Terminator with Heavy Weapon",
-            "StatlineRef": "Terminator",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "nemesis force weapon"
-                ],
-                "Options": [
+                  },
                   {
-                    "Max": 9,
+                    "Max": 1,
+                    "Replaces": [
+                      "storm bolter"
+                    ],
                     "Options": [
                       {
                         "Items": [
+                          "apothecary's narthecium"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "storm bolter"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "ancient's banner",
+                          "storm bolter"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "ancient's banner",
                           "incinerator"
                         ]
                       },
                       {
                         "Items": [
+                          "ancient's banner",
                           "psilencer"
                         ]
                       },
                       {
                         "Items": [
+                          "ancient's banner",
                           "psycannon"
                         ]
                       }
@@ -1636,11 +1607,19 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 13,
-          "Cost": 380
+          "ModelCount": 4,
+          "Cost": 150
         },
         {
-          "ModelCount": 37,
+          "ModelCount": 5,
+          "Cost": 185
+        },
+        {
+          "ModelCount": 8,
+          "Cost": 315
+        },
+        {
+          "ModelCount": 10,
           "Cost": 380
         }
       ]
@@ -3364,6 +3343,7 @@
                 "Options": [
                   {
                     "Max": 1,
+                    "PerXModels": 5,
                     "Replaces": [
                       "nemesis force weapon",
                       "storm bolter"
@@ -5180,28 +5160,10 @@
                   "nemesis force weapon",
                   "storm bolter"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 9
-            },
-            "ModelName": "Paladin with Ancient's Banner",
-            "StatlineRef": "Paladin",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "ancient's banner",
-                  "storm bolter",
-                  "nemesis force weapon"
-                ],
                 "Options": [
                   {
-                    "Max": 9,
+                    "Max": 2,
+                    "PerXModels": 5,
                     "Replaces": [
                       "storm bolter"
                     ],
@@ -5213,73 +5175,62 @@
                       },
                       {
                         "Items": [
-                          "psycannon"
+                          "psilencer"
                         ]
                       },
                       {
                         "Items": [
-                          "psilencer"
+                          "psycannon"
                         ]
                       }
                     ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 9
-            },
-            "ModelName": "Paladin with Heavy Weapon",
-            "StatlineRef": "Paladin",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "nemesis force weapon"
-                ],
-                "Options": [
+                  },
                   {
-                    "Max": 9,
+                    "Max": 1,
+                    "Replaces": [
+                      "storm bolter"
+                    ],
                     "Options": [
                       {
                         "Items": [
+                          "apothecary's narthecium"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "storm bolter"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "ancient's banner",
+                          "storm bolter"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "ancient's banner",
                           "incinerator"
                         ]
                       },
                       {
                         "Items": [
-                          "psycannon"
+                          "ancient's banner",
+                          "psilencer"
                         ]
                       },
                       {
                         "Items": [
-                          "psilencer"
+                          "ancient's banner",
+                          "psycannon"
                         ]
                       }
                     ]
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 9
-            },
-            "ModelName": "Paladin with Narthecium",
-            "StatlineRef": "Paladin",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "apothecary's narthecium",
-                  "nemesis force weapon"
-                ],
-                "Options": []
               }
             ]
           }
@@ -5560,32 +5511,62 @@
       "Points": [
         {
           "UnitCount": 1,
-          "ModelCount": 13,
-          "Cost": 490
+          "ModelCount": 4,
+          "Cost": 185
         },
         {
           "UnitCount": 1,
-          "ModelCount": 37,
+          "ModelCount": 5,
+          "Cost": 230
+        },
+        {
+          "UnitCount": 1,
+          "ModelCount": 8,
+          "Cost": 385
+        },
+        {
+          "UnitCount": 1,
+          "ModelCount": 10,
           "Cost": 490
         },
         {
           "UnitCount": 2,
-          "ModelCount": 13,
-          "Cost": 490
+          "ModelCount": 4,
+          "Cost": 185
         },
         {
           "UnitCount": 2,
-          "ModelCount": 37,
+          "ModelCount": 5,
+          "Cost": 230
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 8,
+          "Cost": 385
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 10,
           "Cost": 490
         },
         {
           "UnitCount": 3,
-          "ModelCount": 13,
-          "Cost": 530
+          "ModelCount": 4,
+          "Cost": 225
         },
         {
           "UnitCount": 3,
-          "ModelCount": 37,
+          "ModelCount": 5,
+          "Cost": 270
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 8,
+          "Cost": 425
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 10,
           "Cost": 530
         }
       ]
@@ -6007,6 +5988,7 @@
                 "Options": [
                   {
                     "Max": 2,
+                    "PerXModels": 5,
                     "Replaces": [
                       "nemesis force weapon",
                       "storm bolter"
@@ -6714,6 +6696,16 @@
                       {
                         "Items": [
                           "hunter-killer missile"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "storm bolter"
                         ]
                       }
                     ]
@@ -8237,40 +8229,31 @@
                   "nemesis force weapon",
                   "storm bolter"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 4,
-              "Max": 9
-            },
-            "ModelName": "Grey Knight with Heavy Weapon",
-            "StatlineRef": "Strike Squad",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "close combat weapon"
-                ],
                 "Options": [
                   {
-                    "Max": 9,
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Replaces": [
+                      "nemesis force weapon",
+                      "storm bolter"
+                    ],
                     "Options": [
                       {
                         "Items": [
+                          "close combat weapon",
                           "incinerator"
                         ]
                       },
                       {
                         "Items": [
-                          "psycannon"
+                          "close combat weapon",
+                          "psilencer"
                         ]
                       },
                       {
                         "Items": [
-                          "psilencer"
+                          "close combat weapon",
+                          "psycannon"
                         ]
                       }
                     ]
@@ -8548,11 +8531,11 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 9,
-          "Cost": 250
+          "ModelCount": 5,
+          "Cost": 125
         },
         {
-          "ModelCount": 19,
+          "ModelCount": 10,
           "Cost": 250
         }
       ]
