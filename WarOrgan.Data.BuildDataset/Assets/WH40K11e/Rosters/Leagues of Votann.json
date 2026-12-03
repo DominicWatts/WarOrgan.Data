@@ -7776,7 +7776,7 @@
           "Phase": "Shooting",
           "When": "Your Shooting phase, just after a LEAGUES OF VOTANN VEHICLE unit from your army has shot.",
           "Target": "That LEAGUES OF VOTANN VEHICLE unit.",
-          "Effect": "Select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a LEAGUES OF VOTANN INFANTRY model from your army makes an attack that targets that enemy unit, re‑roll a Hit roll of 1."
+          "Effect": "Select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a LEAGUES OF VOTANN INFANTRY model from your army makes an attack that targets that enemy unit, re-roll a Hit roll of 1."
         },
         {
           "Name": "Inexorable Efficiency",
@@ -7809,7 +7809,7 @@
       "Enhancements": [
         {
           "Name": "Tactical Alchemy",
-          "Description": "In your Command phase, if the bearer's unit is in range of one or more objective markers you control that are not in your deployment zone, you can spend 1YP. If you do, roll one D6: on a 4+, you gain 1CP.",
+          "Description": "KÂHL model only. In your Command phase, if the bearer’s unit is within range of one or more objective markers you control that are not within your deployment zone, you can spend 1YP. If you do, roll one D6: on a 4+, you gain 1CP.",
           "Cost": 10,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -7821,8 +7821,8 @@
           "RequiredAbilities": []
         },
         {
-          "Name": "Trivârg Cyber Implant",
-          "Description": "In your Shooting phase, each time the bearer's unit is selected to shoot, if it disembarked from a TRANSPORT this turn, or if you spend 2YP, until the end of the phase, ranged weapons equipped by model in that unit have the [SUSTAINED HITS 2] ability.",
+          "Name": "Trivärg Cyber Implant",
+          "Description": "LEAGUES OF VOTANN model only. In your Shooting phase, each time the bearer’s unit is selected to shoot, if it disembarked from a TRANSPORT this turn, or if you spend 2YP, until the end of the phase, ranged weapons equipped by models in that unit have the [SUSTAINED HITS 2] ability.",
           "Cost": 40,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -7833,7 +7833,7 @@
         },
         {
           "Name": "Precursive Judgement",
-          "Description": "While the bearer's unit is wholly within 6\" of one or more friendly LEAGUES OF VOTANN TRANSPORT units, you can target the bearer's unit with the Fire Overwatch Stratagem for 0CP and hits are scored on an unmodified Hit roll of 5+ while resolving that Stratagem.",
+          "Description": "KÂHL model only. While the bearer’s unit is wholly within 6\" of one or more friendly LEAGUES OF VOTANN TRANSPORT units, you can target the bearer’s unit with the Fire Overwatch Stratagem for 0CP and hits are scored on unmodified Hit rolls of 5+ while resolving that Stratagem.",
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -7846,12 +7846,12 @@
         },
         {
           "Name": "Signature Restoration",
-          "Description": "Each time a friendly LEAGUES OF VOTANN model is repaired using the bearer's Forgewrought Expertise ability, that model regains one additional lost wound.",
+          "Description": "IRON-MASTER model only. Each time a friendly LEAGUES OF VOTANN model is repaired using the bearer’s Forgewrought Expertise ability, that model regains 1 additional lost wound.",
           "Cost": 5,
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Brôkhyr Iron-master"
+            "Brôkhyr"
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
@@ -7887,7 +7887,7 @@
           "Phase": "Fight",
           "When": "The Fight phase",
           "Target": "One LEAGUES OF VOTANN INFANTRY unit from your army that has not been selected to fight this phase.",
-          "Effect": "Each time you use this Stratagem, you can spend 3YP. Until the end of the phase, each time a model in your unit makes an attack, re‑roll a Hit roll of 1 and re‑roll a Wound roll of 1. If you spent YP during this usage of this Stratagem, you can re‑roll a Hit roll of 1 and re‑roll the Wound roll instead."
+          "Effect": "Each time you use this Stratagem, you can spend 3YP. Until the end of the phase, each time a model in your unit makes an attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1. If you spent YP during this usage of this Stratagem, you can re-roll a Hit roll of 1 and re-roll the Wound roll instead."
         },
         {
           "Name": "Grand Artifice",
@@ -7905,7 +7905,7 @@
           "Phase": "Shooting",
           "When": "Your Shooting phase.",
           "Target": "One LEAGUES OF VOTANN INFANTRY unit from your army that has not been selected to shoot this phase.",
-          "Effect": "Each time you use this Stratagem, you can spend 3YP. Until the end of the phase, each time a model in your unit makes an attack, re‑roll a Hit roll of 1 and re‑roll a Wound roll of 1. If you spent YP during this usage of this Stratagem, you can re‑roll the Hit roll and re‑roll a Wound roll of 1 instead."
+          "Effect": "Each time you use this Stratagem, you can spend 3YP. Until the end of the phase, each time a model in your unit makes an attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1. If you spent YP during this usage of this Stratagem, you can re-roll the Hit roll and re-roll a Wound roll of 1 instead."
         },
         {
           "Name": "New Horizons",
@@ -7929,7 +7929,7 @@
       "Enhancements": [
         {
           "Name": "Mercenary Prospector",
-          "Description": "Each time an enemy unit is destroyed by the bearer’s unit, gain 2YP.",
+          "Description": "KÂHL model only. Each time an enemy unit is destroyed by the bearer’s unit, gain 2YP.",
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -7942,7 +7942,7 @@
         },
         {
           "Name": "Metaphysical Brokerage",
-          "Description": "At the end of your turn, if the bearer is on the battlefield and you gained fewer than 3YP this turn, you gain an amount of YP equal to the difference.",
+          "Description": "MEMNYR STRATEGIST model only. At the end of your turn, if the bearer is on the battlefield and you gained fewer than 3YP this turn, you gain an amount of YP equal to the difference.",
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -7955,7 +7955,7 @@
         },
         {
           "Name": "Etacarn SB9 Targeting Implant",
-          "Description": "Each time a model in the bearer’s unit makes an attack, re‑roll a Hit roll of 1. Each time the bearer’s unit is selected to shoot or fight, you can spend 3YP. If you do, until the end of the phase, each time a model in the bearer’s unit makes an attack, that attack has the [SUSTAINED HITS 1] ability.",
+          "Description": "LEAGUES OF VOTANN model only. Each time a model in the bearer’s unit makes an attack, re-roll a Hit roll of 1. Each time the bearer’s unit is selected to shoot or fight, you can spend 3YP. If you do, until the end of the phase, each time a model in the bearer’s unit makes an attack, that attack has the [SUSTAINED HITS 1] ability.",
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -7966,7 +7966,7 @@
         },
         {
           "Name": "Asset Manipulator",
-          "Description": "At the start of the Command phase, you can spend 3YP. If you do, until the end of the turn, while an enemy unit is within 3” of the bearer, subtract 1 from the Objective Control characteristic of models in that enemy unit.",
+          "Description": "LEAGUES OF VOTANN model only. At the start of the Command phase, you can spend 3YP. If you do, until the end of the turn, while an enemy unit is within 3\" of the bearer, subtract 1 from the Objective Control characteristic of models in that enemy unit.",
           "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -7995,8 +7995,8 @@
           "CPCost": 1,
           "Phase": "Shooting",
           "When": "Start of your Shooting phase.",
-          "Target": "Up to two friendly <k>Sagitaur</k> units.",
-          "Effect": "Select one enemy unit. Your units’ ranged attacks that target that enemy unit can:\r<ul><li>Re‑roll <b>hit rolls</b> of 1.</li>\r<li>Re-roll <b>wound rolls</b> of 1.</li></ul>"
+          "Target": "Up to two friendly Sagitaur units.",
+          "Effect": "Select one enemy unit. Your units’ ranged attacks that target that enemy unit can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1."
         },
         {
           "Name": "Outflanking Armour",
@@ -8004,23 +8004,23 @@
           "CPCost": 1,
           "Phase": "Movement",
           "When": "End of your opponent’s Movement phase, from the second battle round onwards.",
-          "Target": "Up to two friendly <k>Sagitaur</k> units in <b>strategic reserves</b>.",
-          "Effect": "Your units each make an <b>ingress move</b>."
+          "Target": "Up to two friendly Sagitaur units in strategic reserves.",
+          "Effect": "Your units each make an ingress move."
         },
         {
           "Name": "Built To Last",
           "Category": "Armoured Trailblazers Stratagem",
           "CPCost": 1,
           "Phase": "Shooting or Fight",
-          "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly <k>Sagitaur</k> unit.",
-          "Target": "That <k>Sagitaur</k> unit.",
-          "Effect": "Ranged attacks that target your unit with a <b>S</b> greater than your unit’s <b>T</b> have -1 to <b>wound rolls</b>."
+          "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Sagitaur unit.",
+          "Target": "That Sagitaur unit.",
+          "Effect": "Ranged attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
         }
       ],
       "Enhancements": [
         {
-          "Name": "Saturation Rounds",
-          "Description": "<k>Sagitaur</k> unit only. This unit’s ranged attacks have <k>[Ignores Cover]</k>.",
+          "Name": "Saturation Rounds (Upgrade)",
+          "Description": "Sagitaur unit only. This unit’s ranged attacks have [Ignores Cover].",
           "Cost": 15,
           "Features": "Upgrade",
           "RequiredUnitNames": [
@@ -8032,8 +8032,8 @@
           "RequiredAbilities": []
         },
         {
-          "Name": "Optimised Attack Lines",
-          "Description": "<k>Sagitaur</k> unit only. This unit has <k>Mobile</k>.",
+          "Name": "Optimised Attack Lines (Upgrade)",
+          "Description": "Sagitaur unit only. This unit has Mobile.",
           "Cost": 15,
           "Features": "Upgrade",
           "RequiredUnitNames": [
@@ -8063,18 +8063,18 @@
           "Category": "Farseekers Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your Shooting phase, when a friendly <k>Hernkyn</k> unit is <b>selected to shoot</b>.",
-          "Target": "That <k>Hernkyn</k> unit.",
-          "Effect": "Your unit’s ranged attacks have <k>[Lethal Hits]</k>."
+          "When": "Your Shooting phase, when a friendly Hernkyn unit is selected to shoot.",
+          "Target": "That Hernkyn unit.",
+          "Effect": "Your unit’s ranged attacks have [Lethal Hits]."
         },
         {
           "Name": "Economy of Motion",
           "Category": "Farseekers Stratagem",
           "CPCost": 1,
           "Phase": "Movement",
-          "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly <b>unengaged</b> <k>PIONEERS</k> unit.",
-          "Target": "That <k>PIONEERS</k> unit.",
-          "Effect": "Your unit can make a <b>normal move</b> of up to D3+3\"."
+          "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged PIONEERS unit.",
+          "Target": "That PIONEERS unit.",
+          "Effect": "Your unit can make a normal move of up to D3+3\"."
         },
         {
           "Name": "Scornful Analysis",
@@ -8082,14 +8082,14 @@
           "CPCost": 1,
           "Phase": "Shooting",
           "When": "Start of your Shooting phase.",
-          "Target": "One friendly <k>Hernkyn</k> unit.",
-          "Effect": "Select one <b>visible</b> enemy unit within 12\" of your unit. Friendly <k>Leagues of Votann</k> units’ attacks that target that enemy unit have <k>[Ignores Cover]</k>."
+          "Target": "One friendly Hernkyn unit.",
+          "Effect": "Select one visible enemy unit within 12\" of your unit. Friendly Leagues of Votann units’ attacks that target that enemy unit have [Ignores Cover]."
         }
       ],
       "Enhancements": [
         {
-          "Name": "Pan-spectral Lockons",
-          "Description": "In your Shooting phase, you can select one visible enemy unit within 12\" of this unit. That enemy unit is spotted:\n- While a unit is spotted, that unit has +3\" detection range.",
+          "Name": "Pan-spectral Lockons (Upgrade)",
+          "Description": "PIONEERS unit only. In your Shooting phase, you can select one visible enemy unit within 12\" of this unit. That enemy unit is spotted:While a unit is spotted, that unit has +3\" detection range.",
           "Cost": 10,
           "Features": "Upgrade",
           "RequiredUnitNames": [],
@@ -8099,8 +8099,8 @@
           "RequiredAbilities": []
         },
         {
-          "Name": "Shroudwërke Talismans",
-          "Description": "This unit has -3\" detection range.",
+          "Name": "Shroudwërke Talismans (Upgrade)",
+          "Description": "Yaegirs unit only. This unit has -3\" detection range.",
           "Cost": 15,
           "Features": "Upgrade",
           "RequiredUnitNames": [],
@@ -8117,7 +8117,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Avatars of the Ancestors",
-        "Text": "Friendly KÂHL/EINHYR CHAMPION/EINHYR HEARTHGUARD/ÛTHAR THE DESTINED units’ ranged attacks that target a unit within 9\" can re‑roll wound rolls of 1."
+        "Text": "Friendly KÂHL/EINHYR CHAMPION/EINHYR HEARTHGUARD/ÛTHAR THE DESTINED units’ ranged attacks that target a unit within 9\" can re-roll wound rolls of 1.\n\nThis detachment has the HEARTHGUARD tag and cannot be taken with another HEARTHGUARD detachment."
       },
       "Tags": [
         "HEARTHGUARD",
@@ -8132,33 +8132,33 @@
           "Category": "Hearthguard Covenant Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your Shooting phase, when a friendly <k>Einhyr Hearthguard</k> unit is <b>selected to shoot</b>.",
-          "Target": "That <k>Einhyr Hearthguard</k> unit.",
-          "Effect": "Your unit’s ranged attacks have:\r<ul><li>+1 <b>S</b>.</li>\r<li>If you spend 1 <b>YP</b>, <k>[Sustained Hits 1]</k>.</li></ul>"
+          "When": "Your Shooting phase, when a friendly Einhyr Hearthguard unit is selected to shoot.",
+          "Target": "That Einhyr Hearthguard unit.",
+          "Effect": "Your unit’s ranged attacks have:\n- +1 S.\n- If you spend 1 YP, [Sustained Hits 1]."
         },
         {
           "Name": "Materialisation Matrices",
           "Category": "Hearthguard Covenant Stratagem",
           "CPCost": 1,
           "Phase": "Movement",
-          "When": "Your Movement phase, when a friendly <k>Einhyr Hearthguard</k> unit with <b>Deep Strike</b> is selected to make an <b>ingress move</b>.",
-          "Target": "That <k>Einhyr Hearthguard</k> unit.",
-          "Effect": "\r<ul><li>Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally from all enemy units, even if that is within your opponent’s deployment zone.</li>\r<li>Your unit is <u>not</u> <b>eligible to declare a charge</b> until the end of the turn.</li></ul>"
+          "When": "Your Movement phase, when a friendly Einhyr Hearthguard unit with Deep Strike is selected to make an ingress move.",
+          "Target": "That Einhyr Hearthguard unit.",
+          "Effect": "- Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally from all enemy units, even if that is within your opponent’s deployment zone.\n- Your unit is not eligible to declare a charge until the end of the turn."
         },
         {
           "Name": "Brëkkeknots",
           "Category": "Hearthguard Covenant Stratagem",
           "CPCost": 1,
           "Phase": "Shooting or Fight",
-          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <k>Einhyr Hearthguard</k> unit.",
-          "Target": "That <k>Einhyr Hearthguard</k> unit.",
-          "Effect": "Your unit has 4+ <b>InSv</b>."
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Einhyr Hearthguard unit.",
+          "Target": "That Einhyr Hearthguard unit.",
+          "Effect": "Your unit has 4+ InSv."
         }
       ],
       "Enhancements": [
         {
           "Name": "Ironskein",
-          "Description": "This model has +2W.",
+          "Description": "Kâhl model only. This model has +2 W.",
           "Cost": 10,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -8171,7 +8171,7 @@
         },
         {
           "Name": "High Kâhl",
-          "Description": "In the Fight phase, when a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6: on a 4+, do not remove that model from the battlefield; after this unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+          "Description": "Kâhl model only. In the Fight phase, when a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6: on a 4+, do not remove that model from the battlefield; after this unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
           "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
