@@ -244,7 +244,39 @@
                 "InitialWargear": [
                   "hideous mutations"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
+                  }
+                ]
               }
             ]
           },
@@ -266,7 +298,83 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -579,6 +687,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -715,6 +854,81 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Warp Stalker"
+            ]
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -1320,7 +1534,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -1332,18 +1556,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -1354,38 +1569,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -1754,7 +2007,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -1766,18 +2029,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -1788,38 +2042,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -2191,7 +2483,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -2203,18 +2505,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -2225,38 +2518,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -2625,7 +2956,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -2637,18 +2978,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -2659,38 +2991,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -3069,7 +3439,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -3081,18 +3461,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -3103,38 +3474,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -3539,7 +3948,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -3551,18 +3970,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -3573,38 +3983,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -3992,7 +4440,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -4004,18 +4462,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -4026,38 +4475,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -4325,12 +4812,120 @@
                 "InitialWargear": [
                   "hideous mutations"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -4574,6 +5169,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -4750,6 +5376,81 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Warp Stalker"
+            ]
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -5228,7 +5929,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -5240,18 +5951,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -5262,38 +5964,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -5702,6 +6442,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -5907,6 +6678,81 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Warp Stalker"
+            ]
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -6348,7 +7194,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -6360,18 +7216,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -6382,38 +7229,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -6683,6 +7568,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -6778,6 +7694,81 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Warp Stalker"
+            ]
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -7277,7 +8268,39 @@
                   "accursed crozius",
                   "bolt pistol"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
+                  }
+                ]
               }
             ]
           },
@@ -7299,7 +8322,83 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -7578,7 +8677,39 @@
                   "chaos icon",
                   "autopistol"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
+                  }
+                ]
               }
             ]
           },
@@ -7648,6 +8779,81 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Chaos icon"
+            ]
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -8174,7 +9380,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -8186,18 +9402,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -8208,38 +9415,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -9080,6 +10325,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -9131,7 +10407,83 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -9567,7 +10919,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -9579,18 +10941,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -9605,38 +10958,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -10197,6 +11588,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -10256,6 +11678,81 @@
             "Key": "unholy patronage upgrade",
             "DisplayName": "Unholy Patronage upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -10995,7 +12492,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -11007,18 +12514,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -11029,38 +12527,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -11613,7 +13149,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -11625,18 +13171,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -11647,38 +13184,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -11914,7 +13489,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -11926,18 +13511,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -11948,38 +13524,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -12215,7 +13829,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -12227,18 +13851,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -12249,38 +13864,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -13845,6 +15498,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -13972,6 +15656,81 @@
             "Key": "unholy patronage upgrade",
             "DisplayName": "Unholy Patronage upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -14732,7 +16491,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -14744,18 +16513,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -14766,38 +16526,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -15157,7 +16955,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -15169,18 +16977,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -15191,38 +16990,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -15431,7 +17268,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -15443,18 +17290,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -15465,38 +17303,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -16441,7 +18317,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -16453,18 +18339,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -16475,38 +18352,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -16745,6 +18660,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -16756,6 +18702,81 @@
             "Key": "unholy patronage upgrade",
             "DisplayName": "Unholy Patronage upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -17022,6 +19043,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -17169,6 +19221,81 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Voice eater"
+            ]
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -17876,7 +20003,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -17888,18 +20025,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -17910,38 +20038,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -18474,6 +20640,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -18485,6 +20682,81 @@
             "Key": "unholy patronage upgrade",
             "DisplayName": "Unholy Patronage upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -19491,6 +21763,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -19502,6 +21805,81 @@
             "Key": "unholy patronage upgrade",
             "DisplayName": "Unholy Patronage upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -19724,6 +22102,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -19821,6 +22230,81 @@
             "Key": "unholy patronage upgrade",
             "DisplayName": "Unholy Patronage upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -20363,6 +22847,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -20413,7 +22928,83 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -20778,7 +23369,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -20790,18 +23391,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -20812,38 +23404,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -21675,7 +24305,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -21687,18 +24327,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -21709,38 +24340,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -22032,7 +24701,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -22044,18 +24723,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -22074,38 +24744,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -22440,6 +25148,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -22500,7 +25239,83 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -23260,7 +26075,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -23272,18 +26097,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -23294,38 +26110,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -23536,6 +26390,37 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -23564,6 +26449,81 @@
             "Key": "unholy patronage upgrade",
             "DisplayName": "Unholy Patronage upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -23754,7 +26714,17 @@
                     "Options": [
                       {
                         "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
                           "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
                         ]
                       },
                       {
@@ -23766,18 +26736,9 @@
                         "Items": [
                           "slaanesh"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "tzeentch"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "chaos undivided"
-                        ]
                       }
-                    ]
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
                   }
                 ]
               }
@@ -23788,38 +26749,76 @@
           {
             "Key": "chaos undivided",
             "DisplayName": "Chaos Undivided",
-            "Cost": 0
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
           },
           {
             "Key": "khorne",
             "DisplayName": "Khorne",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Khorne"
-            ]
-          },
-          {
-            "Key": "nurgle",
-            "DisplayName": "Nurgle",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Nurgle"
-            ]
-          },
-          {
-            "Key": "slaanesh",
-            "DisplayName": "Slaanesh",
-            "Cost": 0,
-            "GrantsAbilities": [
-              "Slaanesh"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
             ]
           },
           {
             "Key": "tzeentch",
             "DisplayName": "Tzeentch",
             "Cost": 0,
-            "GrantsAbilities": [
-              "Tzeentch"
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
             ]
           }
         ]
@@ -24119,7 +27118,39 @@
                   "bolt pistol",
                   "power fist"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos undivided"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "khorne"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "tzeentch"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "nurgle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "slaanesh"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Pactbound Zealots"
+                  }
+                ]
               }
             ]
           },
@@ -24141,7 +27172,83 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "chaos undivided",
+            "DisplayName": "Chaos Undivided",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Chaos Undivided"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "khorne",
+            "DisplayName": "Khorne",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Khorne"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "tzeentch",
+            "DisplayName": "Tzeentch",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Tzeentch"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "nurgle",
+            "DisplayName": "Nurgle",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Nurgle"
+                ]
+              }
+            ]
+          },
+          {
+            "Key": "slaanesh",
+            "DisplayName": "Slaanesh",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Unit",
+                "Values": [
+                  "Slaanesh"
+                ]
+              }
+            ]
+          }
+        ]
       },
       "StatLines": [
         {
@@ -24426,7 +27533,10 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [],
+          "RequiredKeywords": [
+            "Faction: Heretic Astartes",
+            "Khorne"
+          ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -24437,7 +27547,10 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [],
+          "RequiredKeywords": [
+            "Faction: Heretic Astartes",
+            "Tzeentch"
+          ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -24448,7 +27561,10 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [],
+          "RequiredKeywords": [
+            "Faction: Heretic Astartes",
+            "Nurgle"
+          ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -24459,7 +27575,10 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [],
+          "RequiredKeywords": [
+            "Faction: Heretic Astartes",
+            "Slaanesh"
+          ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
