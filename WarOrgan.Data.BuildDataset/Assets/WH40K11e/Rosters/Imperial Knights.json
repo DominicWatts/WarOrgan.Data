@@ -904,34 +904,104 @@
             "Wargear": [
               {
                 "InitialWargear": [
+                  "volkite veuglaire",
+                  "graviton pulsar",
                   "armoured feet"
                 ],
                 "Options": [
                   {
-                    "Max": 2,
+                    "Max": 1,
+                    "Replaces": [
+                      "volkite veuglaire",
+                      "graviton pulsar"
+                    ],
                     "Options": [
                       {
                         "Items": [
+                          "volkite veuglaire",
                           "volkite veuglaire"
                         ]
                       },
                       {
                         "Items": [
-                          "graviton pulsar"
-                        ]
-                      },
-                      {
-                        "Items": [
+                          "volkite veuglaire",
                           "lightning lock"
                         ]
                       },
                       {
                         "Items": [
+                          "volkite veuglaire",
                           "conversion beam cannon"
                         ]
                       },
                       {
                         "Items": [
+                          "volkite veuglaire",
+                          "siege claw",
+                          "rad cleanser"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "graviton pulsar",
+                          "graviton pulsar"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "graviton pulsar",
+                          "lightning lock"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "graviton pulsar",
+                          "conversion beam cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "graviton pulsar",
+                          "siege claw",
+                          "rad cleanser"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "lightning lock",
+                          "lightning lock"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "lightning lock",
+                          "conversion beam cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "lightning lock",
+                          "siege claw",
+                          "rad cleanser"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "conversion beam cannon",
+                          "conversion beam cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "conversion beam cannon",
+                          "siege claw",
+                          "rad cleanser"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "siege claw",
+                          "rad cleanser",
                           "siege claw",
                           "rad cleanser"
                         ]
