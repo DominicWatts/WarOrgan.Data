@@ -5823,7 +5823,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 3,
-          "Cost": 50
+          "Cost": 150
         },
         {
           "UnitCount": 2,
@@ -5833,7 +5833,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 50
+          "Cost": 150
         },
         {
           "UnitCount": 3,
@@ -5843,7 +5843,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 3,
-          "Cost": 60
+          "Cost": 180
         }
       ]
     },
