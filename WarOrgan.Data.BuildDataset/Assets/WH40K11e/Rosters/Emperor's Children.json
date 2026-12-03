@@ -3044,12 +3044,32 @@
                   "duelling sabre",
                   "bolt pistol"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "icon of excess"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "icon of excess",
+            "DisplayName": "Icon of Excess",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Icon of Excess"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -5127,6 +5147,7 @@
                 "Options": [
                   {
                     "Max": 2,
+                    "PerXModels": 5,
                     "Replaces": [
                       "boltgun"
                     ],
@@ -5141,6 +5162,7 @@
                   },
                   {
                     "Max": 2,
+                    "PerXModels": 5,
                     "Replaces": [
                       "boltgun"
                     ],
@@ -5151,13 +5173,32 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "icon of excess"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "icon of excess",
+            "DisplayName": "Icon of Excess",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Icon of Excess"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -5570,7 +5611,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Internal Rivalries",
-        "Text": "EMPEROR'S CHILDREN CHARACTER units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to Advance and Charge rolls made for them.\n\nAt the start of the battle, your WARLORD's unit is your army's Favoured Champions. The first time in each player's turn that an EMPEROR'S CHILDREN CHARACTER unit from your army destroys an enemy unit, after resolving all of its attacks, that CHARACTER unit becomes your army's Favoured Champions, replacing the old one.\n\nEach time a model in your army's Favoured Champions unit makes an attack, you can re-roll the Wound roll."
+        "Text": "EMPEROR'S CHILDREN CHARACTER units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to Advance and Charge rolls made for them.\n\nAt the start of the battle, your WARLORD's unit is your army's Favoured Champions. The first time in each player's turn that an EMPEROR'S CHILDREN CHARACTER unit from your army destroys an enemy unit, after resolving all of its attacks, that CHARACTER unit becomes your army's new Favoured Champions, replacing the old one.\n\nEach time a model in your army's Favoured Champions unit makes an attack, you can re-roll the Wound roll."
       },
       "ForceDispositions": [
         "Purge the Foe"
@@ -5648,7 +5689,7 @@
         },
         {
           "Name": "Repulsed by Weakness",
-          "Description": "Each time an enemy unit (excluding MONSTER AND VEHICLE units) within Engagement Range of the bearer's unit Falls Back, models in that enemy unit must take Desperate Escape tests. When doing so, if the bearer's unit is your army's Favoured Champions, subtract 1 from each of those Desperate Escape tests.",
+          "Description": "Each time an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of the bearer's unit Falls Back, models in that enemy unit must take Desperate Escape tests. When doing so, if the bearer's unit is your army's Favoured Champions, subtract 1 from each of those Desperate Escape tests.",
           "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -5693,7 +5734,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Exquisite Swordsmanship",
-        "Text": "Each time an EMPEROR'S CHILDREN unit from your army is selected to fight, if it made a Charge move this turn, select one of the abilities below. While resolving those attacks, melee weapons equipped by models in that unit have the ability:\n- [LETHAL HITS]\n- [SUSTAINED HITS 1]"
+        "Text": "Each time an EMPEROR'S CHILDREN unit from your army is selected to fight, if it made a Charge move this turn, select one of the abilities below. While resolving those attacks, melee weapons equipped by models in that unit have that ability:\n- [LETHAL HITS]\n- [SUSTAINED HITS 1]"
       },
       "ForceDispositions": [
         "Priority Assets"
@@ -5770,7 +5811,7 @@
         },
         {
           "Name": "Blinding Speed",
-          "Description": "Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does so, until the end of the phase, models in the bearer's unit have the Fights First ability.",
+          "Description": "Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer's unit have the Fights First ability.",
           "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -5879,7 +5920,7 @@
       ],
       "Enhancements": [
         {
-          "Name": "Sublime Presence",
+          "Name": "Sublime Prescience",
           "Description": "Once per turn, in your Movement phase, the bearer can use this Enhancement. If it does, select one friendly EMPEROR'S CHILDREN TRANSPORT that is in Strategic Reserves. Until the end of the phase, for the purposes of setting up that TRANSPORT on the battlefield, treat the current battle round number as being one higher than it actually is.",
           "Cost": 25,
           "Features": "None",
@@ -5941,7 +5982,7 @@
       "Cost": 3,
       "Rule": {
         "Title": "Pledges to the Dark Prince",
-        "Text": "At the start of the battle round, if your WARLORD is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your WARLORD model suffers D3 mortal wounds.\n\nEMPEROR'S CHILDREN units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).\n\n1+: Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n3+: Each time a model in this unit makes an attack, re-roll a Wound roll of 1.\n5+: Melee weapons equipped by models in this unit have the [LETHAL HITS] and [SUSTAINED HITS 1]] abilities.\n7+: Each time a model in this unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+."
+        "Text": "At the start of the battle round, if your WARLORD is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your WARLORD model suffers D3 mortal wounds.\n\nEMPEROR'S CHILDREN units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).\n\n1+: Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n3+: Each time a model in this unit makes an attack, re-roll a Wound roll of 1.\n5+: Melee weapons equipped by models in this unit have the [LETHAL HITS] and [SUSTAINED HITS 1] abilities.\n7+: Each time a model in this unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+."
       },
       "ForceDispositions": [
         "Priority Assets",
@@ -6442,9 +6483,9 @@
           "Category": "Elegant Brutes Stratagem",
           "CPCost": 1,
           "Phase": "Shooting or Fight",
-          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <k>Emperor’s Children Terminator</k> unit.",
-          "Target": "That <k>Emperor’s Children Terminator</k> unit.",
-          "Effect": "Attacks that target your unit with a <b>S</b> greater than your unit’s <b>T</b> have -1 to <b>wound rolls</b>."
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN TERMINATOR unit.",
+          "Target": "That EMPEROR’S CHILDREN TERMINATOR unit.",
+          "Effect": "Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
         },
         {
           "Name": "Warp Plunge",
@@ -6452,17 +6493,17 @@
           "CPCost": 1,
           "Phase": "Fight",
           "When": "End of your opponent’s Fight phase.",
-          "Target": "One friendly <b>unengaged</b> <k>Emperor’s Children Terminator</k> unit.",
-          "Effect": "Place your unit in <b>strategic reserves</b>."
+          "Target": "One friendly unengaged EMPEROR’S CHILDREN TERMINATOR unit.",
+          "Effect": "Place your unit in strategic reserves."
         },
         {
           "Name": "Psychedelic Soulflame",
           "Category": "Elegant Brutes Stratagem",
           "CPCost": 1,
           "Phase": "Shooting or Fight",
-          "When": "Your Shooting phase or the Fight phase, when a friendly <k>Emperor’s Children Terminator</k> unit is <b>selected to attack</b>.",
-          "Target": "That <k>Emperor’s Children Terminator</k> unit",
-          "Effect": "Your unit’s attacks have +2 <b>S</b>."
+          "When": "Your Shooting phase or the Fight phase, when a friendly EMPEROR’S CHILDREN TERMINATOR unit is selected to attack.",
+          "Target": "That EMPEROR’S CHILDREN TERMINATOR unit",
+          "Effect": "Your unit’s attacks have +2 S."
         }
       ],
       "Enhancements": [
@@ -6476,6 +6517,19 @@
             "Faction: Emperor's Children",
             "Lord Kakophonist"
           ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Frenzied Ferocity",
+          "Description": "CHAOS TERMINATORS unit only. This unit's attacks have [SUSTAINED HITS 1].",
+          "Cost": 15,
+          "Features": "Upgrade",
+          "RequiredUnitNames": [
+            "CHAOS TERMINATORS"
+          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -6500,26 +6554,26 @@
           "CPCost": 1,
           "Phase": "Shooting",
           "When": "Start of your Shooting phase.",
-          "Target": "One friendly <k>Emperor’s Children Battleline</k> unit.",
-          "Effect": "Select one <b>visible</b> enemy unit within 12\" of your unit. That enemy unit has +6\" <b>detection range</b>."
+          "Target": "One friendly EMPEROR’S CHILDREN BATTLELINE unit.",
+          "Effect": "Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range."
         },
         {
           "Name": "Absolute Sensory Overload",
           "Category": "Frenzied Host Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your Shooting phase, when a friendly <k>Emperor’s Children Battleline</k> unit is <b>selected to shoot</b>.",
-          "Target": "That <k>Emperor’s Children Battleline</k> unit.",
-          "Effect": "Those ranged attacks do not prevent your unit from being <b>hidden</b>."
+          "When": "Your Shooting phase, when a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to shoot.",
+          "Target": "That EMPEROR’S CHILDREN BATTLELINE unit.",
+          "Effect": "Those ranged attacks do not prevent your unit from being hidden."
         },
         {
           "Name": "Possessive Mania",
           "Category": "Frenzied Host Stratagem",
           "CPCost": 1,
           "Phase": "Shooting or Fight",
-          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <k>Emperor’s Children Battleline</k> unit within range of an <b>objective</b>.",
-          "Target": "That <k>Emperor’s Children Battleline</k> unit.",
-          "Effect": "Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked."
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN BATTLELINE unit within range of an objective.",
+          "Target": "That EMPEROR’S CHILDREN BATTLELINE unit.",
+          "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
         }
       ],
       "Enhancements": [
@@ -6570,33 +6624,33 @@
           "Category": "Spectacle of Slaughter Stratagem",
           "CPCost": 1,
           "Phase": "Fight",
-          "When": "Fight phase, when a friendly <k>Flawless Blades</k> unit is <b>selected to fight</b>.",
-          "Target": "That <k>Flawless Blades</k> unit.",
-          "Effect": "Your unit’s melee attacks have <k>[Precision]</k>."
+          "When": "Fight phase, when a friendly FLAWLESS BLADES unit is selected to fight.",
+          "Target": "That FLAWLESS BLADES unit.",
+          "Effect": "Your unit’s melee attacks have [PRECISION]."
         },
         {
           "Name": "Intoxicated By Triumph",
           "Category": "Spectacle of Slaughter Stratagem",
           "CPCost": 1,
           "Phase": "Movement",
-          "When": "Your opponent’s Movement phase, when an enemy unit that was <b>engaged</b> with a friendly <k>Flawless Blades</k> unit ends a <b>fall‑back move</b>, if that <k>Flawless Blades</k> unit is <b>unengaged</b>.",
-          "Target": "That <k>Flawless Blades</k> unit.",
-          "Effect": "Your unit can make a <b>normal move</b> of up to D3+3\"."
+          "When": "Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall‑back move, if that FLAWLESS BLADES unit is unengaged.",
+          "Target": "That FLAWLESS BLADES unit.",
+          "Effect": "Your unit can make a normal move of up to D3+3\"."
         },
         {
           "Name": "Single-minded Strike",
           "Category": "Spectacle of Slaughter Stratagem",
           "CPCost": 1,
           "Phase": "Charge",
-          "When": "Your Charge phase, when a friendly <k>Flawless Blades</k> unit starts a <b>charge move</b>.",
-          "Target": "That <k>Flawless Blades</k> unit.",
-          "Effect": "Your unit can move through models (excluding <k>MONSTER/VEHICLE</k> models)."
+          "When": "Your Charge phase, when a friendly FLAWLESS BLADES unit starts a charge move.",
+          "Target": "That FLAWLESS BLADES unit.",
+          "Effect": "Your unit can move through models (excluding MONSTER/VEHICLE models)."
         }
       ],
       "Enhancements": [
         {
           "Name": "Eager Patrons",
-          "Description": "<k>Flawless Blades</k> unit only. This unit has +2\" <b>M</b>.",
+          "Description": "FLAWLESS BLADES unit only. This unit has +2\" M.",
           "Cost": 20,
           "Features": "Upgrade",
           "RequiredUnitNames": [
@@ -6609,7 +6663,7 @@
         },
         {
           "Name": "Beguiling Grotesquerie",
-          "Description": "<k>Flawless Blades</k> unit only. Enemy units cannot target this unit with <b>snap shooting</b> attacks.",
+          "Description": "FLAWLESS BLADES unit only. Enemy units cannot target this unit with snap shooting attacks.",
           "Cost": 15,
           "Features": "Upgrade",
           "RequiredUnitNames": [

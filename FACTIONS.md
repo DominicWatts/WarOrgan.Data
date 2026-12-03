@@ -9,52 +9,63 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 |---|---:|---:|---|---|---|---|---|---:|
 | Genestealer Cults | 24/24 (100%) | 1/1 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/2 (100%) |
 | Tyranids | 52/52 (100%) | 5/5 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/2 (100%) |
-| Astra Militarum | 72/72 (100%) | 63/63 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/4 (100%) |
+| Astra Militarum | 72/72 (100%) | 63/63 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/5 (80%) |
 | Adepta Sororitas | 33/33 (100%) | 5/5 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 (100%) |
 | Adeptus Custodes | 29/29 (100%) | 7/7 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/3 (67%) |
-| Adeptus Mechanicus | 34/34 (100%) | 3/3 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/7 (29%) |
-| Agents of the Imperium | 29/29 (100%) | 11/11 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 2/7 (29%) |
+| Adeptus Mechanicus | 34/34 (100%) | 4/4 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 6/7 (86%) |
+| Agents of the Imperium | 28/28 (100%) | 11/11 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/6 (33%) |
 | Grey Knights | 26/26 (100%) | 5/5 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/8 (38%) |
 | Imperial Knights | 22/22 (100%) | 0/0 (n/a) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/9 (33%) |
 | Space Marines | 72/72 (100%) | 72/72 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 14/16 (88%) |
 | Black Templars | 16/16 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 5/10 (50%) |
 | Blood Angels | 14/14 (100%) | 8/8 (100%) | ✅ | ❌ | ❌ | ❌ | ✅ | 6/9 (67%) |
 | Dark Angels | 16/16 (100%) | 2/2 (100%) | ✅ | ❌ | ❌ | ❌ | ✅ | 7/10 (70%) |
-| Deathwatch | 10/10 (100%) | 0/0 (n/a) | ❌ | ❌ | ❌ | ❌ | ✅ | 8/11 (73%) |
+| Deathwatch | 10/10 (100%) | 0/0 (n/a) | ❌ | ❌ | ❌ | ❌ | ✅ | 12/12 (100%) |
 | Imperial Fists | 2/2 (100%) | 1/1 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
 | Iron Hands | 2/2 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
 | Raven Guard | 2/2 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/9 (78%) |
 | Salamanders | 2/2 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/9 (78%) |
 | Space Wolves | 20/20 (100%) | 14/14 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 7/11 (64%) |
 | Ultramarines | 8/8 (100%) | 8/8 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 10/12 (83%) |
-| White Scars | 2/2 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/9 (78%) |
-| Chaos Space Marines | 58/58 (100%) | 26/26 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/13 (23%) |
+| White Scars | 2/2 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 9/9 (100%) |
+| Chaos Space Marines | 58/58 (100%) | 26/26 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 19/19 (100%) |
 | Chaos Daemons | 56/56 (100%) | 12/12 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
 | Chaos Knights | 20/20 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/9 (44%) |
-| Death Guard | 30/30 (100%) | 11/11 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/11 (73%) |
-| Emperor's Children | 18/18 (100%) | 0/0 (n/a) | ❌ | ❌ | ❌ | ✅ | ✅ | 2/7 (29%) |
+| Death Guard | 30/30 (100%) | 11/11 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 10/11 (91%) |
+| Emperor's Children | 18/18 (100%) | 0/0 (n/a) | ❌ | ✅ | ✅ | ✅ | ✅ | 7/8 (88%) |
 | Thousand Sons | 29/29 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/8 (38%) |
-| World Eaters | 25/25 (100%) | 2/2 (100%) | ❌ | ❌ | ❌ | ✅ | ✅ | 2/7 (29%) |
-| Aeldari | 57/57 (100%) | 21/21 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 6/8 (75%) |
+| World Eaters | 25/25 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
+| Aeldari | 57/57 (100%) | 21/21 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 5/10 (50%) |
 | Drukhari | 23/23 (100%) | 7/7 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/9 (33%) |
 | Leagues of Votann | 22/22 (100%) | 0/0 (n/a) | ❌ | ❌ | ❌ | ✅ | ✅ | 3/8 (38%) |
-| Necrons | 52/52 (100%) | 12/12 (100%) | ❌ | ❌ | ❌ | ✅ | ✅ | 2/8 (25%) |
-| Orks | 55/55 (100%) | 15/15 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 11/12 (92%) |
+| Necrons | 52/52 (100%) | 12/12 (100%) | ❌ | ❌ | ❌ | ✅ | ✅ | 2/9 (22%) |
+| Orks | 55/55 (100%) | 15/15 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 10/13 (77%) |
 | T'au Empire | 43/43 (100%) | 20/20 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 9/11 (82%) |
 
 ## Status notes
 
-- Adeptus Mechanicus: 1.5.40 audits all ten detachments and the roster (issues 75-77). Leader/Support links are blocked (issue 78) and the X-101 Legends datasheet is tracked separately (issue 355).
+- Emperor's Children: 1.5.43 audits all ten detachments and the roster (issues 217-219), with plain-text stratagems, Frenzied Ferocity, Icon of Excess and Tormentor limits corrected. The army-rules audit remains outstanding.
+- Chaos Space Marines: 1.5.43 combines the Legionaries Aspiring Champion swaps, lets Sorrowscent Vulture lead Warp Talons and adds gated Pactbound Zealots mark choices (issues 331, 342, 344).
+- Death Guard: 1.5.43 allows a second Leader on Plague Marines and Poxwalkers (issue 343). The earlier dual-leader and Crucible investigations are closed (issues 323, 324).
+- Deathwatch: 1.5.43 enforces the Veteran Recruits exclusions for Scout, Terminator and Terminator Assault Squads (issue 348).
+- White Scars: 1.5.43 corrects Suboden Khan's heavy bolt pistol and Onslaught gatling cannon AP (issue 356).
+- Aeldari and Necrons: 1.5.43 sets Starfangs to 70 points per model and Convergence of Dominion to 60 points per model (issues 310, 313).
+- World Eaters: 1.5.42 audits army rules, all eight detachments, the roster and Leader/Support links (issues 228-232). Blessings of Khorne, enhancement eligibility, Goretrack text and Angron's Wrathful Presence options are corrected; unsupported restrictions remain tracked in issue 358.
+- Chaos Space Marines: 1.5.42 corrects the allied Khorne Berzerkers composition, points and weapon limits (issue 333).
+- Orks: 1.5.42 renames the Wartrakks datasheet to Wartrakk to match GW (issue 337).
+- Adeptus Mechanicus: 1.5.41 adds the X-101 Legends datasheet (issue 355). Version 1.5.40 audits all ten detachments and the roster (issues 75-77). Leader/Support source conflicts remain documented in closed blocked issue 78.
+- Agents of the Imperium: 1.5.41 audits army rules, all five detachments, the roster and Leader/Support links (issues 80-83). Assigned Agents limits, Assassin enhancement eligibility and costs, Intraneural Biotech, Sanctifier loadouts and Damned Legionnaires spelling are corrected; Aquila Kill Team is removed in line with faction pack 1.3.
+- Astra Militarum: 1.5.41 gives Officers Feel No Pain 4+ while an Ogryn Bodyguard is attached (issue 302); app behaviour remains to be tested.
 - Chaos Space Marines and World Eaters: 1.5.39 corrects Forgefiend default weapons and ectoplasma cannon costs (issue 335).
 - Adeptus Custodes: 1.5.39 corrects Anathema Blademastery and Purgation Sweep title casing. Psy-Chaff Volley and Aleya's conditional Feel No Pain remain unresolved (issue 309).
 - Agents of the Imperium: 1.5.39 gives Legends Daemonhosts 40/80-point tiers for one/two models (issue 311).
 - Black Templars: 1.5.36 audits army rules, detachments and roster (issues 104, 105, 108, 109). Execrator cross-option enforcement awaits confirmation (issue 328).
 - Space Marines: 1.5.36 corrects model-count costs for Firestrike Servo-Turrets, Attack Bike Squad and Tarantula Sentry Battery, and sets Land Speeder Storm to 70 points (issue 314).
 - Chaos Knights: 1.5.36 audits army rules, detachments, roster and Leader/Support links (issues 204-208), and adds Chaos Questoris Knight Magaera. Iconoclast Damned allies remain tracked separately (issue 326).
-- Death Guard: 1.5.36 audits army rules, detachments and roster (issues 210-213). Dual-leader behavior and Crucible entries remain unresolved (issues 323, 324).
+- Death Guard: 1.5.36 audits army rules, detachments and roster (issues 210-213).
 - Thousand Sons: 1.5.36 audits army rules, detachments, roster and Leader/Support links (issues 222-226). Cross-option wargear restrictions remain text-only pending confirmation (issue 327).
 - Dark Angels: 1.5.38 audits the chapter roster (issue 124). Shared grenade-launcher limits and all-or-none weapon swaps remain text-only pending confirmation (issue 347).
-- Deathwatch: 1.5.38 audits Black Spear Task Force and the roster (issues 128, 132) and confirms Veteran Recruits (issue 127). Unit exclusions and conditional composition limits remain text-only (issues 348, 349).
+- Deathwatch: 1.5.38 audits Black Spear Task Force and the roster (issues 128, 132) and confirms Veteran Recruits (issue 127). Conditional composition limits remain text-only (issue 349); the Veteran Recruits exclusions are implemented in 1.5.43 (issue 348).
 - Space Wolves: 1.5.38 audits Curse of the Wulfen, all detachments and the roster (issues 167-169, 172). Conditional effects, leader links, enhancement eligibility and Headtaker pricing remain open (issues 350-353).
 - Space Marines: 1.5.38 corrects Invader ATV points and adds the Eradicator multi-melta option (issues 338, 339).
 - Blood Angels: 1.5.37 audits detachments (issues 113, 114) and the roster (issue 117) and corrects Legends profiles (issue 329); conditional wargear enforcement awaits confirmation (issue 330).
@@ -65,7 +76,7 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 - Drukhari: 1.5.35 audits Spectacle of Spite, Exhibition of Slaughter, Kabalite Agonysts and Tools of Torment (issue 242).
 - T'au Empire: 1.5.34 lets Crisis battlesuits take two different drones (issue 320). Other T'au "up to two" options that are still single-select are tracked in issue 321.
 - Imperial Fists and Iron Hands: 1.5.34 audits both rosters (issues 140, 148). Pedro Kantor is a Legendary proxy in GW's app and now sits in Imperial Fists Legends.
-- Chaos Space Marines: 1.5.33 completes the faction audit (issues 190-196): army rules, all 17 detachments, roster, points, wargear and Leader/Support links match GW, and Fabius Bile is added. Pactbound Zealots mark selection (issue 316), the Cults of the Dark Gods points cap (issue 315) and enhancement-granted Warp Talons attachments (issue 317) are blocked on owner decisions.
+- Chaos Space Marines: 1.5.33 completes the faction audit (issues 190-196): army rules, all 17 detachments, roster, points, wargear and Leader/Support links match GW, and Fabius Bile is added. Selectable Pactbound Zealots marks and enhancement-granted Warp Talons attachments are implemented in 1.5.43 (issues 344, 342).
 - Chaos Daemons: 1.5.33 completes the faction audit (issues 198-202) against GW and faction pack 1.2. The four god-specific Soul Grinders are kept although GW has a single datasheet, so its third-copy surcharge counts each god separately (issue 201).
 - Aeldari: 1.5.32 completes the detachment audit (issues 234-236): all 15 detachments, their force dispositions, enhancements and stratagems match GW. The roster and Leader/Support audits remain open (issues 237, 238).
 - Drukhari: 1.5.32 includes a community roster update (PR 303) reworking nine units' compositions, wargear and points. It has not been checked against GW; issues 243 and 244 stay open.

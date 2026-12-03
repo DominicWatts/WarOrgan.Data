@@ -39,7 +39,7 @@
         },
         {
           "Title": "Wrathful Presence",
-          "Text": "At the start of the battle round, select one Wrathful Presence ability. Until the start of the next battle round, this model has that ability."
+          "Text": "At the start of the battle round, select one Wrathful Presence ability. Until the start of the next battle round, this model has that ability.\n\nOverwhelming Wrath (Aura): Each time an enemy unit within 6\" of this model is selected to Fall Back, that unit must take a Leadership test. If that test is failed, that unit must Remain Stationary this phase instead.\n\nDriven by Ultimate Rage (Aura): While a friendly WORLD EATERS unit is within 6\" of this unit, that unit's melee attacks can:\n- Re-roll Hit rolls of 1.\n- Re-roll Wound rolls of 1.\n\nThe Blood God's Favour: Each time you make a Blessings of Khorne roll, if this model is on the battlefield, you can re-roll up to six of the D6 rolled."
         },
         {
           "Title": "Damaged: 1-6 wounds remaining",
@@ -7674,6 +7674,7 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
+            "Faction: World Eaters",
             "Infantry"
           ],
           "RequiredOneOfKeywords": [],
@@ -7715,7 +7716,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Blood Tithe",
-        "Text": "Each time a BLOOD LEGIONS or WORLD EATERS unit from your army destroys an enemy unit, roll one D6; on a 3+, you gain 1 Blood Tithe point (BTP). At the start of the Command phase, you can spend 1 or more of your BTP to activate one of the following abilities until the end of the battle.\n\n\n**Enraged Abjuration [2BTP]**\nBLOOD LEGIONS and WORLD EATERS models from your army have the Feel No Pain 5+ ability against Psychic Attacks and mortal wounds.\n\n\n**Daemonic Rage [3BTP]**\nMelee weapons equipped by BLOOD LEGIONS units from your army have the [Lance] ability.\n\n\n**Boon of Blood [4BTP]**\nBLOOD LEGIONS units from your army have a 4+ invulnerable save.\n\n\n**Might of Khorne [5BTP]**\nBLOOD LEGIONS units from your army gain the Blessings of Khorne ability."
+        "Text": "Each time a BLOOD LEGIONS or WORLD EATERS unit from your army destroys an enemy unit, roll one D6; on a 3+, you gain 1 Blood Tithe point (BTP). At the start of the Command phase, you can spend 1 or more of your BTP to activate one of the following abilities until the end of the battle.\n\n\n**Enraged Abjuration [2BTP]**\nBLOOD LEGIONS and WORLD EATERS models from your army have the Feel No Pain 5+ ability against Psychic Attacks and mortal wounds.\n\n\n**Daemonic Rage [3BTP]**\nMelee weapons equipped by BLOOD LEGIONS units from your army have the [LANCE] ability.\n\n\n**Boon of Blood [4BTP]**\nBLOOD LEGIONS units from your army have a 4+ invulnerable save.\n\n\n**Might of Khorne [5BTP]**\nBLOOD LEGIONS units from your army gain the Blessings of Khorne ability."
       },
       "ForceDispositions": [
         "Reconnaissance"
@@ -7963,7 +7964,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Rush to the Fray",
-        "Text": "Each time a WORLD EATERS unit from your army disembarks from a TRANSPORT, until then end of the turn, add 1 to Charge rolls made for that unit and that unit's melee weapons have the [Lance] ability."
+        "Text": "Each time a WORLD EATERS unit from your army disembarks from a TRANSPORT, until the end of the turn, add 1 to Charge rolls made for that unit and that unit's melee weapons have the [LANCE] ability."
       },
       "ForceDispositions": [
         "Take and Hold"
@@ -8142,6 +8143,7 @@
           "Features": "Upgrade",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
+            "Faction: World Eaters",
             "Vehicle"
           ],
           "RequiredOneOfKeywords": [],
@@ -8224,11 +8226,7 @@
   "ArmyRules": [
     {
       "Title": "Blessings of Khorne",
-      "Text": "If your Army Faction is WORLD EATERS, at the start of the battle round, you can make a Blessings of Khorne roll. To do so, roll eight D6. You can then use those dice to activate up to two Blessings of Khorne. Each Blessing of Khorne specifies the dice results it requires (where a number is specified, a double or triple of that value or higher is required). You can only activate each Blessing of Khorne once per battle round. Any unused dice from the Blessings of Khorne roll are then discarded. Once activated, each Blessing of Khorne applies to all units from your army with this ability until the end of the battle round.\n\nExample: Ash makes their Blessings of Khorne roll and gets the following dice: 1, 2, 2, 2, 3, 4, 6, 6. First they use the two 6s to activate Warp Blades (which requires a double 5+), leaving the following dice: 1, 2, 2, 2, 3, 4.\nThey then use the two 2s to activate Wrathful Devotion (which requires any double), leaving the following dice: 1, 2, 3, 4.\nHowever, now that they have activated two Blessings of Khorne, they cannot activate any more and the remaining dice are discarded."
-    },
-    {
-      "Title": "Wrath of Khorne",
-      "Text": "When a friendly WORLD EATERS CHARACTER unit (excluding EPIC HERO units) is selected to fight, that unit's CHARACTER models' melee attacks can have:\n- [CLEAVE 1].\n- Or: +1 AP."
+      "Text": "If your Army Faction is WORLD EATERS, at the start of the battle round, you can make a Blessings of Khorne roll. To do so, roll eight D6. You can then use those dice to activate up to two Blessings of Khorne (see below). Each Blessing of Khorne specifies the dice results it requires (where a number is specified, a double or triple of that value or higher is required). You can only activate each Blessing of Khorne once per battle round. Any unused dice from the Blessings of Khorne roll are then discarded. Once activated, each Blessing of Khorne applies to all units from your army with this ability until the end of the battle round.\n\nUnbridled Bloodlust (any double): This unit has +1 to charge rolls.\n\nRage-Fuelled Invigoration (a double 2 or higher): Each time a model in this unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\".\n\nTotal Carnage (a double 3 or higher): Each time a model in this unit is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.\n\nMartial Excellence (a double 4 or higher, or any triple): Melee weapons equipped by models in this unit have the [SUSTAINED HITS 1] ability.\n\nWarp Blades (a double 5 or higher, or a triple 2 or higher): Melee weapons equipped by models in this unit have the [LETHAL HITS] ability.\n\nDecapitating Strikes (a double 6, or a triple 3 or higher): Each time a model in this unit makes a melee attack that targets an INFANTRY unit, that attack has the [DEVASTATING WOUNDS] ability.\n\nExample: Ash makes a Blessings of Khorne roll, getting the following: 1, 2, 2, 2, 3, 4, 6, 6. First they use the two 6s to activate Warp Blades (which requires a double 5+), leaving the following dice: 1, 2, 2, 2, 3, 4. They then use the two 2s to activate Unbridled Bloodlust. Now that two Blessings of Khorne have been activated, no more can be activated and the remaining dice are discarded."
     }
   ]
 }

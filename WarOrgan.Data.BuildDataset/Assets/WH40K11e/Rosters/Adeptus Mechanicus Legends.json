@@ -1069,6 +1069,181 @@
           "Cost": 50
         }
       ]
+    },
+    {
+      "Id": "X-101",
+      "DisplayName": "X-101",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "X-101",
+            "StatlineRef": "X-101",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "grav-gun",
+                  "hydraulic claw"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Mindlock",
+          "Text": "While a Tech-Priest leads this unit, improve the Ballistic Skill and Weapon Skill of this model's weapons by 1."
+        },
+        {
+          "Title": "Bound Creation",
+          "Text": "While a Tech-Priest leads this unit, that Tech-Priest gains Feel No Pain 5+."
+        },
+        {
+          "Title": "Servitor Bodyguard",
+          "Text": "At the start of the Declare Battle Formations step, this model can join one friendly unit led by a Tech-Priest Infantry model. If it does, treat this model as part of that Bodyguard unit until the end of the battle and increase the unit's Starting Strength accordingly."
+        }
+      ],
+      "Infos": [],
+      "Keywords": [
+        "X-101",
+        "Infantry",
+        "Imperium",
+        "Character",
+        "Epic Hero",
+        "Cult Mechanicus"
+      ],
+      "CoreAbilities": [],
+      "FactionKeywords": [
+        "Adeptus Mechanicus"
+      ],
+      "StatLines": [
+        {
+          "StatName": "X-101",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "6\""
+            },
+            {
+              "Id": "T",
+              "Value": "3"
+            },
+            {
+              "Id": "Sv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "3"
+            },
+            {
+              "Id": "LD",
+              "Value": "8+"
+            },
+            {
+              "Id": "OC",
+              "Value": "0"
+            },
+            {
+              "Id": "Base",
+              "Value": "-"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "grav-gun",
+              "DisplayName": "Grav-gun",
+              "Keywords": "Anti-Vehicle 4+, Doctrina Imperatives",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "hydraulic claw",
+              "DisplayName": "Hydraulic claw",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 40
+        }
+      ]
     }
   ],
   "Detachments": [],

@@ -7504,7 +7504,30 @@
           "ModelCount": 10,
           "Cost": 175
         }
-      ]
+      ],
+      "AttachedUnitInfo": {
+        "MaxLeaders": [
+          {
+            "MaxLeaderOverride": 2,
+            "RequiresOneOfLeaders": [
+              "NOXIOUS BLIGHTBRINGER",
+              "FOUL BLIGHTSPAWN",
+              "BIOLOGUS PUTRIFIER",
+              "TALLYMAN",
+              "PLAGUE SURGEON",
+              "ICON BEARER"
+            ],
+            "PreventDuplicates": [
+              "NOXIOUS BLIGHTBRINGER",
+              "FOUL BLIGHTSPAWN",
+              "BIOLOGUS PUTRIFIER",
+              "TALLYMAN",
+              "PLAGUE SURGEON",
+              "ICON BEARER"
+            ]
+          }
+        ]
+      }
     },
     {
       "Id": "PLAGUE SURGEON",
@@ -8173,7 +8196,20 @@
           "ModelCount": 20,
           "Cost": 130
         }
-      ]
+      ],
+      "AttachedUnitInfo": {
+        "MaxLeaders": [
+          {
+            "MaxLeaderOverride": 2,
+            "RequiresOneOfLeaders": [
+              "NOXIOUS BLIGHTBRINGER"
+            ],
+            "PreventDuplicates": [
+              "NOXIOUS BLIGHTBRINGER"
+            ]
+          }
+        ]
+      }
     },
     {
       "Id": "TALLYMAN",
