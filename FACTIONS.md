@@ -12,11 +12,11 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 | Astra Militarum | 72/72 (100%) | 63/63 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/5 (80%) |
 | Adepta Sororitas | 33/33 (100%) | 5/5 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 (100%) |
 | Adeptus Custodes | 29/29 (100%) | 7/7 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/3 (67%) |
-| Adeptus Mechanicus | 34/34 (100%) | 4/4 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 6/7 (86%) |
+| Adeptus Mechanicus | 34/34 (100%) | 4/4 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 6/8 (75%) |
 | Agents of the Imperium | 28/28 (100%) | 11/11 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/6 (33%) |
-| Grey Knights | 26/26 (100%) | 5/5 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/8 (38%) |
-| Imperial Knights | 22/22 (100%) | 0/0 (n/a) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/9 (33%) |
-| Space Marines | 72/72 (100%) | 72/72 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 14/16 (88%) |
+| Grey Knights | 26/26 (100%) | 5/5 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/8 (50%) |
+| Imperial Knights | 22/22 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/9 (44%) |
+| Space Marines | 72/72 (100%) | 72/72 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 14/17 (82%) |
 | Black Templars | 16/16 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 5/10 (50%) |
 | Blood Angels | 14/14 (100%) | 8/8 (100%) | ✅ | ❌ | ❌ | ❌ | ✅ | 6/9 (67%) |
 | Dark Angels | 16/16 (100%) | 2/2 (100%) | ✅ | ❌ | ❌ | ❌ | ✅ | 7/10 (70%) |
@@ -28,22 +28,27 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 | Space Wolves | 20/20 (100%) | 14/14 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 7/11 (64%) |
 | Ultramarines | 8/8 (100%) | 8/8 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 10/12 (83%) |
 | White Scars | 2/2 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 9/9 (100%) |
-| Chaos Space Marines | 58/58 (100%) | 26/26 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 19/19 (100%) |
+| Chaos Space Marines | 58/58 (100%) | 26/26 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 19/20 (95%) |
 | Chaos Daemons | 56/56 (100%) | 12/12 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
 | Chaos Knights | 20/20 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/9 (44%) |
 | Death Guard | 30/30 (100%) | 11/11 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 10/11 (91%) |
 | Emperor's Children | 18/18 (100%) | 0/0 (n/a) | ❌ | ✅ | ✅ | ✅ | ✅ | 7/8 (88%) |
 | Thousand Sons | 29/29 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/8 (38%) |
 | World Eaters | 25/25 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
-| Aeldari | 57/57 (100%) | 21/21 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 5/10 (50%) |
+| Aeldari | 57/57 (100%) | 21/21 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 5/11 (45%) |
 | Drukhari | 23/23 (100%) | 7/7 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/9 (33%) |
-| Leagues of Votann | 22/22 (100%) | 0/0 (n/a) | ❌ | ❌ | ❌ | ✅ | ✅ | 3/8 (38%) |
-| Necrons | 52/52 (100%) | 12/12 (100%) | ❌ | ❌ | ❌ | ✅ | ✅ | 2/9 (22%) |
+| Leagues of Votann | 22/22 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/8 (50%) |
+| Necrons | 52/52 (100%) | 12/12 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
 | Orks | 55/55 (100%) | 15/15 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 10/13 (77%) |
 | T'au Empire | 43/43 (100%) | 20/20 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 9/11 (82%) |
 
 ## Status notes
 
+- Grey Knights: 1.5.44 audits the detachments, roster and Leader/Support links (issues 86-89). Brotherhood Terminator, Paladin and Strike Squad compositions and points brackets are rebuilt, per-5 heavy weapon limits, the Rhino storm bolter and Legends Servitors are corrected; the faction audit is complete.
+- Necrons: 1.5.44 audits the detachments and roster (issues 253-256), with plain-text rules, Upgrade suffixes and Lokhust Destroyers and Lokhust Heavy Destroyers points brackets corrected. Leader/Support links remain open (issue 257).
+- Imperial Knights: 1.5.44 audits army rules, all eight detachments, the roster and Leader/Support links (issues 91-95). Code Chivalric, Freeblades, Questor Forgepact and Gate Warden Lance texts are restored and the Armiger Moirax loadout is corrected; Canis Rex keeps Sir Hekhtur as a second model.
+- Leagues of Votann: 1.5.44 audits army rules, all ten detachments, the roster and Leader/Support links (issues 246-250). HTML tags are removed, Iron-master enhancements can be taken and five default loadouts are corrected; the BSData Totemic Presence upgrade is kept pending a GW source.
+- Follow-ups opened: Space Marines Terminator Squad 10-model points (issue 360), Adeptus Mechanicus Legends Servitors (issue 361), Legionaries double plasma pistol (issue 362) and Aeldari Strands of Fate script text (issue 363).
 - Emperor's Children: 1.5.43 audits all ten detachments and the roster (issues 217-219), with plain-text stratagems, Frenzied Ferocity, Icon of Excess and Tormentor limits corrected. The army-rules audit remains outstanding.
 - Chaos Space Marines: 1.5.43 combines the Legionaries Aspiring Champion swaps, lets Sorrowscent Vulture lead Warp Talons and adds gated Pactbound Zealots mark choices (issues 331, 342, 344).
 - Death Guard: 1.5.43 allows a second Leader on Plague Marines and Poxwalkers (issue 343). The earlier dual-leader and Crucible investigations are closed (issues 323, 324).
