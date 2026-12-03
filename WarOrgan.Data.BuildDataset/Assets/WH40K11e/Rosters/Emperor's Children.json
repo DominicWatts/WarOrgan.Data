@@ -5146,7 +5146,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "PerXModels": 5,
                     "Replaces": [
                       "boltgun"
@@ -5161,7 +5161,7 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "PerXModels": 5,
                     "Replaces": [
                       "boltgun"
