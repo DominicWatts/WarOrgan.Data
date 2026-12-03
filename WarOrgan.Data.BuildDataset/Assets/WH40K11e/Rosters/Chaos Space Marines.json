@@ -25639,6 +25639,15 @@
           "Description": "Models in the bearer’s unit have the Scouts 6\" ability.\n\nIn the Declare Battle Formations step, the bearer can be attached to a WARP TALONS unit.",
           "Cost": 35,
           "Features": "None",
+          "DatasheetAdjustments": [
+            {
+              "Target": "LedUnitNames",
+              "Type": "Add",
+              "Values": [
+                "WARP TALONS"
+              ]
+            }
+          ],
           "RequiredUnitNames": [],
           "RequiredKeywords": [
             "Chaos Lord",
