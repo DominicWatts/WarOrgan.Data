@@ -1,4 +1,4 @@
-{
+﻿{
   "Name": "Grey Knights",
   "Units": [
     {
@@ -9357,7 +9357,7 @@
       "Enhancements": [
         {
           "Name": "One Foot in the Future",
-          "Description": "GREY KNIGHTS model only. When this unit ends an ingress move, you can use this ability. If you do:\n- This unit can make a normal move of up to D6\".\n- Until the end of the turn, this unit is <ins>not</ins> eligible to declare a charge.",
+          "Description": "GREY KNIGHTS model only. When this unit ends an ingress move, you can use this ability. If you do:\n- This unit can make a normal move of up to D6\".\n- Until the end of the turn, this unit is not eligible to declare a charge.",
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -9748,7 +9748,7 @@
       ],
       "Enhancements": [
         {
-          "Name": "Boons of Deimos",
+          "Name": "Boons of Deimos (Upgrade)",
           "Description": "PURGATION SQUAD unit only. This unit’s ranged attacks have +2 S.",
           "Cost": 20,
           "Features": "Upgrade",
@@ -9761,7 +9761,7 @@
           "RequiredAbilities": []
         },
         {
-          "Name": "Precognicient Volleys",
+          "Name": "Precognicient Volleys (Upgrade)",
           "Description": "PURGATION SQUAD unit only. This unit’s snap shooting attacks hit on unmodified hit rolls of 5+.",
           "Cost": 10,
           "Features": "Upgrade",
@@ -9781,7 +9781,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Echojump",
-        "Text": "In your Shooting phase, when a friendly INTERCEPTOR SQUAD unit has shot, you can use this ability. If you do:\n- That unit <ins>cannot</ins> use its Personal Teleporters ability.\n- That unit can make a surge move of up to D6+1\"."
+        "Text": "In your Shooting phase, when a friendly INTERCEPTOR SQUAD unit has shot, you can use this ability. If you do:\n- That unit cannot use its Personal Teleporters ability.\n- That unit can make a surge move of up to D6+1\"."
       },
       "ForceDispositions": [
         "Reconnaissance"
@@ -9817,7 +9817,7 @@
       ],
       "Enhancements": [
         {
-          "Name": "Predestined Coordinates",
+          "Name": "Predestined Coordinates (Upgrade)",
           "Description": "INTERCEPTOR SQUAD unit only. In your first Movement phase, this unit can make an ingress move.",
           "Cost": 10,
           "Features": "Upgrade",
@@ -9830,7 +9830,7 @@
           "RequiredAbilities": []
         },
         {
-          "Name": "Astral Overlap",
+          "Name": "Astral Overlap (Upgrade)",
           "Description": "INTERCEPTOR SQUAD unit only. This unit has Stealth.",
           "Cost": 10,
           "Features": "Upgrade",
