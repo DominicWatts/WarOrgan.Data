@@ -2,7 +2,19 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.42.0
+## Coverage in 1.5.43.0
+
+- 1.5.43 Emperor's Children: all 10 detachments and roster audited, with plain-text stratagems, Frenzied Ferocity upgrade, Icon of Excess option and Tormentor per-5 limits.
+
+- 1.5.43 Chaos Space Marines: Legionaries Aspiring Champion swaps combined, Sorrowscent Vulture can lead Warp Talons, and Pactbound Zealots marks set as gated wargear.
+
+- 1.5.43 Death Guard: Plague Marines and Poxwalkers allow a second Leader.
+
+- 1.5.43 Deathwatch: Veteran Recruits exclude Scout, Terminator and Terminator Assault Squads.
+
+- 1.5.43 White Scars: Suboden Khan heavy bolt pistol and gatling cannon AP fixed.
+
+- 1.5.43 Aeldari & Necrons: Starfangs set to 70 points per model; Convergence of Dominion set to 60 points per model.
 
 - 1.5.42 World Eaters: army rules, all eight detachments, roster and Leader/Support links audited; Blessings of Khorne, enhancement eligibility, Goretrack text and Angron's Wrathful Presence options corrected.
 
