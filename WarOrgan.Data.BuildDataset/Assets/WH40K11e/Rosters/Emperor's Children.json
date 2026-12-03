@@ -3044,12 +3044,32 @@
                   "duelling sabre",
                   "bolt pistol"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "icon of excess"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "icon of excess",
+            "DisplayName": "Icon of Excess",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Icon of Excess"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -5127,6 +5147,7 @@
                 "Options": [
                   {
                     "Max": 2,
+                    "PerXModels": 5,
                     "Replaces": [
                       "boltgun"
                     ],
@@ -5141,6 +5162,7 @@
                   },
                   {
                     "Max": 2,
+                    "PerXModels": 5,
                     "Replaces": [
                       "boltgun"
                     ],
@@ -5151,13 +5173,32 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "icon of excess"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "icon of excess",
+            "DisplayName": "Icon of Excess",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Icon of Excess"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
