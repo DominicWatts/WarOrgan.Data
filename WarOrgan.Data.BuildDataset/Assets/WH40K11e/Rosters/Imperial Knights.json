@@ -8900,7 +8900,7 @@
       "Cost": 3,
       "Rule": {
         "Title": "Knights of Legend",
-        "Text": "IMPERIAL KNIGHTS models from your army have the Feel No Pain 6+ ability. In addition, at the start of your Command phase, each IMPERIAL KNIGHTS model from your army regains 1 lost wound.\n\n**Feel No Pain**\n\nThis ability always takes the form Feel No Pain X+. Each time a model with this ability would lose a wound, roll one D6: on an X+, that wound is not lost."
+        "Text": "IMPERIAL KNIGHTS models from your army have the Feel No Pain 6+ ability. In addition, at the start of your Command phase, each IMPERIAL KNIGHTS model from your army regains 1 lost wound."
       },
       "ForceDispositions": [
         "Priority Assets",
@@ -8920,7 +8920,7 @@
           "Name": "STRENGTH FROM EXILE",
           "Category": "Freeblade Company – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "Shooting or Fight",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack, if there are no other friendly units within 9\" of your unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1."
@@ -8935,7 +8935,7 @@
           "Effect": "Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit, or 9\" instead if your unit is an ARMIGER or DESTRIER unit."
         },
         {
-          "Name": "POINT‑BLANK BARRAGE",
+          "Name": "POINT-BLANK BARRAGE",
           "Category": "Freeblade Company – Strategic Ploy Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
@@ -9073,7 +9073,7 @@
         },
         {
           "Name": "Archeotech Autoloaders",
-          "Description": "IMPERIAL KNIGHTS DOMINUS model only. This unit can re‑roll rolls to determine the A of a weapon.",
+          "Description": "IMPERIAL KNIGHTS DOMINUS model only. This unit can re-roll rolls to determine the A of a weapon.",
           "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -9131,7 +9131,7 @@
       ],
       "Enhancements": [
         {
-          "Name": "Gyro-optimised Actuators",
+          "Name": "Gyro-optimised Actuators (Upgrade)",
           "Description": "ARMIGER unit only. This unit has MOBILE.",
           "Cost": 15,
           "Features": "Upgrade",
@@ -9144,8 +9144,8 @@
           "RequiredAbilities": []
         },
         {
-          "Name": "Ancestral Overbleed",
-          "Description": "ARMIGER unit only. When you target this unit with the Fire Overwatch/Heroic Intervention stratagem, that use is ‑1 CP.",
+          "Name": "Ancestral Overbleed (Upgrade)",
+          "Description": "ARMIGER unit only. When you target this unit with the Fire Overwatch/Heroic Intervention stratagem, that use is -1 CP.",
           "Cost": 10,
           "Features": "Upgrade",
           "RequiredUnitNames": [],
