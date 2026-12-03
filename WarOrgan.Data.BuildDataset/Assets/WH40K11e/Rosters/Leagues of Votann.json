@@ -501,8 +501,8 @@
           },
           {
             "Limit": {
-              "Min": 3,
-              "Max": 3
+              "Min": 1,
+              "Max": 1
             },
             "ModelName": "E-COG",
             "StatlineRef": "E-COG",
@@ -513,36 +513,41 @@
                   "autoch-pattern bolt pistol",
                   "close combat weapon"
                 ],
-                "Options": [
-                  {
-                    "Max": 1,
-                    "Replaces": [
-                      "autoch-pattern bolt pistol",
-                      "close combat weapon"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "plasma torch"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Replaces": [
-                      "autoch-pattern bolt pistol",
-                      "close combat weapon"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "manipulator arms"
-                        ]
-                      }
-                    ]
-                  }
-                ]
+                "Options": []
+              }
+            ]
+          },
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "E-COG with plasma torch",
+            "StatlineRef": "E-COG",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "plasma torch"
+                ],
+                "Options": []
+              }
+            ]
+          },
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "E-COG with manipulator arms",
+            "StatlineRef": "E-COG",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "manipulator arms"
+                ],
+                "Options": []
               }
             ]
           }
@@ -1730,6 +1735,7 @@
             "Wargear": [
               {
                 "InitialWargear": [
+                  "breacher ordnance",
                   "plasma picks",
                   "autoch-pattern bolt pistol",
                   "autoch-pattern bolt pistol"
@@ -1737,12 +1743,10 @@
                 "Options": [
                   {
                     "Max": 2,
+                    "Replaces": [
+                      "breacher ordnance"
+                    ],
                     "Options": [
-                      {
-                        "Items": [
-                          "breacher ordnance"
-                        ]
-                      },
                       {
                         "Items": [
                           "tremor shells"
@@ -2251,7 +2255,8 @@
                 "InitialWargear": [
                   "exo-armour grenade launcher",
                   "etacarn plasma gun",
-                  "weavefield crest"
+                  "weavefield crest",
+                  "concussion gauntlet"
                 ],
                 "Options": [
                   {
@@ -2269,12 +2274,10 @@
                   },
                   {
                     "Max": 1,
+                    "Replaces": [
+                      "concussion gauntlet"
+                    ],
                     "Options": [
-                      {
-                        "Items": [
-                          "concussion gauntlet"
-                        ]
-                      },
                       {
                         "Items": [
                           "plasma blade gauntlet"
@@ -3691,6 +3694,7 @@
                 "InitialWargear": [
                   "armoured wheels",
                   "cyclic ion cannon",
+                  "twin bolt cannon",
                   "twin bolt cannon",
                   "pan spectral scanner",
                   "matr autocannon"
@@ -5257,18 +5261,18 @@
               {
                 "InitialWargear": [
                   "autoch-pattern bolter",
-                  "concussion gauntlet"
+                  "plasma sword"
                 ],
                 "Options": [
                   {
                     "Max": 5,
                     "Replaces": [
-                      "concussion gauntlet"
+                      "plasma sword"
                     ],
                     "Options": [
                       {
                         "Items": [
-                          "plasma sword"
+                          "concussion gauntlet"
                         ]
                       }
                     ]
