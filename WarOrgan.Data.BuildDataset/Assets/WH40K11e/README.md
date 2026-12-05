@@ -2,7 +2,15 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.43.0
+## Coverage in 1.5.44.0
+
+- 1.5.44 Grey Knights: detachments, roster and Leader/Support links audited; Brotherhood Terminator, Paladin and Strike Squad compositions and points brackets rebuilt, per-5 heavy weapon limits, Rhino storm bolter and Legends Servitors corrected.
+
+- 1.5.44 Necrons: detachments and roster audited; plain-text detachment rules, Mortality Shroud and Upgrade suffixes, and Lokhust Destroyers and Lokhust Heavy Destroyers points brackets corrected.
+
+- 1.5.44 Imperial Knights: army rules, all eight detachments, roster and Leader/Support links audited; Code Chivalric Deeds and Qualities restored, web script removed from Freeblades, Questor Forgepact and Gate Warden Lance abilities restored, two-phase stratagems fixed and Armiger Moirax starts with its weapons.
+
+- 1.5.44 Leagues of Votann: army rules, all ten detachments, roster and Leader/Support links audited; HTML tags removed, Iron-master enhancement eligibility fixed, GW enhancement and stratagem text applied, and Earthshaker, Hekaton, Hesyr, Steeljack and E-COG loadouts corrected.
 
 - 1.5.43 Emperor's Children: all 10 detachments and roster audited, with plain-text stratagems, Frenzied Ferocity upgrade, Icon of Excess option and Tormentor per-5 limits.
 

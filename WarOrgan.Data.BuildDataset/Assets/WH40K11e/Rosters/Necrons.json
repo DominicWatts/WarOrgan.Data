@@ -5584,6 +5584,16 @@
         },
         {
           "UnitCount": 1,
+          "ModelCount": 2,
+          "Cost": 55
+        },
+        {
+          "UnitCount": 1,
+          "ModelCount": 3,
+          "Cost": 80
+        },
+        {
+          "UnitCount": 1,
           "ModelCount": 6,
           "Cost": 190
         },
@@ -5594,6 +5604,16 @@
         },
         {
           "UnitCount": 2,
+          "ModelCount": 2,
+          "Cost": 55
+        },
+        {
+          "UnitCount": 2,
+          "ModelCount": 3,
+          "Cost": 80
+        },
+        {
+          "UnitCount": 2,
           "ModelCount": 6,
           "Cost": 190
         },
@@ -5601,6 +5621,16 @@
           "UnitCount": 3,
           "ModelCount": 1,
           "Cost": 70
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 2,
+          "Cost": 85
+        },
+        {
+          "UnitCount": 3,
+          "ModelCount": 3,
+          "Cost": 110
         },
         {
           "UnitCount": 3,
@@ -5822,8 +5852,13 @@
         },
         {
           "UnitCount": 1,
+          "ModelCount": 2,
+          "Cost": 100
+        },
+        {
+          "UnitCount": 1,
           "ModelCount": 3,
-          "Cost": 50
+          "Cost": 165
         },
         {
           "UnitCount": 2,
@@ -5832,8 +5867,13 @@
         },
         {
           "UnitCount": 2,
+          "ModelCount": 2,
+          "Cost": 100
+        },
+        {
+          "UnitCount": 2,
           "ModelCount": 3,
-          "Cost": 50
+          "Cost": 165
         },
         {
           "UnitCount": 3,
@@ -5842,8 +5882,13 @@
         },
         {
           "UnitCount": 3,
+          "ModelCount": 2,
+          "Cost": 110
+        },
+        {
+          "UnitCount": 3,
           "ModelCount": 3,
-          "Cost": 60
+          "Cost": 175
         }
       ]
     },
@@ -12521,9 +12566,9 @@
           "Category": "Hand of the Dynasty Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly <k>Immortals/Necron Warriors</k> unit has shot.",
-          "Target": "That <k>Immortals/Necron Warriors</k> unit.",
-          "Effect": "Your unit shoots using <b>snap shooting</b>, but while doing so your unit can only target that enemy unit."
+          "When": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly Immortals/Necron Warriors unit has shot.",
+          "Target": "That Immortals/Necron Warriors unit.",
+          "Effect": "Your unit shoots using snap shooting, but while doing so your unit can only target that enemy unit."
         },
         {
           "Name": "Dominance Protocols",
@@ -12531,8 +12576,8 @@
           "CPCost": 1,
           "Phase": "Command",
           "When": "Command phase.",
-          "Target": "One friendly <k>Immortals</k> unit.",
-          "Effect": "Your unit has +1 <b>OC</b> until the end of the turn."
+          "Target": "One friendly Immortals unit.",
+          "Effect": "Your unit has +1 OC until the end of the turn."
         },
         {
           "Name": "Will of the Conqueror",
@@ -12540,14 +12585,14 @@
           "CPCost": 1,
           "Phase": "Fight",
           "When": "End of your Movement phase.",
-          "Target": "One friendly <k>Immortals/Necron Warriors</k> unit.",
-          "Effect": "Select one <b>objective</b> your unit is controlling. That <b>objective</b> is <b>secured</b>."
+          "Target": "One friendly Immortals/Necron Warriors unit.",
+          "Effect": "Select one objective your unit is controlling. That objective is secured."
         }
       ],
       "Enhancements": [
         {
-          "Name": "Enlivened Sentinels",
-          "Description": "<k>Necron Warriors</k> unit only. This unit has <b>Scouts 5\"</b>.",
+          "Name": "Enlivened Sentinels (Upgrade)",
+          "Description": "Necron Warriors unit only. This unit has Scouts 5\".",
           "Cost": 20,
           "Features": "Upgrade",
           "RequiredUnitNames": [
@@ -12559,8 +12604,8 @@
           "RequiredAbilities": []
         },
         {
-          "Name": "Tools of Dominion",
-          "Description": "<k>Immortals</k> unit only. This unit’s ranged attacks have <k>[Rapid Fire 1]</k>.",
+          "Name": "Tools of Dominion (Upgrade)",
+          "Description": "Immortals unit only. This unit’s ranged attacks have [Rapid Fire 1].",
           "Cost": 15,
           "Features": "Upgrade",
           "RequiredUnitNames": [
@@ -12590,33 +12635,33 @@
           "Category": "Skyshroud Spearhead Stratagem",
           "CPCost": 1,
           "Phase": "Movement",
-          "When": "Your Movement phase, when a friendly <k>Necrons Mounted</k> unit is selected to make a <b>fall‑back move</b>.",
-          "Target": "That <k>Necrons Mounted</k> unit.",
-          "Effect": "That move does not prevent your unit from being <b>eligible to shoot</b>."
+          "When": "Your Movement phase, when a friendly Necrons Mounted unit is selected to make a fall‑back move.",
+          "Target": "That Necrons Mounted unit.",
+          "Effect": "That move does not prevent your unit from being eligible to shoot."
         },
         {
           "Name": "Evasive Protocols",
           "Category": "Skyshroud Spearhead Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly <k>Necrons Mounted</k> unit.",
-          "Target": "That <k>Necrons Mounted</k> unit.",
-          "Effect": "Ranged attacks that target your unit with a <b>S</b> greater than your unit’s <b>T</b> have -1 to <b>wound rolls</b>."
+          "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly Necrons Mounted unit.",
+          "Target": "That Necrons Mounted unit.",
+          "Effect": "Ranged attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
         },
         {
           "Name": "Swift as Death",
           "Category": "Skyshroud Spearhead Stratagem",
           "CPCost": 1,
           "Phase": "Movement",
-          "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly <b>unengaged</b> <k>Necrons Mounted</k> unit.",
-          "Target": "That <k>Necrons Mounted</k> unit.",
-          "Effect": "Your unit can make a <b>normal move</b> of up to D3+3\"."
+          "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Necrons Mounted unit.",
+          "Target": "That Necrons Mounted unit.",
+          "Effect": "Your unit can make a normal move of up to D3+3\"."
         }
       ],
       "Enhancements": [
         {
-          "Name": "Recursive Reanimation",
-          "Description": "<k>Tomb Blades</k> unit only. When this unit activates its <b>Reanimation Protocols</b>, +1 to the roll.",
+          "Name": "Recursive Reanimation (Upgrade)",
+          "Description": "Tomb Blades unit only. When this unit activates its Reanimation Protocols, +1 to the roll.",
           "Cost": 5,
           "Features": "Upgrade",
           "RequiredUnitNames": [
@@ -12628,8 +12673,8 @@
           "RequiredAbilities": []
         },
         {
-          "Name": "Deepening Madness",
-          "Description": "<k>Destroyer Cult Mounted</k> unit only. This unit’s ranged attacks have <k>[Assault]</k>.",
+          "Name": "Deepening Madness (Upgrade)",
+          "Description": "Destroyer Cult Mounted unit only. This unit’s ranged attacks have [Assault].",
           "Cost": 20,
           "Features": "Upgrade",
           "RequiredUnitNames": [],
@@ -12663,18 +12708,18 @@
           "Category": "The Phaeron's Armoury Stratagem",
           "CPCost": 1,
           "Phase": "Shooting",
-          "When": "Your Shooting phase, when a friendly <k>Obelisk/Tesseract Vault</k> unit is <b>selected to shoot</b>.",
-          "Target": "That <k>Obelisk/Tesseract Vault</k> unit.",
-          "Effect": "Your unit’s Tesla Sphere weapons have +1 <b>AP</b>."
+          "When": "Your Shooting phase, when a friendly Obelisk/Tesseract Vault unit is selected to shoot.",
+          "Target": "That Obelisk/Tesseract Vault unit.",
+          "Effect": "Your unit’s Tesla Sphere weapons have +1 AP."
         },
         {
           "Name": "Subsurface Quantumweave",
           "Category": "The Phaeron's Armoury Stratagem",
           "CPCost": 1,
           "Phase": "Shooting or Fight",
-          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <k>Necrons Titanic Fly</k> unit.",
-          "Target": "That <k>Necrons Titanic Fly</k> unit.",
-          "Effect": "Attacks that target your unit have ‑1 <b>AP</b> until that enemy unit has attacked."
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Necrons Titanic Fly unit.",
+          "Target": "That Necrons Titanic Fly unit.",
+          "Effect": "Attacks that target your unit have ‑1 AP until that enemy unit has attacked."
         },
         {
           "Name": "Particle Pulse",
@@ -12682,8 +12727,8 @@
           "CPCost": 1,
           "Phase": "Shooting",
           "When": "Start of your Shooting phase.",
-          "Target": "One friendly <k>Necrons Titanic Fly</k> unit.",
-          "Effect": "Select one <b>visible</b> enemy unit within 12\" of your unit. That enemy unit has +3\" <b>detection range</b>."
+          "Target": "One friendly Necrons Titanic Fly unit.",
+          "Effect": "Select one visible enemy unit within 12\" of your unit. That enemy unit has +3\" detection range."
         }
       ],
       "Enhancements": [
@@ -12697,6 +12742,11 @@
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
+        },
+        {
+          "Name": "Mortality Shroud (Aura) (Upgrade)",
+          "Cost": 10,
+          "Description": "Obelisk unit only. In your opponent’s Battle‑shock step, if an enemy unit within 8\" of this unit is below starting strength, that enemy unit makes a battle‑shock roll."
         }
       ],
       "Effects": []
