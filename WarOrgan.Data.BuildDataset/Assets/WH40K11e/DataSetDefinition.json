@@ -418,7 +418,20 @@
       "FactionKeyword": "Chaos Knights",
       "Category": "Chaos",
       "MainColor": "#3B2F2F",
-      "DarkColor": "#9A7E7E"
+      "DarkColor": "#9A7E7E",
+      "Allies": [
+        {
+          "FactionKeyword": "Legiones Daemonica",
+          "ArmyPercentageRestriction": 0.25,
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Death Guard",
