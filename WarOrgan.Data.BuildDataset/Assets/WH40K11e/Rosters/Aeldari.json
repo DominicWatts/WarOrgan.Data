@@ -2278,58 +2278,60 @@
           },
           {
             "Limit": {
-              "Min": 0,
-              "Max": 2
-            },
-            "ModelName": "Voidreaver with Blaster",
-            "StatlineRef": "Corsair Voidreaver",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "blaster",
-                  "close combat weapon",
-                  "shuriken pistol"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 0,
-              "Max": 2
-            },
-            "ModelName": "Voidreaver with Shredder",
-            "StatlineRef": "Corsair Voidreaver",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "corsair shredder",
-                  "close combat weapon",
-                  "shuriken pistol"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
               "Min": 4,
               "Max": 9
             },
-            "ModelName": "Voidreaver with Heavy weapon",
+            "ModelName": "Corsair Voidreaver",
             "StatlineRef": "Corsair Voidreaver",
             "Keywords": [],
             "Wargear": [
               {
                 "InitialWargear": [
+                  "power sword",
+                  "shuriken pistol",
                   "close combat weapon"
                 ],
                 "Options": [
                   {
                     "Max": 9,
+                    "Replaces": [
+                      "shuriken pistol",
+                      "power sword"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "shuriken rifle"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Replaces": [
+                      "power sword"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "corsair shredder"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "PerXModels": 10,
+                    "Replaces": [
+                      "shuriken pistol",
+                      "power sword"
+                    ],
                     "Options": [
                       {
                         "Items": [
@@ -2344,43 +2346,6 @@
                     ]
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 4,
-              "Max": 9
-            },
-            "ModelName": "Voidreaver with Shuriken rifle",
-            "StatlineRef": "Corsair Voidreaver",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "shuriken rifle",
-                  "close combat weapon"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 4,
-              "Max": 9
-            },
-            "ModelName": "Voidreaver with sword and pistol",
-            "StatlineRef": "Corsair Voidreaver",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "close combat weapon",
-                  "shuriken pistol",
-                  "power sword"
-                ],
-                "Options": []
               }
             ]
           }
@@ -2761,11 +2726,11 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 13,
-          "Cost": 110
+          "ModelCount": 5,
+          "Cost": 65
         },
         {
-          "ModelCount": 32,
+          "ModelCount": 10,
           "Cost": 110
         }
       ]
@@ -2950,7 +2915,8 @@
                           "wraithcannon"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 10
                   },
                   {
                     "Max": 1,
@@ -2964,7 +2930,8 @@
                           "long rifle"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 10
                   },
                   {
                     "Max": 1,
@@ -2977,7 +2944,8 @@
                           "fusion pistol"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 10
                   },
                   {
                     "Max": 1,
@@ -5399,7 +5367,7 @@
                   "pulse laser",
                   "wraithbone hull",
                   "twin shuriken catapult",
-                  "shuriken cannon"
+                  "scatter laser"
                 ],
                 "Options": [
                   {
@@ -5418,7 +5386,7 @@
                   {
                     "Max": 1,
                     "Replaces": [
-                      "shuriken cannon"
+                      "scatter laser"
                     ],
                     "Options": [
                       {
@@ -5434,12 +5402,12 @@
                       },
                       {
                         "Items": [
-                          "scatter laser"
+                          "starcannon"
                         ]
                       },
                       {
                         "Items": [
-                          "starcannon"
+                          "shuriken cannon"
                         ]
                       }
                     ]
@@ -12575,97 +12543,47 @@
                   "close combat weapon",
                   "shuriken pistol"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 10,
-              "Max": 10
-            },
-            "ModelName": "Storm Guardian with Flamer",
-            "StatlineRef": "Storm Guardian",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "close combat weapon",
-                  "flamer"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 10,
-              "Max": 10
-            },
-            "ModelName": "Storm Guardian with Fusion Gun",
-            "StatlineRef": "Storm Guardian",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "close combat weapon",
-                  "fusion gun"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 10,
-              "Max": 10
-            },
-            "ModelName": "Storm Guardian with Power Sword",
-            "StatlineRef": "Storm Guardian",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "shuriken pistol",
-                  "power sword"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 10,
-              "Max": 10
-            },
-            "ModelName": "Storm Guardian with Flamer & Power Sword",
-            "StatlineRef": "Storm Guardian",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "flamer",
-                  "power sword"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 10,
-              "Max": 10
-            },
-            "ModelName": "Storm Guardian with Fusion Gun & Power Sword",
-            "StatlineRef": "Storm Guardian",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "power sword",
-                  "fusion gun"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 2,
+                    "Replaces": [
+                      "shuriken pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "flamer"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 2,
+                    "Replaces": [
+                      "shuriken pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "fusion gun"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 2,
+                    "Replaces": [
+                      "close combat weapon"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "power sword"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -12954,7 +12872,7 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 61,
+          "ModelCount": 11,
           "Cost": 100
         }
       ]
@@ -14411,11 +14329,12 @@
               {
                 "InitialWargear": [
                   "war walker feet",
+                  "shuriken cannon",
                   "shuriken cannon"
                 ],
                 "Options": [
                   {
-                    "Max": 2,
+                    "Max": 4,
                     "Replaces": [
                       "shuriken cannon"
                     ],
@@ -15095,7 +15014,7 @@
               "Min": 2,
               "Max": 4
             },
-            "ModelName": "Warlock with Witchblade",
+            "ModelName": "Warlock",
             "StatlineRef": "Warlock",
             "Keywords": [],
             "Wargear": [
@@ -15105,26 +15024,21 @@
                   "shuriken pistol",
                   "destructor"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 2,
-              "Max": 4
-            },
-            "ModelName": "Warlock with Singing Spear",
-            "StatlineRef": "Warlock",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "singing spear",
-                  "shuriken pistol",
-                  "destructor"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 4,
+                    "Replaces": [
+                      "witchblade"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "singing spear"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -15391,11 +15305,11 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 4,
-          "Cost": 110
+          "ModelCount": 2,
+          "Cost": 55
         },
         {
-          "ModelCount": 8,
+          "ModelCount": 4,
           "Cost": 110
         }
       ]
@@ -15411,38 +15325,32 @@
               "Min": 1,
               "Max": 2
             },
-            "ModelName": "Warlock Skyrunner with Witchblade",
+            "ModelName": "Warlock Skyrunner",
             "StatlineRef": "Warlock Skyrunner",
             "Keywords": [],
             "Wargear": [
               {
                 "InitialWargear": [
-                  "twin shuriken catapult",
                   "witchblade",
                   "shuriken pistol",
-                  "destructor"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 1,
-              "Max": 2
-            },
-            "ModelName": "Warlock Skyrunner with Singing Spear",
-            "StatlineRef": "Warlock Skyrunner",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "shuriken pistol",
-                  "twin shuriken catapult",
                   "destructor",
-                  "singing spear"
+                  "twin shuriken catapult"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 2,
+                    "Replaces": [
+                      "witchblade"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "singing spear"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -15741,11 +15649,11 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 2,
-          "Cost": 90
+          "ModelCount": 1,
+          "Cost": 45
         },
         {
-          "ModelCount": 4,
+          "ModelCount": 2,
           "Cost": 90
         }
       ]
@@ -16685,7 +16593,7 @@
               "Min": 3,
               "Max": 6
             },
-            "ModelName": "Windrider with Twin Shuriken Catapult",
+            "ModelName": "Windrider",
             "StatlineRef": "Windriders",
             "Keywords": [],
             "Wargear": [
@@ -16694,43 +16602,26 @@
                   "twin shuriken catapult",
                   "close combat weapon"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 6
-            },
-            "ModelName": "Windrider with Scatter Laser",
-            "StatlineRef": "Windriders",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "scatter laser",
-                  "close combat weapon"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 6
-            },
-            "ModelName": "Windrider with Shuriken Cannon",
-            "StatlineRef": "Windriders",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "shuriken cannon",
-                  "close combat weapon"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 6,
+                    "Replaces": [
+                      "twin shuriken catapult"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "scatter laser"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shuriken cannon"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -16946,12 +16837,12 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 9,
+          "ModelCount": 3,
           "Cost": 80
         },
         {
-          "ModelCount": 18,
-          "Cost": 80
+          "ModelCount": 6,
+          "Cost": 170
         }
       ]
     },
@@ -18114,6 +18005,7 @@
               {
                 "InitialWargear": [
                   "wraithbone fists",
+                  "shuriken catapult",
                   "shuriken catapult"
                 ],
                 "Options": [
