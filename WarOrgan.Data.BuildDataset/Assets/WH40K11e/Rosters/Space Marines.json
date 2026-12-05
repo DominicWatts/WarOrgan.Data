@@ -22501,7 +22501,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 190
+          "Cost": 380
         },
         {
           "UnitCount": 2,
@@ -22511,7 +22511,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 190
+          "Cost": 380
         },
         {
           "UnitCount": 3,
@@ -22521,7 +22521,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 230
+          "Cost": 420
         }
       ]
     },
