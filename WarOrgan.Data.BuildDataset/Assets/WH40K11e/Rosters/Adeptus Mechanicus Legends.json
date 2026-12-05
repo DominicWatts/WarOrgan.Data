@@ -713,65 +713,10 @@
         "ModelCompositions": [
           {
             "Limit": {
-              "Min": 0,
-              "Max": 2
-            },
-            "ModelName": "Servitor with heavy bolter",
-            "StatlineRef": "Servitors",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "heavy bolter",
-                  "servitor's tools"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 0,
-              "Max": 2
-            },
-            "ModelName": "Servitor with multi-melta",
-            "StatlineRef": "Servitors",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "multi-melta",
-                  "servitor's tools"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 0,
-              "Max": 2
-            },
-            "ModelName": "Servitor with plasma cannon",
-            "StatlineRef": "Servitors",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "plasma cannon - standard",
-                  "plasma cannon - supercharge",
-                  "servitor's tools"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
               "Min": 4,
               "Max": 4
             },
-            "ModelName": "Servitor with servo-arm",
+            "ModelName": "Servitor",
             "StatlineRef": "Servitors",
             "Keywords": [],
             "Wargear": [
@@ -779,7 +724,35 @@
                 "InitialWargear": [
                   "servitor's servo arm"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 2,
+                    "Replaces": [
+                      "servitor's servo arm"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "heavy bolter",
+                          "servitor's tools"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "multi-melta",
+                          "servitor's tools"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "plasma cannon - standard",
+                          "plasma cannon - supercharge",
+                          "servitor's tools"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -1062,10 +1035,6 @@
       "Points": [
         {
           "ModelCount": 4,
-          "Cost": 50
-        },
-        {
-          "ModelCount": 10,
           "Cost": 50
         }
       ]
