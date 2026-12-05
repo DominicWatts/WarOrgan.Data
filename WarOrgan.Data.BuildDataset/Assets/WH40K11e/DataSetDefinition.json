@@ -365,7 +365,20 @@
       "FactionKeyword": "Heretic Astartes",
       "Category": "Chaos",
       "MainColor": "#5A1414",
-      "DarkColor": "#A65050"
+      "DarkColor": "#A65050",
+      "Allies": [
+        {
+          "FactionKeyword": "Legiones Daemonica",
+          "ArmyPercentageRestriction": 0.25,
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Chaos Daemons",
