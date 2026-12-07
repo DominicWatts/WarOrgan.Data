@@ -132,6 +132,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -151,6 +161,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -163,6 +183,16 @@
       "Allies": [
         {
           "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [
@@ -192,6 +222,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -204,6 +244,16 @@
       "Allies": [
         {
           "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [
@@ -249,6 +299,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -257,7 +317,19 @@
       "FactionKeyword": "Imperial Knights",
       "Category": "Imperium",
       "MainColor": "#1F4E79",
-      "DarkColor": "#5F8FBF"
+      "DarkColor": "#5F8FBF",
+      "Allies": [
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Black Templars",
@@ -275,6 +347,16 @@
         },
         {
           "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [
@@ -308,6 +390,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -327,6 +419,16 @@
         },
         {
           "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [
@@ -369,6 +471,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -388,6 +500,16 @@
         },
         {
           "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [
@@ -421,6 +543,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -440,6 +572,16 @@
         },
         {
           "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [
@@ -473,6 +615,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -492,6 +644,16 @@
         },
         {
           "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [
@@ -525,6 +687,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -544,6 +716,16 @@
         },
         {
           "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [
