@@ -2,7 +2,17 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.46.0
+## Coverage in 1.5.47.0
+
+- 1.5.47 Allies: Agents of the Imperium and Imperial Knights added to eligible Imperium factions, and Chaos Knights added to eligible Chaos factions. Keyword-count, Warlord and Enhancement restrictions remain app limitations.
+
+- 1.5.47 Enhancements: unsupported `Faction: ...` requirements removed across Aeldari and ten other faction rosters so eligible units can see their enhancements.
+
+- 1.5.47 T'au Empire: eight drone selectors now offer the legal one- and two-drone combinations.
+
+- 1.5.47 Thousand Sons: Rhino havoc launcher and Defiler electroscourge limits restructured, and Tzaangor brayhorn and herd banner models separated.
+
+- 1.5.47 Core and Orks: Super-Heavy Walker now has its full movement rule text; the Boarding Actions-only Void Waaagh! rule is removed.
 
 - 1.5.46 Chaos Space Marines: Legionaries Aspiring Champion weapon swaps split into independent slots, preserving duplicate melee choices while preventing two plasma pistols.
 

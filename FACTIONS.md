@@ -44,6 +44,11 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- Allies: 1.5.47 adds Agents of the Imperium and Imperial Knights to eligible Imperium factions, and Chaos Knights to eligible Chaos factions (issues 46, 47, 49). The app still cannot enforce their keyword-count, Warlord or Enhancement restrictions (issue 334; zenchovey/WarOrgan.Data#4).
+- Aeldari and shared enhancements: 1.5.47 removes unsupported `Faction: ...` enhancement requirements from Aeldari and ten other faction rosters, restoring enhancement visibility for eligible units (issues 306, 357).
+- T'au Empire: 1.5.47 converts eight drone selectors to explicit legal one- and two-drone combinations (issue 321).
+- Thousand Sons: 1.5.47 restructures the Rhino havoc launcher and Defiler electroscourge limits and separates Tzaangor brayhorn and herd banner models (issue 359).
+- Core and Orks: 1.5.47 restores the full Super-Heavy Walker movement rule text and removes the Boarding Actions-only Void Waaagh! rule (issues 325, 298).
 - Chaos Space Marines: 1.5.46 splits Legionaries Aspiring Champion weapon swaps into independent slots, preserving legal duplicate melee loadouts while preventing two plasma pistols (issue 365). Chaos Daemons Shadow Legion uses the same canonical Legionaries datasheet and receives the correction.
 - Aeldari: 1.5.45 audits the roster (issue 237), rebuilding Storm Guardian, Windrider, Warlock Conclave, Warlock Skyrunner and Corsair Voidreaver compositions and points and correcting Falcon, War Walker and Wraithlord loadouts, and removes the outdated Strands of Fate army rule (issue 363). The 11 Ynnari and 8 Harlequins datasheets from Codex: Aeldari are not yet in the dataset; the approach and an app test are pending (issue 364).
 - Space Marines: 1.5.45 corrects Terminator Squad 10-model points (issue 360) and the Vanguard Veteran squads' points and Veteran options (issue 354).
