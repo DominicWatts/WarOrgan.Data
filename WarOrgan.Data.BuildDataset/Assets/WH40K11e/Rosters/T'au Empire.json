@@ -402,7 +402,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -421,6 +421,60 @@
                       },
                       {
                         "Items": [
+                          "guardian drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "guardian drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "guardian drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
                           "guardian drone"
                         ]
                       }
@@ -785,7 +839,7 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -804,6 +858,66 @@
                       },
                       {
                         "Items": [
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "missile pod",
                           "missile pod"
                         ]
                       }
@@ -1385,7 +1499,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -1399,6 +1513,42 @@
                       },
                       {
                         "Items": [
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
                           "shield drone"
                         ]
                       }
@@ -1967,7 +2117,7 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -1981,6 +2131,42 @@
                       },
                       {
                         "Items": [
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
                           "shield drone"
                         ]
                       }
@@ -2593,7 +2779,7 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -2607,6 +2793,42 @@
                       },
                       {
                         "Items": [
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
                           "shield drone"
                         ]
                       }
@@ -5130,7 +5352,7 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -5144,6 +5366,42 @@
                       },
                       {
                         "Items": [
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
                           "shield drone"
                         ]
                       }
@@ -9211,7 +9469,7 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -9225,6 +9483,42 @@
                       },
                       {
                         "Items": [
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
                           "shield drone"
                         ]
                       }
@@ -12118,7 +12412,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -12137,6 +12431,60 @@
                       },
                       {
                         "Items": [
+                          "guardian drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "guardian drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "guardian drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
                           "guardian drone"
                         ]
                       }
