@@ -2,7 +2,9 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.45.0
+## Coverage in 1.5.46.0
+
+- 1.5.46 Chaos Space Marines: Legionaries Aspiring Champion weapon swaps split into independent slots, preserving duplicate melee choices while preventing two plasma pistols.
 
 - 1.5.45 Aeldari: roster audited; Storm Guardian, Windrider, Warlock Conclave, Warlock Skyrunner and Corsair Voidreaver compositions and points rebuilt, Falcon, War Walker and Wraithlord default weapons corrected, and the outdated Strands of Fate army rule and its web script removed.
 

@@ -44,6 +44,7 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- Chaos Space Marines: 1.5.46 splits Legionaries Aspiring Champion weapon swaps into independent slots, preserving legal duplicate melee loadouts while preventing two plasma pistols (issue 365). Chaos Daemons Shadow Legion uses the same canonical Legionaries datasheet and receives the correction.
 - Aeldari: 1.5.45 audits the roster (issue 237), rebuilding Storm Guardian, Windrider, Warlock Conclave, Warlock Skyrunner and Corsair Voidreaver compositions and points and correcting Falcon, War Walker and Wraithlord loadouts, and removes the outdated Strands of Fate army rule (issue 363). The 11 Ynnari and 8 Harlequins datasheets from Codex: Aeldari are not yet in the dataset; the approach and an app test are pending (issue 364).
 - Space Marines: 1.5.45 corrects Terminator Squad 10-model points (issue 360) and the Vanguard Veteran squads' points and Veteran options (issue 354).
 - Chaos Space Marines and Chaos Knights: 1.5.45 adds Chaos Daemons allies up to 25% of the battle size under Daemonic Pact (issue 48). Imperial Knights, Chaos Knights and Agents allies need keyword-count limits the data model lacks; raised with the WarOrgan author (zenchovey/WarOrgan.Data#4; issues 46, 47, 49, 334).
