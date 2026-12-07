@@ -7465,9 +7465,7 @@
           "Cost": 35,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -7478,9 +7476,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -7491,9 +7487,7 @@
           "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -7504,9 +7498,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -7560,9 +7552,7 @@
           "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -7574,8 +7564,7 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Daemon Prince",
-            "Faction: World Eaters"
+            "Daemon Prince"
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
@@ -7660,7 +7649,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: World Eaters",
             "Monster"
           ],
           "RequiredOneOfKeywords": [],
@@ -7674,7 +7662,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: World Eaters",
             "Infantry"
           ],
           "RequiredOneOfKeywords": [],
@@ -7688,7 +7675,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: World Eaters",
             "Monster"
           ],
           "RequiredOneOfKeywords": [],
@@ -7701,9 +7687,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -7810,9 +7794,7 @@
           "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -7823,9 +7805,7 @@
           "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -7908,7 +7888,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: World Eaters",
             "Daemon"
           ],
           "RequiredOneOfKeywords": [],
@@ -7922,7 +7901,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: World Eaters",
             "Daemon"
           ],
           "RequiredOneOfKeywords": [],
@@ -7936,7 +7914,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: World Eaters",
             "Daemon"
           ],
           "RequiredOneOfKeywords": [],
@@ -8034,9 +8011,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -8047,9 +8022,7 @@
           "Cost": 10,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -8060,9 +8033,7 @@
           "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -8073,9 +8044,7 @@
           "Cost": 5,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: World Eaters"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -8143,7 +8112,6 @@
           "Features": "Upgrade",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: World Eaters",
             "Vehicle"
           ],
           "RequiredOneOfKeywords": [],
