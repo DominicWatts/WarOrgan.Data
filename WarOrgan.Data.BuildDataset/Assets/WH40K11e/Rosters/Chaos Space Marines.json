@@ -27462,7 +27462,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Heretic Astartes",
             "Khorne"
           ],
           "RequiredOneOfKeywords": [],
@@ -27476,7 +27475,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Heretic Astartes",
             "Tzeentch"
           ],
           "RequiredOneOfKeywords": [],
@@ -27490,7 +27488,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Heretic Astartes",
             "Nurgle"
           ],
           "RequiredOneOfKeywords": [],
@@ -27504,7 +27501,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Heretic Astartes",
             "Slaanesh"
           ],
           "RequiredOneOfKeywords": [],
