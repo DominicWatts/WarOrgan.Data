@@ -670,7 +670,7 @@
     },
     {
       "Regex": "^Super-Heavy Walker$",
-      "Description": "This model uses the current Super-Heavy Walker movement rules."
+      "Description": "Each time a unit with this ability makes a Normal, Advance or Fall Back move:\n- Models in that unit can move through models (including Monster/Vehicle models, but excluding Titanic models) and can move horizontally through sections of terrain features that are 4\" or less in height.\n- Before moving that unit, you can select for all models in that unit to have the Mobile keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit is Battle-shocked."
     },
     {
       "Regex": "^Damaged(?: \\d+)?$",
