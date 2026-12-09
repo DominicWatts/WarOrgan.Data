@@ -8208,13 +8208,12 @@
     },
     {
       "Name": "Reaper's Wager",
-      "Cost": 3,
+      "Cost": 2,
       "Rule": {
         "Title": "Callous Competition",
         "Text": "At the start of the battle, Drukhari units from your army are winning the wager.\nEach time a Drukhari unit from your army destroys an enemy unit, Drukhari units from your army are winning the wager.\nEach time a Harlequins unit from your army destroys an enemy unit, Harlequin units from your army are winning the wager.\nWhile Drukhari units from your army are winning the wager, Harlequin units from your army are losing the wager, and vice versa.\nEach time a Drukhari or Harlequins model from your army makes an attack, if that model’s unit is winning the wager, re-roll a Hit roll of 1. If that model's unit is losing the wager, re‑roll a Hit roll of 1 and re‑roll a Wound roll of 1 instead."
       },
       "ForceDispositions": [
-        "Purge the Foe",
         "Priority Assets"
       ],
       "Stratagems": [
