@@ -44,6 +44,7 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- Drukhari: 1.5.48 applies faction pack changes to character abilities, points and detachments. Reaper's Wager costs 2 DP and uses Priority Assets.
 - Allies: 1.5.47 adds Agents of the Imperium and Imperial Knights to eligible Imperium factions, and Chaos Knights to eligible Chaos factions (issues 46, 47, 49). The app still cannot enforce their keyword-count, Warlord or Enhancement restrictions (issue 334; zenchovey/WarOrgan.Data#4).
 - Aeldari and shared enhancements: 1.5.47 removes unsupported `Faction: ...` enhancement requirements from Aeldari and ten other faction rosters, restoring enhancement visibility for eligible units (issues 306, 357).
 - T'au Empire: 1.5.47 converts eight drone selectors to explicit legal one- and two-drone combinations (issue 321).
