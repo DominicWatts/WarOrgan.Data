@@ -2028,7 +2028,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 4,
+                    "Max": 1,
                     "Replaces": [
                       "high-output burst cannon"
                     ],
@@ -2082,6 +2082,147 @@
                       {
                         "Items": [
                           "plasma rifle"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "battlesuit support system"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "shield generator"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "weapon support system"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "airbursting fragmentation projector"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "cyclic ion blaster - standard",
+                          "cyclic ion blaster - overcharge"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "fusion blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "t'au flamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "burst cannon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "fusion blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "t'au flamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "burst cannon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "fusion blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "t'au flamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "burst cannon"
                         ]
                       }
                     ]
@@ -2725,7 +2866,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 4,
+                    "Max": 1,
                     "Replaces": [
                       "burst cannon"
                     ],
@@ -2774,6 +2915,132 @@
                       {
                         "Items": [
                           "plasma rifle"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "battlesuit support system"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "shield generator"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "weapon support system"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "airbursting fragmentation projector"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "cyclic ion blaster - standard",
+                          "cyclic ion blaster - overcharge"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "fusion blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "t'au flamer"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "fusion blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "t'au flamer"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "fusion blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "t'au flamer"
                         ]
                       }
                     ]
