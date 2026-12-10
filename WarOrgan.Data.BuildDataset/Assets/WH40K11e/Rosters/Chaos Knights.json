@@ -48,6 +48,10 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Conversion (twin conversion beam cannon)",
+          "Text": "Each time an attack is made with this weapon, if the target is more than 24\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "Infos": [],
@@ -6120,6 +6124,10 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Conversion (conversion beam cannon)",
+          "Text": "Each time an attack made with this weapon targets an enemy unit that is not within 12\", an unmodified Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "Infos": [],
