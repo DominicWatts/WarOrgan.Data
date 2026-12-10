@@ -9468,6 +9468,10 @@
         {
           "Title": "Damaged: 1-4 Wounds Remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Conversion (conversion beam cannon)",
+          "Text": "Each time an attack made with this weapon targets a unit more than 12\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "Infos": [],
@@ -22551,6 +22555,10 @@
         {
           "Title": "Vengeance of the Omnissiah",
           "Text": "If a friendly Adeptus Astartes Vehicle model is destroyed within 12\" of this model, until the end of the battle, this model’s Omnissian power axe has an\nAttacks characteristic of 7."
+        },
+        {
+          "Title": "Conversion (conversion beamer)",
+          "Text": "Each time an attack made with this weapon targets a unit more than 12\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "LeaderInfo": {
