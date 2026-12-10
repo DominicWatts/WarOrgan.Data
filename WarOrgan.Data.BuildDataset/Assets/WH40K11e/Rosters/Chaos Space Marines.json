@@ -9488,9 +9488,17 @@
             ]
           },
           {
+            "Key": "hades lascannon",
+            "Cost": 15
+          },
+          {
+            "Key": "heavy reaper autocannon",
+            "Cost": 15
+          },
+          {
             "Key": "additional hades lascannon 2",
             "DisplayName": "Hades Lascannon",
-            "Cost": 0,
+            "Cost": 15,
             "GrantsWeapons": [
               "hades lascannon"
             ]
@@ -9498,7 +9506,7 @@
           {
             "Key": "additional heavy reaper autocannon 2",
             "DisplayName": "Heavy Reaper Autocannon",
-            "Cost": 0,
+            "Cost": 15,
             "GrantsWeapons": [
               "heavy reaper autocannon"
             ]
