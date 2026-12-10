@@ -44,6 +44,7 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- T'au Empire: 1.5.50 lets the Coldstar and Enforcer Commanders take duplicate weapons in their extra slots through per-slot wargear keys; owner-tested in app (issue 370).
 - Chaos Knights: 1.5.49 combines the Knight Despoiler arm swaps into one loadout list (issue 366) and lets Iconoclast Fiefdom take Chaos Space Marines Damned units as allies; the 500-point cap is not enforced (issue 326).
 - T'au Empire: 1.5.49 splits the Coldstar and Enforcer Commander weapon options into separate slots, following v2; the slots are not capped together at GW's four weapons (issue 370).
 - Leagues of Votann: 1.5.49 adds Conversion ability text to Brôkhyr Thunderkyn and Hekaton Land Fortress (issue 369).
