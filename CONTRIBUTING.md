@@ -79,9 +79,11 @@ dotnet run --project WarOrgan.Data.BuildDataset -c Release
 
 ## Wargear picked more than once
 
-War Organ won't let you pick an item in one option group if another group already has it. Two identical "up to 1" groups therefore can't hold the same weapon. A single group with `Max: 4` that replaced one weapon also allowed only one pick on the Coldstar Commander.
+War Organ won't let you pick a choice in one option group if another group on the same model already has that exact choice picked, even when the groups replace different weapons. Groups that only share an item inside different choices are fine (the Baneblade's sponsons work). A single group with `Max: 4` that replaced one weapon also allowed only one pick on the Coldstar Commander.
 
-When a model can take the same weapon several times (for example "up to three of the following, and can take duplicates"), give each extra slot its own alias keys. An alias shows the normal name and grants the real weapon profile:
+This block is useful when GW allows only one of an item (for example "a model cannot be equipped with more than one electroscourge"): keep that item's real key in every group.
+
+When a model can take the same weapon several times (for example "up to three of the following, and can take duplicates", or two arms that can each take the same weapon), give each extra slot its own alias keys. An alias shows the normal name and grants the real weapon profile:
 
 ```json
 {
