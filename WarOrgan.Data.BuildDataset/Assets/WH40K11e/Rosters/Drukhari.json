@@ -79,6 +79,22 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Soul Trap"
+            ],
+            "WeaponAdjustments": [
+              {
+                "Value": "1",
+                "Type": "Add",
+                "Scope": "Model",
+                "TargetStatId": "A",
+                "WeaponSetId": "MELEE WEAPONS"
+              },
+              {
+                "Value": "1",
+                "Type": "Add",
+                "Scope": "Model",
+                "TargetStatId": "S",
+                "WeaponSetId": "MELEE WEAPONS"
+              }
             ]
           }
         ]
@@ -4804,7 +4820,7 @@
             {
               "Id": "splinter rifle",
               "DisplayName": "Splinter Rifle",
-              "Keywords": "Anti-Infantry 3+, Assault",
+              "Keywords": "Anti-Infantry 3+, Assault, Sustained Hits 1: Non-MONSTER/VEHICLE",
               "Flags": "None",
               "Stats": [
                 {
@@ -8301,7 +8317,9 @@
           "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [],
+          "RequiredKeywords": [
+            "Faction: Harlequins"
+          ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -8312,7 +8330,9 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [],
+          "RequiredKeywords": [
+            "Faction: Drukhari"
+          ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -8412,7 +8432,37 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "Anti-Beast 2+",
+              "Type": "Add",
+              "Scope": "Unit",
+              "TargetStatId": "Keywords",
+              "WeaponSetId": "MELEE WEAPONS"
+            },
+            {
+              "Value": "Anti-Beast 2+",
+              "Type": "Add",
+              "Scope": "Unit",
+              "TargetStatId": "Keywords",
+              "WeaponSetId": "RANGED WEAPONS"
+            },
+            {
+              "Value": "Anti-Monster 4+",
+              "Type": "Add",
+              "Scope": "Unit",
+              "TargetStatId": "Keywords",
+              "WeaponSetId": "MELEE WEAPONS"
+            },
+            {
+              "Value": "Anti-Monster 4+",
+              "Type": "Add",
+              "Scope": "Unit",
+              "TargetStatId": "Keywords",
+              "WeaponSetId": "RANGED WEAPONS"
+            }
+          ]
         },
         {
           "Name": "Master Artisan",
@@ -8425,7 +8475,15 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "StatAdjustments": [
+            {
+              "TargetStatId": "W",
+              "Type": "Add",
+              "Scope": "Model",
+              "Value": "1"
+            }
+          ]
         },
         {
           "Name": "Master Repugnomancer [Aura]",
@@ -8441,7 +8499,20 @@
           "RequiredAbilities": []
         }
       ],
-      "Effects": []
+      "Effects": [
+        {
+          "AffectedUnits": [],
+          "AffectedUnitsByKeyword": [
+            "Haemonculus Covens"
+          ],
+          "AddedAbilities": [
+            {
+              "Title": "Stitchflesh Abominations (Covenite Coterie)",
+              "Text": "Each time an attack targets this unit, if that attack’s Strength is greater than this unit’s Toughness, subtract 1 from the Wound roll."
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Kabalite Cartel",
@@ -8521,7 +8592,15 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "StatAdjustments": [
+            {
+              "TargetStatId": "SV",
+              "Type": "Add",
+              "Scope": "Model",
+              "Value": "1"
+            }
+          ]
         },
         {
           "Name": "Webway Awl",
@@ -8534,7 +8613,17 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "DatasheetAdjustments": [
+            {
+              "Target": "CoreAbilities",
+              "Type": "Add",
+              "Scope": "Unit",
+              "Values": [
+                "Deep Strike"
+              ]
+            }
+          ]
         },
         {
           "Name": "Informant Network",
@@ -8560,7 +8649,21 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "StatAdjustments": [
+            {
+              "TargetStatId": "Ld",
+              "Type": "Add",
+              "Scope": "Unit",
+              "Value": "1"
+            },
+            {
+              "TargetStatId": "OC",
+              "Type": "Add",
+              "Scope": "Unit",
+              "Value": "1"
+            }
+          ]
         }
       ],
       "Effects": []
@@ -8682,7 +8785,23 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "AP",
+              "WeaponSetId": "MELEE WEAPONS"
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "D",
+              "WeaponSetId": "MELEE WEAPONS"
+            }
+          ]
         }
       ],
       "Effects": []
@@ -8738,7 +8857,15 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "StatAdjustments": [
+            {
+              "TargetStatId": "T",
+              "Type": "Add",
+              "Scope": "Model",
+              "Value": "1"
+            }
+          ]
         },
         {
           "Name": "Prelude Performer",
@@ -8751,10 +8878,42 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "DatasheetAdjustments": [
+            {
+              "Target": "CoreAbilities",
+              "Type": "Add",
+              "Scope": "Unit",
+              "Values": [
+                "Scouts 8\""
+              ]
+            }
+          ]
         }
       ],
-      "Effects": []
+      "Effects": [
+        {
+          "AffectedUnits": [],
+          "AffectedUnitsByKeyword": [
+            "Wych Cult"
+          ],
+          "AddedAbilities": [
+            {
+              "Title": "Exacting Cruelty (Exhibition of Slaughter)",
+              "Text": "This unit’s melee attacks have [LETHAL HITS] when targeting non-MONSTER and non-VEHICLE units."
+            }
+          ],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "Lethal Hits: non-MONSTER/VEHICLE",
+              "Type": "Add",
+              "Scope": "Unit",
+              "TargetStatId": "Keywords",
+              "WeaponSetId": "MELEE WEAPONS"
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Kabalite Agonysts",
@@ -8807,7 +8966,21 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "StatAdjustments": [
+            {
+              "TargetStatId": "Ld",
+              "Type": "Add",
+              "Scope": "Unit",
+              "Value": "1"
+            },
+            {
+              "TargetStatId": "OC",
+              "Type": "Add",
+              "Scope": "Unit",
+              "Value": "1"
+            }
+          ]
         },
         {
           "Name": "Contempt For Rivals",
@@ -8820,10 +8993,60 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "Precision",
+              "Type": "Add",
+              "Scope": "Unit",
+              "TargetStatId": "Keywords",
+              "WeaponSetId": "RANGED WEAPONS"
+            }
+          ]
         }
       ],
-      "Effects": []
+      "Effects": [
+        {
+          "AffectedUnitsByKeyword": [
+            "Kabal"
+          ],
+          "AddedAbilities": [
+            {
+              "Title": "Contracted Harvest (Kabalite Agonysts)",
+              "Text": "This unit’s ranged attacks have [SUSTAINED HITS 1] when targeting non-MONSTER and non-VEHICLE units."
+            }
+          ],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "Sustained Hits 1: non-MONSTER/VEHICLE",
+              "Type": "Add",
+              "Scope": "Unit",
+              "TargetStatId": "Keywords",
+              "WeaponSetId": "RANGED WEAPONS"
+            }
+          ]
+        },
+        {
+          "AffectedUnitsByKeyword": [
+            "Blades for Hire"
+          ],
+          "AddedAbilities": [
+            {
+              "Title": "Contracted Harvest (Kabalite Agonysts)",
+              "Text": "This unit’s ranged attacks have [SUSTAINED HITS 1] when targeting non-MONSTER and non-VEHICLE units."
+            }
+          ],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "Sustained Hits 1: non-MONSTER/VEHICLE",
+              "Type": "Add",
+              "Scope": "Unit",
+              "TargetStatId": "Keywords",
+              "WeaponSetId": "RANGED WEAPONS"
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Tools of Torment",
@@ -8893,7 +9116,22 @@
           "RequiredAbilities": []
         }
       ],
-      "Effects": []
+      "Effects": [
+        {
+          "AffectedUnits": [
+            "CRONOS",
+            "TALOS"
+          ],
+          "StatAdjustments": [
+            {
+              "TargetStatId": "T",
+              "Type": "Add",
+              "Scope": "Unit",
+              "Value": "2"
+            }
+          ]
+        }
+      ]
     }
   ],
   "ArmyRules": [
