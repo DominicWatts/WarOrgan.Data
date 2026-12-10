@@ -996,6 +996,10 @@
         {
           "Title": "Guerrilla Adepts",
           "Text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding MONSTERS and VEHICLES). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it."
+        },
+        {
+          "Title": "Conversion (SP conversion beamer)",
+          "Text": "Each time an attack made with this weapon targets an enemy unit that is not within 12\", an unmodified Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "Infos": [],
@@ -3784,6 +3788,10 @@
         {
           "Title": "Pan spectral scanner",
           "Text": "Each time a model in the bearer's unit makes a ranged attack, re-roll a Hit roll of 1."
+        },
+        {
+          "Title": "Conversion (SP heavy conversion beamer)",
+          "Text": "Each time an attack made with this weapon targets an enemy unit that is not within 12\", an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "Infos": [],
