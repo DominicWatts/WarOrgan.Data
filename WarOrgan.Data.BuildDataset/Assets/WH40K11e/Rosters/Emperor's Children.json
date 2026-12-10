@@ -1786,12 +1786,12 @@
                       },
                       {
                         "Items": [
-                          "hades lascannon"
+                          "additional hades lascannon 2"
                         ]
                       },
                       {
                         "Items": [
-                          "heavy reaper autocannon"
+                          "additional heavy reaper autocannon 2"
                         ]
                       }
                     ]
@@ -1816,7 +1816,24 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "additional hades lascannon 2",
+            "DisplayName": "Hades Lascannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "hades lascannon"
+            ]
+          },
+          {
+            "Key": "additional heavy reaper autocannon 2",
+            "DisplayName": "Heavy Reaper Autocannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "heavy reaper autocannon"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
