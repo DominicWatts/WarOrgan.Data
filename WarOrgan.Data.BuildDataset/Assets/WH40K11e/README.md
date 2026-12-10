@@ -2,7 +2,9 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.48.0
+## Coverage in 1.5.49.0
+
+- 1.5.49 Chaos Knights: Knight Despoiler arm weapon swaps combined into one loadout list so both arms can be swapped (issue 366); Damned units from Chaos Space Marines can be added as allies in Iconoclast Fiefdom, with the 500-point cap left as rule text (issue 326). T'au Empire: Commander in Coldstar Battlesuit and Enforcer Commander weapon options split into separate slots (issue 370). Leagues of Votann: Conversion ability text added to Brôkhyr Thunderkyn and Hekaton Land Fortress (issue 369). Drukhari: enhancements and detachments updated to match datasheet changes.
 
 - 1.5.48 Drukhari faction pack updates: revised character abilities, unit points, detachment rules, stratagems and enhancements. Reaper's Wager costs 2 DP and retains Priority Assets as its sole Force Disposition.
 
