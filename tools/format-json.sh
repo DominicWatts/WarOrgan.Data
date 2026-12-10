@@ -29,7 +29,7 @@ for f in "${files[@]}"; do
     continue
   fi
   # Line endings are handled by Git, so ignore CR differences.
-  if cmp -s <(tr -d '\r' < "$f") <(tr -d '\r' < "$tmp"); then
+  if cmp -s <(tr -d "\r" < "$f" 2>/dev/null) <(tr -d "\r" < "$tmp" 2>/dev/null); then
     rm -f "$tmp"
   elif [[ $check -eq 1 ]]; then
     echo "Not formatted: $f" >&2
