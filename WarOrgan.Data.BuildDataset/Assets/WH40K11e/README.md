@@ -2,7 +2,9 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.47.0
+## Coverage in 1.5.48.0
+
+- 1.5.48 Drukhari faction pack updates: revised character abilities, unit points, detachment rules, stratagems and enhancements. Reaper's Wager costs 2 DP and retains Priority Assets as its sole Force Disposition.
 
 - 1.5.47 Allies: Agents of the Imperium and Imperial Knights added to eligible Imperium factions, and Chaos Knights added to eligible Chaos factions. Keyword-count, Warlord and Enhancement restrictions remain app limitations.
 

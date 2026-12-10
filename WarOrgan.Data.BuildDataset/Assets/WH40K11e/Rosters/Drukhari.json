@@ -93,8 +93,12 @@
           "Text": "Once per battle, at the start of any phase, you can select one friendly DRUKHARI unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked."
         },
         {
-          "Title": "Devious Mastermind",
-          "Text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
+          "Title": "Tactical Leader",
+          "Text": "Once per battle round, per army: When you target this unit with a core stratagem, that use is -1CP."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Hatred Eternal (Pain)",
@@ -784,7 +788,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 85
+          "Cost": 80
         }
       ]
     },
@@ -1717,7 +1721,7 @@
       "Points": [
         {
           "ModelCount": 10,
-          "Cost": 115
+          "Cost": 110
         }
       ]
     },
@@ -2979,7 +2983,7 @@
       "Points": [
         {
           "ModelCount": 10,
-          "Cost": 110
+          "Cost": 100
         }
       ]
     },
@@ -3026,6 +3030,10 @@
         {
           "Title": "Mind Like a Steel Trap",
           "Text": "Once per turn, when your opponent targets a unit from their army within 12” of this model with a stratagem, you can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP."
+        },
+        {
+          "Title": "Strategic Commander",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -3529,32 +3537,32 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 80
+          "Cost": 75
         },
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 160
+          "Cost": 150
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 80
+          "Cost": 75
         },
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 160
+          "Cost": 150
         },
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 90
+          "Cost": 85
         },
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 170
+          "Cost": 160
         }
       ]
     },
@@ -4475,7 +4483,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 170
+          "Cost": 155
         }
       ]
     },
@@ -5898,17 +5906,17 @@
         {
           "UnitCount": 1,
           "ModelCount": 5,
-          "Cost": 75
+          "Cost": 70
         },
         {
           "UnitCount": 2,
           "ModelCount": 5,
-          "Cost": 75
+          "Cost": 70
         },
         {
           "UnitCount": 3,
           "ModelCount": 5,
-          "Cost": 85
+          "Cost": 80
         }
       ]
     },
@@ -7138,7 +7146,7 @@
       "Points": [
         {
           "ModelCount": 1,
-          "Cost": 245
+          "Cost": 225
         }
       ]
     },
@@ -8059,7 +8067,7 @@
         },
         {
           "Name": "Labyrinthine Cunning",
-          "Description": "ARCHON model only. At the start of your Command phase, if the bearer is on the battlefield, you can do one of the following:\nSpend 1 Pain token and gain 1CP.\nRoll one D6: on a 4+, you gain 1CP.",
+          "Description": "ARCHON model only. This unit’s ranged attacks have [ASSAULT]. When this unit is selected to make an advance/fall-back move, that advance/fall-back move does not prevent this unit from being eligible to shoot, eligible to declare a charge or eligible to start an action.",
           "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -8200,13 +8208,12 @@
     },
     {
       "Name": "Reaper's Wager",
-      "Cost": 3,
+      "Cost": 2,
       "Rule": {
         "Title": "Callous Competition",
         "Text": "At the start of the battle, Drukhari units from your army are winning the wager.\nEach time a Drukhari unit from your army destroys an enemy unit, Drukhari units from your army are winning the wager.\nEach time a Harlequins unit from your army destroys an enemy unit, Harlequin units from your army are winning the wager.\nWhile Drukhari units from your army are winning the wager, Harlequin units from your army are losing the wager, and vice versa.\nEach time a Drukhari or Harlequins model from your army makes an attack, if that model’s unit is winning the wager, re-roll a Hit roll of 1. If that model's unit is losing the wager, re‑roll a Hit roll of 1 and re‑roll a Wound roll of 1 instead."
       },
       "ForceDispositions": [
-        "Purge the Foe",
         "Priority Assets"
       ],
       "Stratagems": [
@@ -8454,7 +8461,7 @@
           "Phase": "Fight",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One KABAL or BLADES FOR HIRE unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly DRUKHARI unit (excluding VEHICLES).",
-          "Effect": "Until the end of the phase, each time you would allocate an attack to a model in your KABAL or BLADES FOR HIRE unit, if your DRUKHARI unit is within Engagement Range of the attacking model, no saving throw is made for that attack; instead, your DRUKHARI unit suffers a number of mortal wounds equal to the Damage characteristic of that attack."
+          "Effect": "When an enemy unit is making attacks, at the end of the Wound Rolls step, if those attacks target that KABAL or BLADES FOR HIRE unit and if your DRUKHARI unit is engaged with the attacking unit, your opponent does the following: select one wound; end the attack sequence for that wound; your DRUKHARI unit suffers a number of mortal wounds equal to that attack’s Damage characteristic. Your opponent repeats these steps until there are no wounds to resolve, or until your DRUKHARI unit is destroyed (whichever happens first). When your DRUKHARI unit is destroyed, the attack sequence continues for any remaining attacks."
         },
         {
           "Name": "Taken Alive",
@@ -8685,7 +8692,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Exacting Cruelty",
-        "Text": "Friendly WYCH CULT units' melee attacks have [LETHAL HITS: non-MONSTER/VEHICLE].\n\nThis detachment has the WYCH CULT tag and cannot be taken with another WYCH CULT detachment.\n\n**Corsairs and Travelling Players**\n\nIf your Army Faction is DRUKHARI, you can include HARLEQUINS and ANHRATHE units in your army, even though they do not have the DRUKHARI Faction keyword. The combined points value of HARLEQUINS and/or ANHRATHE units you can include in your army depends on the battle size, as follows:\n- Incursion: Up to 250 pts\n- Strike Force: Up to 500 pts\n- Onslaught: Up to 750 pts\nNo HARLEQUINS or ANHRATHE models included in your army in this way can be your WARLORD, and they cannot be given Enhancements."
+        "Text": "Friendly WYCH CULT units' melee attacks have [LETHAL HITS: non-MONSTER/VEHICLE]. Each time a friendly WYCH CULT unit makes a charge move, until the end of the turn, melee weapons equipped by models in that unit have +1 Strength.\n\n**Corsairs and Travelling Players**\n\nIf your Army Faction is DRUKHARI, you can include HARLEQUINS and ANHRATHE units in your army, even though they do not have the DRUKHARI Faction keyword. The combined points value of HARLEQUINS and/or ANHRATHE units you can include in your army depends on the battle size, as follows:\n- Incursion: Up to 250 pts\n- Strike Force: Up to 500 pts\n- Onslaught: Up to 750 pts\nNo HARLEQUINS or ANHRATHE models included in your army in this way can be your WARLORD, and they cannot be given Enhancements."
       },
       "ForceDispositions": [
         "Reconnaissance"
@@ -8707,7 +8714,7 @@
           "Phase": "Shooting",
           "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly <k>Wych Cult</k> unit.",
           "Target": "That <k>Wych Cult</k> unit.",
-          "Effect": "Your unit has 5+ <b>InSv</b>."
+          "Effect": "Select one enemy MONSTER or VEHICLE unit engaged with your unit and roll six D6; for each 4+, that enemy unit suffers 1 mortal wound."
         },
         {
           "Name": "Sculpting the Stage",
@@ -8734,8 +8741,8 @@
           "RequiredAbilities": []
         },
         {
-          "Name": "Periapt of Torments",
-          "Description": "SUCCUBUS model only. Enemy units cannot target this unit with snap shooting attacks.",
+          "Name": "Prelude Performer",
+          "Description": "SUCCUBUS model only. This unit has the Scouts 8\" ability.",
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
@@ -8754,7 +8761,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Contracted Harvest",
-        "Text": "Friendly BLADES FOR HIRE/KABAL units’ ranged attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE].\n\nThis detachment has the KABAL tag and cannot be taken with another KABAL detachment.\n\n**Corsairs and Travelling Players**\n\nIf your Army Faction is DRUKHARI, you can include HARLEQUINS and ANHRATHE units in your army, even though they do not have the DRUKHARI Faction keyword. The combined points value of HARLEQUINS and/or ANHRATHE units you can include in your army depends on the battle size, as follows:\n- Incursion: Up to 250 pts\n- Strike Force: Up to 500 pts\n- Onslaught: Up to 750 pts\nNo HARLEQUINS or ANHRATHE models included in your army in this way can be your WARLORD, and they cannot be given Enhancements."
+        "Text": "Friendly BLADES FOR HIRE/KABAL units’ ranged attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE]. Each time a friendly BLADES FOR HIRE or KABAL unit makes a charge move, until the end of the turn, melee weapons equipped by models in that unit have +1 Strength.\n\n**Corsairs and Travelling Players**\n\nIf your Army Faction is DRUKHARI, you can include HARLEQUINS and ANHRATHE units in your army, even though they do not have the DRUKHARI Faction keyword. The combined points value of HARLEQUINS and/or ANHRATHE units you can include in your army depends on the battle size, as follows:\n- Incursion: Up to 250 pts\n- Strike Force: Up to 500 pts\n- Onslaught: Up to 750 pts\nNo HARLEQUINS or ANHRATHE models included in your army in this way can be your WARLORD, and they cannot be given Enhancements."
       },
       "ForceDispositions": [
         "Disruption"
@@ -8823,7 +8830,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Darkest Artifice",
-        "Text": "Attacks that target friendly CRONOS/TALOS units with a S greater than that unit’s T have ‑1 to wound rolls.\n\n\nThis detachment has the COVENS tag and cannot be taken with another COVENS detachment.\n\n**Corsairs and Travelling Players**\n\nIf your Army Faction is DRUKHARI, you can include HARLEQUINS and ANHRATHE units in your army, even though they do not have the DRUKHARI Faction keyword. The combined points value of HARLEQUINS and/or ANHRATHE units you can include in your army depends on the battle size, as follows:\n- Incursion: Up to 250 pts\n- Strike Force: Up to 500 pts\n- Onslaught: Up to 750 pts\nNo HARLEQUINS or ANHRATHE models included in your army in this way can be your WARLORD, and they cannot be given Enhancements."
+        "Text": "Friendly CRONOS/TALOS units have +2 Toughness. Each time a friendly HAEMONCULUS COVENS unit makes a charge move, until the end of the turn, melee weapons equipped by models in that unit have +1 Strength.\n\n**Corsairs and Travelling Players**\n\nIf your Army Faction is DRUKHARI, you can include HARLEQUINS and ANHRATHE units in your army, even though they do not have the DRUKHARI Faction keyword. The combined points value of HARLEQUINS and/or ANHRATHE units you can include in your army depends on the battle size, as follows:\n- Incursion: Up to 250 pts\n- Strike Force: Up to 500 pts\n- Onslaught: Up to 750 pts\nNo HARLEQUINS or ANHRATHE models included in your army in this way can be your WARLORD, and they cannot be given Enhancements."
       },
       "ForceDispositions": [
         "Take and Hold"
@@ -8836,16 +8843,16 @@
           "Phase": "Movement",
           "When": "Your Movement phase, when a friendly <k>Haemonculus Covens</k> unit is selected to make a <b>fall‑back move</b>.",
           "Target": "That <k>Haemonculus Covens</k> unit.",
-          "Effect": "That move does not prevent your unit from being <b>eligible to declare a charge</b>."
+          "Effect": "That move does not prevent your unit from being <b>eligible to shoot</b> or <b>eligible to declare a charge</b>."
         },
         {
           "Name": "Salting the Wound",
           "Category": "Tools of Torment Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
-          "When": "Fight phase, when a friendly <k>CRONOS/TALOS</k> unit is <b>selected to fight</b>.",
-          "Target": "That <k>CRONOS/TALOS</k> unit.",
-          "Effect": "Your unit’s attacks that target a <b>battle‑shocked</b> unit have <k>[Devastating Wounds]</k>."
+          "Phase": "Shooting or Fight",
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly <k>HAEMONCULUS COVENS</k> unit.",
+          "Target": "That <k>HAEMONCULUS COVENS</k> unit.",
+          "Effect": "Attacks that target your unit have -1 Armour Penetration until that enemy unit has finished making attacks."
         },
         {
           "Name": "Dividends of Agony",
@@ -8891,8 +8898,16 @@
   ],
   "ArmyRules": [
     {
+      "Title": "Strategic Commander",
+      "Text": "Through experience, instinct or artifice, some leaders are capable of orchestrating exceptional strategic conquests.\n\nAt the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+    },
+    {
+      "Title": "Aerialist Reactions",
+      "Text": "Experienced Commorrite raiders possess heightened athleticism and exceptional reactions. Coupled with their transports’ open decks, chain-snare rigging and the hooked spool lines many warriors carry, it is rare for them to be trapped aboard anti-grav transports that are destroyed.\n\nFriendly DRUKHARI units that make hazard rolls as a result of disembarking from a TRANSPORT (e.g. before making an emergency disembark move) have +1 to those hazard rolls."
+    },
+    {
       "Title": "Power from Pain",
-      "Text": "Pain Abilities\nAll DRUKHARI units have a Pain ability, tagged with the word ‘Pain’. Pain abilities only apply to a unit while it is Empowered. If your Army Faction is DRUKHARI, you can Empower units from your army with Pain abilities by spending Pain tokens (see below).\n\nDesigner’s Note: You can also spend Pain tokens to activate additional effects in certain other rules such as Enhancements and Stratagems.\n\nGaining Pain Tokens\nIf your Army Faction is DRUKHARI, you gain Pain tokens as follows:\n\n- 1 Pain token at the start of your Command phase.\n- 1 Pain token each time an enemy unit is destroyed.\n- 1 Pain token each time an enemy unit fails a Battle-shock test.\nEach time you gain a Pain token, keep it to one side - this is your Pain token pool. Each time you spend a Pain token, reduce your Pain token pool by the same amount.\n\nEmpowered Through Pain\nEach Pain ability will state when you can spend Pain tokens to Empower that unit. When you do, until the end of the phase, that unit is Empowered and all Pain abilities it has take effect. While an Attached unit is Empowered, the Pain abilities of all Leader and Bodyguard units in that unit take effect - you do not need to spend additional Pain tokens to activate each of those Pain abilities.\n\nExample: At the start of your Charge phase, you spend 1 Pain token to Empower a unit of Wyches. The unit becomes Empowered, and so its Acrobatic Gladiators ability takes effect until the end of the phase. A Succubus is leading the unit, and so its Lithe Agility ability also takes effect until the end of the phase (no additional Pain token is required to activate that ability as well)."
+      "Text": "Pain Abilities\nAll DRUKHARI units have a Pain ability, tagged with the word ‘Pain’. Pain abilities only apply to a unit while it is Empowered. If your Army Faction is DRUKHARI, you can Empower units from your army with Pain abilities by spending Pain tokens (see below).\n\nDesigner’s Note: You can also spend Pain tokens to activate additional effects in certain other rules such as Enhancements and Stratagems.\n\nGaining Pain Tokens\nIf your Army Faction is DRUKHARI, you gain Pain tokens as follows:\n\n- 2 Pain tokens at the start of the battle.\n- 1 Pain token at the start of your Command phase.\n- 1 Pain token each time an enemy unit is destroyed.\n- 1 Pain token each time an enemy unit fails a Battle-shock test.\nEach time you gain a Pain token, keep it to one side - this is your Pain token pool. Each time you spend a Pain token, reduce your Pain token pool by the same amount.\n\nEmpowered Through Pain\nEach Pain ability will state when you can spend Pain tokens to Empower that unit. When you do, until the end of the phase, that unit is Empowered and all Pain abilities it has take effect. While an Attached unit is Empowered, the Pain abilities of all Leader and Bodyguard units in that unit take effect - you do not need to spend additional Pain tokens to activate each of those Pain abilities.\n\nExample: At the start of your Charge phase, you spend 1 Pain token to Empower a unit of Wyches. The unit becomes Empowered, and so its Acrobatic Gladiators ability takes effect until the end of the phase. A Succubus is leading the unit, and so its Lithe Agility ability also takes effect until the end of the phase (no additional Pain token is required to activate that ability as well)."
     },
     {
       "Title": "Corsairs and Travelling Players",

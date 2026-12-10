@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-10 : 1.5.48.0 - Drukhari faction pack updates: revised character abilities, unit points, detachment rules, stratagems and enhancements. Reaper's Wager costs 2 DP and retains Priority Assets as its sole Force Disposition.
+
 2026-12-07 : 1.5.47.0 - Allies: Agents of the Imperium and Imperial Knights added to eligible Imperium factions, and Chaos Knights added to eligible Chaos factions; keyword-count, Warlord and Enhancement restrictions remain app limitations (issues 46, 47, 49, 334). Enhancements: unsupported `Faction: ...` requirements removed from Aeldari and ten other faction rosters so eligible units can see their enhancements (issues 306, 357). T'au Empire: eight drone selectors converted to legal one- and two-drone combinations (issue 321). Thousand Sons: Rhino havoc launcher and Defiler electroscourge limits restructured, with separate Tzaangor brayhorn and herd banner models (issue 359). Core: Super-Heavy Walker placeholder replaced with full movement rule text (issue 325). Orks: Boarding Actions-only Void Waaagh! rule removed (issue 298).
 
 2026-12-07 : 1.5.46.0 - Chaos Space Marines: Legionaries Aspiring Champion weapon swaps split into independent slots, preserving duplicate accursed weapon, Astartes chainsword and heavy melee weapon loadouts while preventing two plasma pistols (issue 365).
