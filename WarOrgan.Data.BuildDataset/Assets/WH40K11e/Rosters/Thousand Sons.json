@@ -1401,20 +1401,16 @@
                   },
                   {
                     "Max": 1,
-                    "Options": [
-                      {
-                        "Items": [
-                          "havoc launcher"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
                     "Replaces": [
                       "inferno combi-bolter"
                     ],
                     "Options": [
+                      {
+                        "Items": [
+                          "inferno combi-bolter",
+                          "havoc launcher"
+                        ]
+                      },
                       {
                         "Items": [
                           "havoc launcher"
@@ -2814,21 +2810,76 @@
                     "Max": 1,
                     "Replaces": [
                       "heavy missile launcher - frag",
-                      "heavy missile launcher - krak"
+                      "heavy missile launcher - krak",
+                      "heavy baleflamer"
                     ],
                     "Options": [
                       {
                         "Items": [
+                          "heavy missile launcher - frag",
+                          "heavy missile launcher - krak",
                           "electroscourge"
                         ]
                       },
                       {
                         "Items": [
+                          "heavy missile launcher - frag",
+                          "heavy missile launcher - krak",
                           "hades lascannon"
                         ]
                       },
                       {
                         "Items": [
+                          "heavy missile launcher - frag",
+                          "heavy missile launcher - krak",
+                          "heavy reaper autocannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "electroscourge",
+                          "heavy baleflamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "electroscourge",
+                          "hades lascannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "electroscourge",
+                          "heavy reaper autocannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "hades lascannon",
+                          "heavy baleflamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "hades lascannon",
+                          "hades lascannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "hades lascannon",
+                          "heavy reaper autocannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "heavy reaper autocannon",
+                          "heavy baleflamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "heavy reaper autocannon",
                           "heavy reaper autocannon"
                         ]
                       }
@@ -2843,29 +2894,6 @@
                       {
                         "Items": [
                           "ectoplasma destructor"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Replaces": [
-                      "heavy baleflamer"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "electroscourge"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "hades lascannon"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "heavy reaper autocannon"
                         ]
                       }
                     ]
@@ -8786,8 +8814,8 @@
           },
           {
             "Limit": {
-              "Min": 9,
-              "Max": 19
+              "Min": 7,
+              "Max": 17
             },
             "ModelName": "Tzaangor",
             "StatlineRef": "Tzaangors",
@@ -8799,7 +8827,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 19,
+                    "Max": 17,
                     "Replaces": [
                       "tzaangor blades"
                     ],
@@ -8811,23 +8839,69 @@
                         ]
                       }
                     ]
-                  },
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Tzaangor with brayhorn",
+            "StatlineRef": "Tzaangors",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "tzaangor blades",
+                  "brayhorn"
+                ],
+                "Options": [
                   {
                     "Max": 1,
+                    "Replaces": [
+                      "tzaangor blades"
+                    ],
                     "Options": [
                       {
                         "Items": [
-                          "brayhorn"
+                          "chainsword",
+                          "autopistol"
                         ]
                       }
                     ]
-                  },
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Tzaangor with herd banner",
+            "StatlineRef": "Tzaangors",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "tzaangor blades",
+                  "herd banner"
+                ],
+                "Options": [
                   {
                     "Max": 1,
+                    "Replaces": [
+                      "tzaangor blades"
+                    ],
                     "Options": [
                       {
                         "Items": [
-                          "herd banner"
+                          "chainsword",
+                          "autopistol"
                         ]
                       }
                     ]
@@ -9131,9 +9205,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9144,9 +9216,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9157,9 +9227,7 @@
           "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9170,9 +9238,7 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9254,9 +9320,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9267,9 +9331,7 @@
           "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9280,9 +9342,7 @@
           "Cost": 35,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9378,7 +9438,6 @@
           "RequiredUnitNames": [],
           "RequiredKeywords": [],
           "RequiredOneOfKeywords": [
-            "Faction: Thousand Sons",
             "Lord of Change"
           ],
           "ExcludedKeywords": [],
@@ -9391,7 +9450,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Thousand Sons",
             "Infantry"
           ],
           "RequiredOneOfKeywords": [],
@@ -9406,7 +9464,6 @@
           "RequiredUnitNames": [],
           "RequiredKeywords": [],
           "RequiredOneOfKeywords": [
-            "Faction: Thousand Sons",
             "Lord of Change"
           ],
           "ExcludedKeywords": [],
@@ -9419,7 +9476,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Thousand Sons",
             "Infantry"
           ],
           "RequiredOneOfKeywords": [],
@@ -9630,9 +9686,7 @@
           "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9643,9 +9697,7 @@
           "Cost": 5,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9656,9 +9708,7 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9670,7 +9720,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Thousand Sons",
             "Infantry"
           ],
           "RequiredOneOfKeywords": [],
@@ -9753,9 +9802,7 @@
           "Cost": 5,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9767,7 +9814,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Thousand Sons",
             "Infantry"
           ],
           "RequiredOneOfKeywords": [],
@@ -9780,9 +9826,7 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9793,9 +9837,7 @@
           "Cost": 10,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -9850,7 +9892,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Thousand Sons",
             "Psyker"
           ],
           "RequiredOneOfKeywords": [
@@ -9867,7 +9908,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Thousand Sons",
             "Psyker"
           ],
           "RequiredOneOfKeywords": [
@@ -9926,9 +9966,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [
             "Sorcerer",
             "Exalted Sorcerer"
@@ -9942,9 +9980,7 @@
           "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Thousand Sons"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [
             "Sorcerer",
             "Exalted Sorcerer"
@@ -10005,7 +10041,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Thousand Sons",
             "Tzaangor Shaman"
           ],
           "RequiredOneOfKeywords": [],

@@ -22501,7 +22501,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 190
+          "Cost": 380
         },
         {
           "UnitCount": 2,
@@ -22511,7 +22511,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 190
+          "Cost": 380
         },
         {
           "UnitCount": 3,
@@ -22521,7 +22521,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 230
+          "Cost": 420
         }
       ]
     },
@@ -22906,7 +22906,36 @@
                   "master-crafted power weapon",
                   "heavy bolt pistol"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 2,
+                    "PerXModels": 5,
+                    "Replaces": [
+                      "heavy bolt pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "plasma pistol (supercharge)",
+                          "plasma pistol (standard)"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 9,
+                    "Replaces": [
+                      "heavy bolt pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "combat shield"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -22973,43 +23002,6 @@
                     ]
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 0,
-              "Max": 0
-            },
-            "ModelName": "Vanguard Veteran with Jump Pack",
-            "StatlineRef": "Vanguard Veteran Squad with Jump Packs",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "plasma pistol (supercharge)",
-                  "plasma pistol (standard)",
-                  "master-crafted power weapon"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 0,
-              "Max": 0
-            },
-            "ModelName": "Vanguard Veteran wtih Jump Packs",
-            "StatlineRef": "Vanguard Veteran Squad with Jump Packs",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "master-crafted power weapon",
-                  "combat shield"
-                ],
-                "Options": []
               }
             ]
           }
@@ -23339,7 +23331,7 @@
         {
           "UnitCount": 1,
           "ModelCount": 10,
-          "Cost": 110
+          "Cost": 220
         },
         {
           "UnitCount": 2,
@@ -23349,7 +23341,7 @@
         {
           "UnitCount": 2,
           "ModelCount": 10,
-          "Cost": 110
+          "Cost": 220
         },
         {
           "UnitCount": 3,
@@ -23359,7 +23351,7 @@
         {
           "UnitCount": 3,
           "ModelCount": 10,
-          "Cost": 130
+          "Cost": 240
         }
       ]
     }

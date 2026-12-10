@@ -14,8 +14,8 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 | Adeptus Custodes | 29/29 (100%) | 7/7 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/3 (67%) |
 | Adeptus Mechanicus | 34/34 (100%) | 4/4 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 6/8 (75%) |
 | Agents of the Imperium | 28/28 (100%) | 11/11 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 2/6 (33%) |
-| Grey Knights | 26/26 (100%) | 5/5 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/8 (50%) |
-| Imperial Knights | 22/22 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/9 (44%) |
+| Grey Knights | 26/26 (100%) | 5/5 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/8 (88%) |
+| Imperial Knights | 22/22 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
 | Space Marines | 72/72 (100%) | 72/72 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 14/17 (82%) |
 | Black Templars | 16/16 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 5/10 (50%) |
 | Blood Angels | 14/14 (100%) | 8/8 (100%) | ✅ | ❌ | ❌ | ❌ | ✅ | 6/9 (67%) |
@@ -35,15 +35,27 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 | Emperor's Children | 18/18 (100%) | 0/0 (n/a) | ❌ | ✅ | ✅ | ✅ | ✅ | 7/8 (88%) |
 | Thousand Sons | 29/29 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/8 (38%) |
 | World Eaters | 25/25 (100%) | 2/2 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
-| Aeldari | 57/57 (100%) | 21/21 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 5/11 (45%) |
+| Aeldari | 57/57 (100%) | 21/21 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 7/12 (58%) |
 | Drukhari | 23/23 (100%) | 7/7 (100%) | ❌ | ❌ | ❌ | ❌ | ✅ | 3/9 (33%) |
-| Leagues of Votann | 22/22 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 4/8 (50%) |
-| Necrons | 52/52 (100%) | 12/12 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 3/9 (33%) |
+| Leagues of Votann | 22/22 (100%) | 0/0 (n/a) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/8 (100%) |
+| Necrons | 52/52 (100%) | 12/12 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 8/9 (89%) |
 | Orks | 55/55 (100%) | 15/15 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 10/13 (77%) |
 | T'au Empire | 43/43 (100%) | 20/20 (100%) | ✅ | ✅ | ✅ | ✅ | ✅ | 9/11 (82%) |
 
 ## Status notes
 
+- Allies: 1.5.47 adds Agents of the Imperium and Imperial Knights to eligible Imperium factions, and Chaos Knights to eligible Chaos factions (issues 46, 47, 49). The app still cannot enforce their keyword-count, Warlord or Enhancement restrictions (issue 334; zenchovey/WarOrgan.Data#4).
+- Aeldari and shared enhancements: 1.5.47 removes unsupported `Faction: ...` enhancement requirements from Aeldari and ten other faction rosters, restoring enhancement visibility for eligible units (issues 306, 357).
+- T'au Empire: 1.5.47 converts eight drone selectors to explicit legal one- and two-drone combinations (issue 321).
+- Thousand Sons: 1.5.47 restructures the Rhino havoc launcher and Defiler electroscourge limits and separates Tzaangor brayhorn and herd banner models (issue 359).
+- Core and Orks: 1.5.47 restores the full Super-Heavy Walker movement rule text and removes the Boarding Actions-only Void Waaagh! rule (issues 325, 298).
+- Chaos Space Marines: 1.5.46 splits Legionaries Aspiring Champion weapon swaps into independent slots, preserving legal duplicate melee loadouts while preventing two plasma pistols (issue 365). Chaos Daemons Shadow Legion uses the same canonical Legionaries datasheet and receives the correction.
+- Aeldari: 1.5.45 audits the roster (issue 237), rebuilding Storm Guardian, Windrider, Warlock Conclave, Warlock Skyrunner and Corsair Voidreaver compositions and points and correcting Falcon, War Walker and Wraithlord loadouts, and removes the outdated Strands of Fate army rule (issue 363). The 11 Ynnari and 8 Harlequins datasheets from Codex: Aeldari are not yet in the dataset; the approach and an app test are pending (issue 364).
+- Space Marines: 1.5.45 corrects Terminator Squad 10-model points (issue 360) and the Vanguard Veteran squads' points and Veteran options (issue 354).
+- Chaos Space Marines and Chaos Knights: 1.5.45 adds Chaos Daemons allies up to 25% of the battle size under Daemonic Pact (issue 48). Imperial Knights, Chaos Knights and Agents allies need keyword-count limits the data model lacks; raised with the WarOrgan author (zenchovey/WarOrgan.Data#4; issues 46, 47, 49, 334).
+- Adeptus Mechanicus: 1.5.45 makes Legends Servitors 4 models with up to 2 heavy weapons (issue 361).
+- Emperor's Children and Agents of the Imperium: 1.5.45 limits Tormentor special weapons to 1 per 5 models (issue 219) and lets Assassins take Veiled Blade enhancements (issue 81).
+- Necrons: Leader/Support links audited with no changes needed (issue 257); the faction audit is complete.
 - Grey Knights: 1.5.44 audits the detachments, roster and Leader/Support links (issues 86-89). Brotherhood Terminator, Paladin and Strike Squad compositions and points brackets are rebuilt, per-5 heavy weapon limits, the Rhino storm bolter and Legends Servitors are corrected; the faction audit is complete.
 - Necrons: 1.5.44 audits the detachments and roster (issues 253-256), with plain-text rules, Upgrade suffixes and Lokhust Destroyers and Lokhust Heavy Destroyers points brackets corrected. Leader/Support links remain open (issue 257).
 - Imperial Knights: 1.5.44 audits army rules, all eight detachments, the roster and Leader/Support links (issues 91-95). Code Chivalric, Freeblades, Questor Forgepact and Gate Warden Lance texts are restored and the Armiger Moirax loadout is corrected; Canis Rex keeps Sir Hekhtur as a second model.

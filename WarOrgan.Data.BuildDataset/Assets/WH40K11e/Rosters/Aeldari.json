@@ -2278,58 +2278,60 @@
           },
           {
             "Limit": {
-              "Min": 0,
-              "Max": 2
-            },
-            "ModelName": "Voidreaver with Blaster",
-            "StatlineRef": "Corsair Voidreaver",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "blaster",
-                  "close combat weapon",
-                  "shuriken pistol"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 0,
-              "Max": 2
-            },
-            "ModelName": "Voidreaver with Shredder",
-            "StatlineRef": "Corsair Voidreaver",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "corsair shredder",
-                  "close combat weapon",
-                  "shuriken pistol"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
               "Min": 4,
               "Max": 9
             },
-            "ModelName": "Voidreaver with Heavy weapon",
+            "ModelName": "Corsair Voidreaver",
             "StatlineRef": "Corsair Voidreaver",
             "Keywords": [],
             "Wargear": [
               {
                 "InitialWargear": [
+                  "power sword",
+                  "shuriken pistol",
                   "close combat weapon"
                 ],
                 "Options": [
                   {
                     "Max": 9,
+                    "Replaces": [
+                      "shuriken pistol",
+                      "power sword"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "shuriken rifle"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Replaces": [
+                      "power sword"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "corsair shredder"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "PerXModels": 10,
+                    "Replaces": [
+                      "shuriken pistol",
+                      "power sword"
+                    ],
                     "Options": [
                       {
                         "Items": [
@@ -2344,43 +2346,6 @@
                     ]
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 4,
-              "Max": 9
-            },
-            "ModelName": "Voidreaver with Shuriken rifle",
-            "StatlineRef": "Corsair Voidreaver",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "shuriken rifle",
-                  "close combat weapon"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 4,
-              "Max": 9
-            },
-            "ModelName": "Voidreaver with sword and pistol",
-            "StatlineRef": "Corsair Voidreaver",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "close combat weapon",
-                  "shuriken pistol",
-                  "power sword"
-                ],
-                "Options": []
               }
             ]
           }
@@ -2761,11 +2726,11 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 13,
-          "Cost": 110
+          "ModelCount": 5,
+          "Cost": 65
         },
         {
-          "ModelCount": 32,
+          "ModelCount": 10,
           "Cost": 110
         }
       ]
@@ -2950,7 +2915,8 @@
                           "wraithcannon"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 10
                   },
                   {
                     "Max": 1,
@@ -2964,7 +2930,8 @@
                           "long rifle"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 10
                   },
                   {
                     "Max": 1,
@@ -2977,7 +2944,8 @@
                           "fusion pistol"
                         ]
                       }
-                    ]
+                    ],
+                    "PerXModels": 10
                   },
                   {
                     "Max": 1,
@@ -5399,7 +5367,7 @@
                   "pulse laser",
                   "wraithbone hull",
                   "twin shuriken catapult",
-                  "shuriken cannon"
+                  "scatter laser"
                 ],
                 "Options": [
                   {
@@ -5418,7 +5386,7 @@
                   {
                     "Max": 1,
                     "Replaces": [
-                      "shuriken cannon"
+                      "scatter laser"
                     ],
                     "Options": [
                       {
@@ -5434,12 +5402,12 @@
                       },
                       {
                         "Items": [
-                          "scatter laser"
+                          "starcannon"
                         ]
                       },
                       {
                         "Items": [
-                          "starcannon"
+                          "shuriken cannon"
                         ]
                       }
                     ]
@@ -12575,97 +12543,47 @@
                   "close combat weapon",
                   "shuriken pistol"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 10,
-              "Max": 10
-            },
-            "ModelName": "Storm Guardian with Flamer",
-            "StatlineRef": "Storm Guardian",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "close combat weapon",
-                  "flamer"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 10,
-              "Max": 10
-            },
-            "ModelName": "Storm Guardian with Fusion Gun",
-            "StatlineRef": "Storm Guardian",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "close combat weapon",
-                  "fusion gun"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 10,
-              "Max": 10
-            },
-            "ModelName": "Storm Guardian with Power Sword",
-            "StatlineRef": "Storm Guardian",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "shuriken pistol",
-                  "power sword"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 10,
-              "Max": 10
-            },
-            "ModelName": "Storm Guardian with Flamer & Power Sword",
-            "StatlineRef": "Storm Guardian",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "flamer",
-                  "power sword"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 10,
-              "Max": 10
-            },
-            "ModelName": "Storm Guardian with Fusion Gun & Power Sword",
-            "StatlineRef": "Storm Guardian",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "power sword",
-                  "fusion gun"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 2,
+                    "Replaces": [
+                      "shuriken pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "flamer"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 2,
+                    "Replaces": [
+                      "shuriken pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "fusion gun"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 2,
+                    "Replaces": [
+                      "close combat weapon"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "power sword"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -12954,7 +12872,7 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 61,
+          "ModelCount": 11,
           "Cost": 100
         }
       ]
@@ -14411,11 +14329,12 @@
               {
                 "InitialWargear": [
                   "war walker feet",
+                  "shuriken cannon",
                   "shuriken cannon"
                 ],
                 "Options": [
                   {
-                    "Max": 2,
+                    "Max": 4,
                     "Replaces": [
                       "shuriken cannon"
                     ],
@@ -15095,7 +15014,7 @@
               "Min": 2,
               "Max": 4
             },
-            "ModelName": "Warlock with Witchblade",
+            "ModelName": "Warlock",
             "StatlineRef": "Warlock",
             "Keywords": [],
             "Wargear": [
@@ -15105,26 +15024,21 @@
                   "shuriken pistol",
                   "destructor"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 2,
-              "Max": 4
-            },
-            "ModelName": "Warlock with Singing Spear",
-            "StatlineRef": "Warlock",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "singing spear",
-                  "shuriken pistol",
-                  "destructor"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 4,
+                    "Replaces": [
+                      "witchblade"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "singing spear"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -15391,11 +15305,11 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 4,
-          "Cost": 110
+          "ModelCount": 2,
+          "Cost": 55
         },
         {
-          "ModelCount": 8,
+          "ModelCount": 4,
           "Cost": 110
         }
       ]
@@ -15411,38 +15325,32 @@
               "Min": 1,
               "Max": 2
             },
-            "ModelName": "Warlock Skyrunner with Witchblade",
+            "ModelName": "Warlock Skyrunner",
             "StatlineRef": "Warlock Skyrunner",
             "Keywords": [],
             "Wargear": [
               {
                 "InitialWargear": [
-                  "twin shuriken catapult",
                   "witchblade",
                   "shuriken pistol",
-                  "destructor"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 1,
-              "Max": 2
-            },
-            "ModelName": "Warlock Skyrunner with Singing Spear",
-            "StatlineRef": "Warlock Skyrunner",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "shuriken pistol",
-                  "twin shuriken catapult",
                   "destructor",
-                  "singing spear"
+                  "twin shuriken catapult"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 2,
+                    "Replaces": [
+                      "witchblade"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "singing spear"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -15741,11 +15649,11 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 2,
-          "Cost": 90
+          "ModelCount": 1,
+          "Cost": 45
         },
         {
-          "ModelCount": 4,
+          "ModelCount": 2,
           "Cost": 90
         }
       ]
@@ -16685,7 +16593,7 @@
               "Min": 3,
               "Max": 6
             },
-            "ModelName": "Windrider with Twin Shuriken Catapult",
+            "ModelName": "Windrider",
             "StatlineRef": "Windriders",
             "Keywords": [],
             "Wargear": [
@@ -16694,43 +16602,26 @@
                   "twin shuriken catapult",
                   "close combat weapon"
                 ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 6
-            },
-            "ModelName": "Windrider with Scatter Laser",
-            "StatlineRef": "Windriders",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "scatter laser",
-                  "close combat weapon"
-                ],
-                "Options": []
-              }
-            ]
-          },
-          {
-            "Limit": {
-              "Min": 3,
-              "Max": 6
-            },
-            "ModelName": "Windrider with Shuriken Cannon",
-            "StatlineRef": "Windriders",
-            "Keywords": [],
-            "Wargear": [
-              {
-                "InitialWargear": [
-                  "shuriken cannon",
-                  "close combat weapon"
-                ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 6,
+                    "Replaces": [
+                      "twin shuriken catapult"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "scatter laser"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shuriken cannon"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -16946,12 +16837,12 @@
       "Upgrades": [],
       "Points": [
         {
-          "ModelCount": 9,
+          "ModelCount": 3,
           "Cost": 80
         },
         {
-          "ModelCount": 18,
-          "Cost": 80
+          "ModelCount": 6,
+          "Cost": 170
         }
       ]
     },
@@ -18114,6 +18005,7 @@
               {
                 "InitialWargear": [
                   "wraithbone fists",
+                  "shuriken catapult",
                   "shuriken catapult"
                 ],
                 "Options": [
@@ -18686,7 +18578,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Asuryani",
             "Psyker"
           ],
           "RequiredOneOfKeywords": [],
@@ -18699,9 +18590,7 @@
           "Cost": 35,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Asuryani"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -18712,9 +18601,7 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Asuryani"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -18725,9 +18612,7 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Asuryani"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -18880,7 +18765,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Asuryani",
             "Mounted"
           ],
           "RequiredOneOfKeywords": [],
@@ -18894,7 +18778,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Asuryani",
             "Mounted"
           ],
           "RequiredOneOfKeywords": [],
@@ -18908,7 +18791,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Asuryani",
             "Mounted",
             "Psyker"
           ],
@@ -18923,7 +18805,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Asuryani",
             "Mounted"
           ],
           "RequiredOneOfKeywords": [],
@@ -19129,9 +19010,7 @@
           "Cost": 25,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Asuryani"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -19142,9 +19021,7 @@
           "Cost": 30,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Asuryani"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -19155,9 +19032,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Asuryani"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -19168,9 +19043,7 @@
           "Cost": 10,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Asuryani"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -19266,9 +19139,7 @@
           "Cost": 15,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Harlequins"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -19499,7 +19370,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Asuryani",
             "Psyker"
           ],
           "RequiredOneOfKeywords": [],
@@ -19513,7 +19383,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Asuryani",
             "Psyker"
           ],
           "RequiredOneOfKeywords": [],
@@ -19527,7 +19396,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Asuryani",
             "Psyker"
           ],
           "RequiredOneOfKeywords": [],
@@ -19541,7 +19409,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Asuryani",
             "Psyker"
           ],
           "RequiredOneOfKeywords": [],
@@ -19751,9 +19618,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Harlequins"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [
             "Solitaire"
@@ -20234,9 +20099,7 @@
           "Cost": 20,
           "Features": "None",
           "RequiredUnitNames": [],
-          "RequiredKeywords": [
-            "Faction: Harlequins"
-          ],
+          "RequiredKeywords": [],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
           "RequiredAbilities": []
@@ -20266,10 +20129,6 @@
     {
       "Title": "Disparate Paths",
       "Text": "When mustering your army, you can include HARLEQUINS units in your army, even though they do not have the ASURYANI Faction keyword. Unless otherwise stated, you cannot select HARLEQUINS or YNNARI as your Army Faction."
-    },
-    {
-      "Title": "Strands of Fate",
-      "Text": "If your Army Faction is AELDARI, at the start of the battle, make a Strands of Fate roll by rolling six D6.\n\nIf you wish, you can then re-roll all of these dice, but if you do, roll one less D6. You can continue re-rolling all of the dice in this manner, rolling one less D6 each time you do, until you are satisfied with the results rolled (or until you only have a single D6 remaining).\n\nWhen you are satisfied with the results rolled, those remaining dice become your Fate dice for the battle. These results cannot be changed or re-rolled further, unless a rule specifically states otherwise. Keep your Fate dice to one side – this is your Fate dice pool.\n\nOnce per phase, before making a dice roll for a model or unit from your army with the Strands of Fate ability, if you have one or more dice in your Fate dice pool, you can use one of those Fate dice. To do so, select one of those Fate dice to substitute that dice roll. The dice that is being substituted is not rolled; instead, the value of the selected Fate dice is used as if it had been rolled (this counts as an unmodified dice roll of that value for all rules purposes). Each Fate dice can only be used in this way once. After using a Fate dice, remove it from your Fate dice pool and roll all remaining dice that are part of that dice roll (if any). You can use Fate dice for any of the following types of dice roll:\n\n- Advance roll\n- Battle-shock test\n- Charge roll\n- Damage roll\n- Hit roll\n- Saving throw\n- Wound roll\n\nezstandalone.cmd.push(function() {ezstandalone.showAds(117)});\n\n$(document).ready(function(){\nvar CookieSet = $.cookie('no_ads_for_boosters');\n\nif (jQuery.cookie('no_ads_for_boosters')!='turn_it_off') {\nwindow.yaContextCb.push(()=>{\nYa.Context.AdvManager.render({\n\"blockId\": \"R-A-3376916-8\",\n\"renderTo\": \"yandex_rtb_R-A-3376916-8\"\n})\n})\n}});"
     }
   ]
 }

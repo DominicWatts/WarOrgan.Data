@@ -1,4 +1,4 @@
-{
+﻿{
   "Features": "ArmyRules, Detachments, Stratagems, Enhancements, Dispositions",
   "Factions": [
     {
@@ -121,21 +121,87 @@
       "FactionKeyword": "Astra Militarum",
       "Category": "Imperium",
       "MainColor": "#3E5A35",
-      "DarkColor": "#86A876"
+      "DarkColor": "#86A876",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Space Marines",
       "FactionKeyword": "Adeptus Astartes",
       "Category": "Imperium",
       "MainColor": "#1B3F8B",
-      "DarkColor": "#5B7FCB"
+      "DarkColor": "#5B7FCB",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Adepta Sororitas",
       "FactionKeyword": "Adepta Sororitas",
       "Category": "Imperium",
       "MainColor": "#8C1C24",
-      "DarkColor": "#C8565E"
+      "DarkColor": "#C8565E",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Adeptus Custodes",
@@ -145,6 +211,28 @@
       "DarkColor": "#D9B45C",
       "AdditionalFactionKeywords": [
         "Anathema Psykana"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -152,28 +240,96 @@
       "FactionKeyword": "Adeptus Mechanicus",
       "Category": "Imperium",
       "MainColor": "#8E2A1E",
-      "DarkColor": "#C8644F"
+      "DarkColor": "#C8644F",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Agents of the Imperium",
       "FactionKeyword": "Agents of the Imperium",
       "Category": "Imperium",
       "MainColor": "#4A4A52",
-      "DarkColor": "#9696A2"
+      "DarkColor": "#9696A2",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Grey Knights",
       "FactionKeyword": "Grey Knights",
       "Category": "Imperium",
       "MainColor": "#5E6A78",
-      "DarkColor": "#A3B0BE"
+      "DarkColor": "#A3B0BE",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Imperial Knights",
       "FactionKeyword": "Imperial Knights",
       "Category": "Imperium",
       "MainColor": "#1F4E79",
-      "DarkColor": "#5F8FBF"
+      "DarkColor": "#5F8FBF",
+      "Allies": [
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Black Templars",
@@ -188,6 +344,26 @@
         {
           "FactionKeyword": "Adeptus Astartes",
           "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -204,6 +380,26 @@
         {
           "FactionKeyword": "Adeptus Astartes",
           "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -220,6 +416,26 @@
         {
           "FactionKeyword": "Adeptus Astartes",
           "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -245,6 +461,26 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -261,6 +497,26 @@
         {
           "FactionKeyword": "Adeptus Astartes",
           "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -277,6 +533,26 @@
         {
           "FactionKeyword": "Adeptus Astartes",
           "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -293,6 +569,26 @@
         {
           "FactionKeyword": "Adeptus Astartes",
           "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -309,6 +605,26 @@
         {
           "FactionKeyword": "Adeptus Astartes",
           "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -325,6 +641,26 @@
         {
           "FactionKeyword": "Adeptus Astartes",
           "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -341,6 +677,26 @@
         {
           "FactionKeyword": "Adeptus Astartes",
           "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -357,6 +713,26 @@
         {
           "FactionKeyword": "Adeptus Astartes",
           "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -365,7 +741,30 @@
       "FactionKeyword": "Heretic Astartes",
       "Category": "Chaos",
       "MainColor": "#5A1414",
-      "DarkColor": "#A65050"
+      "DarkColor": "#A65050",
+      "Allies": [
+        {
+          "FactionKeyword": "Legiones Daemonica",
+          "ArmyPercentageRestriction": 0.25,
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Chaos Daemons",
@@ -410,6 +809,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -418,7 +827,20 @@
       "FactionKeyword": "Chaos Knights",
       "Category": "Chaos",
       "MainColor": "#3B2F2F",
-      "DarkColor": "#9A7E7E"
+      "DarkColor": "#9A7E7E",
+      "Allies": [
+        {
+          "FactionKeyword": "Legiones Daemonica",
+          "ArmyPercentageRestriction": 0.25,
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "Name": "Death Guard",
@@ -446,6 +868,16 @@
               "AddedKeywords": [
                 "Allied Units",
                 "Plague Legions"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
               ]
             }
           ]
@@ -477,6 +909,16 @@
               "AddedKeywords": [
                 "Allied Units",
                 "Legions of Excess"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
               ]
             }
           ]
@@ -512,6 +954,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -540,6 +992,16 @@
               "AddedKeywords": [
                 "Allied Units",
                 "Blood Legions"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
               ]
             }
           ]
@@ -644,7 +1106,7 @@
     },
     {
       "Regex": "^Super-Heavy Walker$",
-      "Description": "This model uses the current Super-Heavy Walker movement rules."
+      "Description": "Each time a unit with this ability makes a Normal, Advance or Fall Back move:\n- Models in that unit can move through models (including Monster/Vehicle models, but excluding Titanic models) and can move horizontally through sections of terrain features that are 4\" or less in height.\n- Before moving that unit, you can select for all models in that unit to have the Mobile keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit is Battle-shocked."
     },
     {
       "Regex": "^Damaged(?: \\d+)?$",

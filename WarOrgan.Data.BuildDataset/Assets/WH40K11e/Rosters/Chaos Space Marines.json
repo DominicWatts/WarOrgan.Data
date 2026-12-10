@@ -15368,121 +15368,49 @@
                   {
                     "Max": 1,
                     "Replaces": [
-                      "bolt pistol",
+                      "bolt pistol"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "accursed weapon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "astartes chainsword"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "heavy melee weapon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
                       "boltgun"
                     ],
                     "Options": [
                       {
                         "Items": [
-                          "bolt pistol",
                           "accursed weapon"
                         ]
                       },
                       {
                         "Items": [
-                          "bolt pistol",
                           "astartes chainsword"
                         ]
                       },
                       {
                         "Items": [
-                          "bolt pistol",
                           "heavy melee weapon"
                         ]
                       },
                       {
                         "Items": [
-                          "bolt pistol",
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "accursed weapon",
-                          "boltgun"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "accursed weapon",
-                          "accursed weapon"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "accursed weapon",
-                          "astartes chainsword"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "accursed weapon",
-                          "heavy melee weapon"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "accursed weapon",
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "astartes chainsword",
-                          "boltgun"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "astartes chainsword",
-                          "astartes chainsword"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "astartes chainsword",
-                          "heavy melee weapon"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "astartes chainsword",
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "heavy melee weapon",
-                          "boltgun"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "heavy melee weapon",
-                          "heavy melee weapon"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "heavy melee weapon",
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge",
-                          "boltgun"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "plasma pistol - standard",
-                          "plasma pistol - supercharge",
                           "plasma pistol - standard",
                           "plasma pistol - supercharge"
                         ]
@@ -27534,7 +27462,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Heretic Astartes",
             "Khorne"
           ],
           "RequiredOneOfKeywords": [],
@@ -27548,7 +27475,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Heretic Astartes",
             "Tzeentch"
           ],
           "RequiredOneOfKeywords": [],
@@ -27562,7 +27488,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Heretic Astartes",
             "Nurgle"
           ],
           "RequiredOneOfKeywords": [],
@@ -27576,7 +27501,6 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Faction: Heretic Astartes",
             "Slaanesh"
           ],
           "RequiredOneOfKeywords": [],

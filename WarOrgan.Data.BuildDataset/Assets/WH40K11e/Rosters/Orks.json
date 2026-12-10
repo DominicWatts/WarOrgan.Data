@@ -17834,10 +17834,6 @@
       "Text": "Friendly ORKS units with this ability can:\n- Re-roll advance rolls.\n- Become riled up, as stated in other rules. While a unit is riled up:\n    - That unit has 5+ InSv.\n    - That unit's ranged attacks have [ASSAULT].\n    - When that unit is selected to make an advance move, that advance move does not prevent that unit from being eligible to declare a charge.\n\nWar Cry (Once per battle, per army): At the start of the Command phase, you can use this ability. If you do, friendly ORKS units with the Waaagh! ability are riled up until the end of the next turn."
     },
     {
-      "Title": "Void Waaagh!",
-      "Text": "Units from your army with the Waaagh! ability retain that ability and gain this one.\n\nOnce per battle, at the start of the battle round, you can call a Void Waaagh!. If you do, until the start of the next battle round, the Void Waaagh! is active for your army and:\n- Add 1 to the Strength and Attacks characteristics of melee weapons equipped by models from your army with this ability.\n- Models from your army with this ability have a 5+ invulnerable save.\n\nA Void Waaagh! counts as a Waaagh! for any datasheet abilities."
-    },
-    {
       "Title": "Da Boss",
       "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
     },

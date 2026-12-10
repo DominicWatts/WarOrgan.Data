@@ -2,7 +2,31 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.44.0
+## Coverage in 1.5.47.0
+
+- 1.5.47 Allies: Agents of the Imperium and Imperial Knights added to eligible Imperium factions, and Chaos Knights added to eligible Chaos factions. Keyword-count, Warlord and Enhancement restrictions remain app limitations.
+
+- 1.5.47 Enhancements: unsupported `Faction: ...` requirements removed across Aeldari and ten other faction rosters so eligible units can see their enhancements.
+
+- 1.5.47 T'au Empire: eight drone selectors now offer the legal one- and two-drone combinations.
+
+- 1.5.47 Thousand Sons: Rhino havoc launcher and Defiler electroscourge limits restructured, and Tzaangor brayhorn and herd banner models separated.
+
+- 1.5.47 Core and Orks: Super-Heavy Walker now has its full movement rule text; the Boarding Actions-only Void Waaagh! rule is removed.
+
+- 1.5.46 Chaos Space Marines: Legionaries Aspiring Champion weapon swaps split into independent slots, preserving duplicate melee choices while preventing two plasma pistols.
+
+- 1.5.45 Aeldari: roster audited; Storm Guardian, Windrider, Warlock Conclave, Warlock Skyrunner and Corsair Voidreaver compositions and points rebuilt, Falcon, War Walker and Wraithlord default weapons corrected, and the outdated Strands of Fate army rule and its web script removed.
+
+- 1.5.45 Space Marines: Terminator Squad 10-model points corrected; Vanguard Veterans with Jump Packs 10-model points and Veteran plasma pistol and combat shield options fixed; Legends Vanguard Veteran Squad points corrected.
+
+- 1.5.45 Chaos Space Marines & Chaos Knights: can include Chaos Daemons allies up to 25% of the battle size (Daemonic Pact).
+
+- 1.5.45 Adeptus Mechanicus Legends: Servitors are 4 models with up to 2 heavy weapons.
+
+- 1.5.45 Emperor's Children: Tormentor plasma gun and meltagun limited to 1 per 5 models.
+
+- 1.5.45 Agents of the Imperium: Assassins can take the Veiled Blade enhancements.
 
 - 1.5.44 Grey Knights: detachments, roster and Leader/Support links audited; Brotherhood Terminator, Paladin and Strike Squad compositions and points brackets rebuilt, per-5 heavy weapon limits, Rhino storm bolter and Legends Servitors corrected.
 
