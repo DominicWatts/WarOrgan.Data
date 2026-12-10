@@ -2,8 +2,8 @@ using WarOrgan.Data.BuildDataset.Utils;
 using WarOrgan.Data.BuildDataset.Validation;
 using WarOrgan.Model.DataSet;
 
-var defaultDatasetId = "DominicWatts-WH40K11e";
-var defaultVersion = new Version(1, 5, 28, 0);
+var defaultDatasetId = "ElrichTesting";
+var defaultVersion = new Version(1, 5, 54, 0);
 var defaultBuildDirectory = AppContext.BaseDirectory;
 
 var datasetInfo = new DataSetInfo(
