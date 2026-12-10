@@ -44,6 +44,11 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- Chaos Space Marines, Death Guard, Emperor's Children, World Eaters: 1.5.51 lets the Defiler take two Hades lascannons or heavy reaper autocannons through alias keys, electroscourge still limited to one (issue 377); the weapons cost 15 points in all four (issue 379).
+- Leagues of Votann: 1.5.51 removes Guerrilla Adepts from all datasheets; the Persecution Prospect detachment grants it to every unit (issue 376).
+- Allies: 1.5.51 adds Deathwatch to Space Marines and the ten chapter factions; the 500-point cap is not enforced (issue 367).
+- Imperial Knights, Chaos Knights, Chaos Space Marines Legends, Space Marines Legends: 1.5.51 adds Conversion ability text to conversion beam units (issues 372-375). The Techmarine on Bike text comes from BSData/ListForge only.
+- Drukhari: 1.5.51 stops weapon profiles duplicating Sustained Hits and Lethal Hits granted by detachments or enhancements.
 - T'au Empire: 1.5.50 lets the Coldstar and Enforcer Commanders take duplicate weapons in their extra slots through per-slot wargear keys; owner-tested in app (issue 370).
 - Chaos Knights: 1.5.49 combines the Knight Despoiler arm swaps into one loadout list (issue 366) and lets Iconoclast Fiefdom take Chaos Space Marines Damned units as allies; the 500-point cap is not enforced (issue 326).
 - T'au Empire: 1.5.49 splits the Coldstar and Enforcer Commander weapon options into separate slots, following v2; the slots are not capped together at GW's four weapons (issue 370).
