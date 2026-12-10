@@ -3095,50 +3095,99 @@
                     "Max": 1,
                     "Replaces": [
                       "reaper chainsword - strike",
-                      "reaper chainsword - sweep"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "despoiler gatling cannon",
-                          "heavy darkflamer"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "despoiler battle cannon",
-                          "diabolus heavy stubber"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "daemonbreath thermal cannon"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Replaces": [
+                      "reaper chainsword - sweep",
                       "warpstrike claw - strike",
                       "warpstrike claw - sweep"
                     ],
                     "Options": [
                       {
                         "Items": [
+                          "reaper chainsword - strike",
+                          "reaper chainsword - sweep",
+                          "daemonbreath thermal cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "reaper chainsword - strike",
+                          "reaper chainsword - sweep",
                           "despoiler gatling cannon",
                           "heavy darkflamer"
                         ]
                       },
                       {
                         "Items": [
+                          "reaper chainsword - strike",
+                          "reaper chainsword - sweep",
                           "despoiler battle cannon",
                           "diabolus heavy stubber"
                         ]
                       },
                       {
                         "Items": [
+                          "daemonbreath thermal cannon",
+                          "warpstrike claw - strike",
+                          "warpstrike claw - sweep"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "despoiler gatling cannon",
+                          "heavy darkflamer",
+                          "warpstrike claw - strike",
+                          "warpstrike claw - sweep"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "despoiler battle cannon",
+                          "diabolus heavy stubber",
+                          "warpstrike claw - strike",
+                          "warpstrike claw - sweep"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "daemonbreath thermal cannon",
                           "daemonbreath thermal cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "daemonbreath thermal cannon",
+                          "despoiler gatling cannon",
+                          "heavy darkflamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "daemonbreath thermal cannon",
+                          "despoiler battle cannon",
+                          "diabolus heavy stubber"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "despoiler gatling cannon",
+                          "heavy darkflamer",
+                          "despoiler gatling cannon",
+                          "heavy darkflamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "despoiler gatling cannon",
+                          "heavy darkflamer",
+                          "despoiler battle cannon",
+                          "diabolus heavy stubber"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "despoiler battle cannon",
+                          "diabolus heavy stubber",
+                          "despoiler battle cannon",
+                          "diabolus heavy stubber"
                         ]
                       }
                     ]
