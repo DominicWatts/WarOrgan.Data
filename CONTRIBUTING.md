@@ -76,3 +76,25 @@ Check the dataset still builds with `0 errors`:
 ```bash
 dotnet run --project WarOrgan.Data.BuildDataset -c Release
 ```
+
+## Wargear picked more than once
+
+War Organ won't let you pick an item in one option group if another group already has it. Two identical "up to 1" groups therefore can't hold the same weapon. A single group with `Max: 4` that replaced one weapon also allowed only one pick on the Coldstar Commander.
+
+When a model can take the same weapon several times (for example "up to three of the following, and can take duplicates"), give each extra slot its own alias keys. An alias shows the normal name and grants the real weapon profile:
+
+```json
+{
+  "Key": "additional plasma rifle 2",
+  "DisplayName": "Plasma Rifle",
+  "Cost": 0,
+  "GrantsWeapons": ["plasma rifle"]
+}
+```
+
+- Add one alias per weapon per slot to `UnitComposition.WargearDefinitions`, numbered by slot (`additional plasma rifle 1`, `2`, `3`).
+- Each extra slot is its own `"Max": 1` group listing only that slot's aliases.
+- Keep the real keys in the replacement group and for items that can't be duplicated, so the app still stops them being picked twice.
+- Nothing caps the total number of weapons across separate slots, so mention any overall limit in the unit's rule text if needed.
+
+The Commander in Coldstar Battlesuit and Commander in Enforcer Battlesuit in `T'au Empire.json` use this (issue 370).
