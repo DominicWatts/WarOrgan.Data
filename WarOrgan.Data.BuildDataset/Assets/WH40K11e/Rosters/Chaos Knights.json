@@ -7007,7 +7007,8 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Character"
+            "Character",
+            "Faction: Chaos Knights"
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
@@ -7020,7 +7021,8 @@
           "Features": "None",
           "RequiredUnitNames": [],
           "RequiredKeywords": [
-            "Character"
+            "Character",
+            "Faction: Chaos Knights"
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
