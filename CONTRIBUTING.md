@@ -59,6 +59,16 @@ git diff --stat
 
 A few roster files have no newline at the end, so formatting them may also add one. That is fine to commit. Line endings are handled by Git, so CRLF or LF in your working copy makes no difference.
 
+### Format automatically
+
+`tools/format-json.sh` does the same thing for every dataset JSON file, or for the files you pass it. Add `--check` to report unformatted files without changing them. A GitHub Action runs the check on pull requests and branch pushes.
+
+To format staged JSON files on every commit, enable the pre-commit hook once per clone (needs `jq`, and Git Bash on Windows):
+
+```bash
+git config core.hooksPath tools/hooks
+```
+
 ### Build
 
 Check the dataset still builds with `0 errors`:
