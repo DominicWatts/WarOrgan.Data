@@ -54,6 +54,7 @@ Faction work happens on four long-lived group branches, one per group. Issues ke
 - Faction packs are cached in `FactionPack/` in the main checkout (gitignored): each pack's PDF, a `pdftotext -layout` `.txt` copy to read and grep, and `index.json` with title, version, legal-from date, last-updated date and source URL. Refresh with `python3 tools/update-faction-packs.py` (needs `pdftotext`); it fetches only new or changed packs and removes ones no longer listed. Before applying a pack, compare its date with the GW app data (`publication.errataDate` in `GWSource/dump.json`): a pack older than the GW data can roll it back.
 - Preserve the dataset ID and published unit IDs. Ask before changing the data model or checked data: Genestealer Cults, Tyranids, and the Tyranid and Astra Militarum allies. Keep UTF-8, two-space indentation and existing line endings.
 - Skip Boarding Actions. Preserve intentional empty entries. Keep unsupported effects as rule text.
+- For wargear a model can pick more than once, use per-slot alias keys; see [Wargear picked more than once](CONTRIBUTING.md#wargear-picked-more-than-once).
 - Branches: `faction/<group>` for faction data (see [Faction groups](#faction-groups)), `chore/<topic>` for tools and docs, `core/<topic>` for shared dataset rules, and `allies/<owner>-<ally>` for cross-faction links.
 - Direct commits to `dataset/develop` are reserved for the single Prepare commit per test version. Publish only after owner approval.
 

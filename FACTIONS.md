@@ -44,6 +44,11 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- T'au Empire: 1.5.50 lets the Coldstar and Enforcer Commanders take duplicate weapons in their extra slots through per-slot wargear keys; owner-tested in app (issue 370).
+- Chaos Knights: 1.5.49 combines the Knight Despoiler arm swaps into one loadout list (issue 366) and lets Iconoclast Fiefdom take Chaos Space Marines Damned units as allies; the 500-point cap is not enforced (issue 326).
+- T'au Empire: 1.5.49 splits the Coldstar and Enforcer Commander weapon options into separate slots, following v2; the slots are not capped together at GW's four weapons (issue 370).
+- Leagues of Votann: 1.5.49 adds Conversion ability text to Brôkhyr Thunderkyn and Hekaton Land Fortress (issue 369).
+- Drukhari: 1.5.49 updates enhancements and detachments to match datasheet changes.
 - Drukhari: 1.5.48 applies faction pack changes to character abilities, points and detachments. Reaper's Wager costs 2 DP and uses Priority Assets.
 - Allies: 1.5.47 adds Agents of the Imperium and Imperial Knights to eligible Imperium factions, and Chaos Knights to eligible Chaos factions (issues 46, 47, 49). The app still cannot enforce their keyword-count, Warlord or Enhancement restrictions (issue 334; zenchovey/WarOrgan.Data#4).
 - Aeldari and shared enhancements: 1.5.47 removes unsupported `Faction: ...` enhancement requirements from Aeldari and ten other faction rosters, restoring enhancement visibility for eligible units (issues 306, 357).

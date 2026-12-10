@@ -1,5 +1,9 @@
 # Dataset changelog
 
+2026-12-10 : 1.5.50.0 - T'au Empire: Commander in Coldstar Battlesuit and Commander in Enforcer Battlesuit extra weapon slots now take duplicates (for example 2 fusion blasters), using per-slot wargear keys; the 4-weapon total is not capped across slots (issue 370).
+
+2026-12-10 : 1.5.49.0 - Chaos Knights: Knight Despoiler arm weapon swaps combined into one loadout list so both arms can be swapped (issue 366); Damned units from Chaos Space Marines can be added as allies in Iconoclast Fiefdom, with the 500-point cap left as rule text (issue 326). T'au Empire: Commander in Coldstar Battlesuit and Enforcer Commander weapon options split into separate slots (issue 370). Leagues of Votann: Conversion ability text added to Brôkhyr Thunderkyn and Hekaton Land Fortress (issue 369). Drukhari: enhancements and detachments updated to match datasheet changes.
+
 2026-12-10 : 1.5.48.0 - Drukhari faction pack updates: revised character abilities, unit points, detachment rules, stratagems and enhancements. Reaper's Wager costs 2 DP and retains Priority Assets as its sole Force Disposition.
 
 2026-12-07 : 1.5.47.0 - Allies: Agents of the Imperium and Imperial Knights added to eligible Imperium factions, and Chaos Knights added to eligible Chaos factions; keyword-count, Warlord and Enhancement restrictions remain app limitations (issues 46, 47, 49, 334). Enhancements: unsupported `Faction: ...` requirements removed from Aeldari and ten other faction rosters so eligible units can see their enhancements (issues 306, 357). T'au Empire: eight drone selectors converted to legal one- and two-drone combinations (issue 321). Thousand Sons: Rhino havoc launcher and Defiler electroscourge limits restructured, with separate Tzaangor brayhorn and herd banner models (issue 359). Core: Super-Heavy Walker placeholder replaced with full movement rule text (issue 325). Orks: Boarding Actions-only Void Waaagh! rule removed (issue 298).

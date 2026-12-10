@@ -830,6 +830,22 @@
       "DarkColor": "#9A7E7E",
       "Allies": [
         {
+          "FactionKeyword": "Heretic Astartes",
+          "AllowedDetachments": [
+            "Iconoclast Fiefdom"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AllKeywordFilter": [
+                "Damned"
+              ],
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
           "FactionKeyword": "Legiones Daemonica",
           "ArmyPercentageRestriction": 0.25,
           "UnitIncludeRules": [

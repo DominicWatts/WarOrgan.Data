@@ -2028,7 +2028,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 4,
+                    "Max": 1,
                     "Replaces": [
                       "high-output burst cannon"
                     ],
@@ -2082,6 +2082,147 @@
                       {
                         "Items": [
                           "plasma rifle"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "battlesuit support system"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "shield generator"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "weapon support system"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "airbursting fragmentation projector"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "cyclic ion blaster - standard",
+                          "cyclic ion blaster - overcharge"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "additional missile pod 1"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional fusion blaster 1"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional plasma rifle 1"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional t'au flamer 1"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional burst cannon 1"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "additional missile pod 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional fusion blaster 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional plasma rifle 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional t'au flamer 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional burst cannon 2"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "additional missile pod 3"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional fusion blaster 3"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional plasma rifle 3"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional t'au flamer 3"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional burst cannon 3"
                         ]
                       }
                     ]
@@ -2178,6 +2319,126 @@
           }
         ],
         "WargearDefinitions": [
+          {
+            "Key": "additional burst cannon 1",
+            "DisplayName": "Burst Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "burst cannon"
+            ]
+          },
+          {
+            "Key": "additional burst cannon 2",
+            "DisplayName": "Burst Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "burst cannon"
+            ]
+          },
+          {
+            "Key": "additional burst cannon 3",
+            "DisplayName": "Burst Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "burst cannon"
+            ]
+          },
+          {
+            "Key": "additional fusion blaster 1",
+            "DisplayName": "Fusion Blaster",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "fusion blaster"
+            ]
+          },
+          {
+            "Key": "additional fusion blaster 2",
+            "DisplayName": "Fusion Blaster",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "fusion blaster"
+            ]
+          },
+          {
+            "Key": "additional fusion blaster 3",
+            "DisplayName": "Fusion Blaster",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "fusion blaster"
+            ]
+          },
+          {
+            "Key": "additional missile pod 1",
+            "DisplayName": "Missile Pod",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "missile pod"
+            ]
+          },
+          {
+            "Key": "additional missile pod 2",
+            "DisplayName": "Missile Pod",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "missile pod"
+            ]
+          },
+          {
+            "Key": "additional missile pod 3",
+            "DisplayName": "Missile Pod",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "missile pod"
+            ]
+          },
+          {
+            "Key": "additional plasma rifle 1",
+            "DisplayName": "Plasma Rifle",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma rifle"
+            ]
+          },
+          {
+            "Key": "additional plasma rifle 2",
+            "DisplayName": "Plasma Rifle",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma rifle"
+            ]
+          },
+          {
+            "Key": "additional plasma rifle 3",
+            "DisplayName": "Plasma Rifle",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma rifle"
+            ]
+          },
+          {
+            "Key": "additional t'au flamer 1",
+            "DisplayName": "T'au Flamer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "t'au flamer"
+            ]
+          },
+          {
+            "Key": "additional t'au flamer 2",
+            "DisplayName": "T'au Flamer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "t'au flamer"
+            ]
+          },
+          {
+            "Key": "additional t'au flamer 3",
+            "DisplayName": "T'au Flamer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "t'au flamer"
+            ]
+          },
           {
             "Key": "battlesuit support system",
             "DisplayName": "Battlesuit support system",
@@ -2725,7 +2986,7 @@
                 ],
                 "Options": [
                   {
-                    "Max": 4,
+                    "Max": 1,
                     "Replaces": [
                       "burst cannon"
                     ],
@@ -2774,6 +3035,132 @@
                       {
                         "Items": [
                           "plasma rifle"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "battlesuit support system"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "shield generator"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "weapon support system"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "airbursting fragmentation projector"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "cyclic ion blaster - standard",
+                          "cyclic ion blaster - overcharge"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "additional missile pod 1"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional fusion blaster 1"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional plasma rifle 1"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional t'au flamer 1"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "additional missile pod 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional fusion blaster 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional plasma rifle 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional t'au flamer 2"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "additional missile pod 3"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional fusion blaster 3"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional plasma rifle 3"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional t'au flamer 3"
                         ]
                       }
                     ]
@@ -2840,6 +3227,102 @@
           }
         ],
         "WargearDefinitions": [
+          {
+            "Key": "additional fusion blaster 1",
+            "DisplayName": "Fusion Blaster",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "fusion blaster"
+            ]
+          },
+          {
+            "Key": "additional fusion blaster 2",
+            "DisplayName": "Fusion Blaster",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "fusion blaster"
+            ]
+          },
+          {
+            "Key": "additional fusion blaster 3",
+            "DisplayName": "Fusion Blaster",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "fusion blaster"
+            ]
+          },
+          {
+            "Key": "additional missile pod 1",
+            "DisplayName": "Missile Pod",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "missile pod"
+            ]
+          },
+          {
+            "Key": "additional missile pod 2",
+            "DisplayName": "Missile Pod",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "missile pod"
+            ]
+          },
+          {
+            "Key": "additional missile pod 3",
+            "DisplayName": "Missile Pod",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "missile pod"
+            ]
+          },
+          {
+            "Key": "additional plasma rifle 1",
+            "DisplayName": "Plasma Rifle",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma rifle"
+            ]
+          },
+          {
+            "Key": "additional plasma rifle 2",
+            "DisplayName": "Plasma Rifle",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma rifle"
+            ]
+          },
+          {
+            "Key": "additional plasma rifle 3",
+            "DisplayName": "Plasma Rifle",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "plasma rifle"
+            ]
+          },
+          {
+            "Key": "additional t'au flamer 1",
+            "DisplayName": "T'au Flamer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "t'au flamer"
+            ]
+          },
+          {
+            "Key": "additional t'au flamer 2",
+            "DisplayName": "T'au Flamer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "t'au flamer"
+            ]
+          },
+          {
+            "Key": "additional t'au flamer 3",
+            "DisplayName": "T'au Flamer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "t'au flamer"
+            ]
+          },
           {
             "Key": "battlesuit support system",
             "DisplayName": "Battlesuit support system",
