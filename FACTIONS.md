@@ -44,6 +44,8 @@ Roster counts are provisional matched/expected native datasheets as of 25 Novemb
 
 ## Status notes
 
+- T'au Empire: 1.5.53 applies Cadre Fireblade Volley Fire to the led unit (issue 381), applies the Experimental Prototype Cadre weapon enhancement stat changes (issue 382) and removes the Coldstar placeholder upgrades (issue 402). Untested: leader-granted Attacks and weapon name filters are new to the dataset.
+
 - T'au Empire: 1.5.52 matches Coldstar extra weapon slots to the Enforcer and corrects Broadside secondary wargear (issues 380 and 383). Coldstar was stable in the desktop test. The physical-device crash still needs verification.
 - Drukhari: 1.5.52 applies enhancement-granted Precision to melee and shooting.
 

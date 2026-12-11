@@ -2,7 +2,9 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.52.0
+## Coverage in 1.5.53.0
+
+- 1.5.53 T'au Empire: Cadre Fireblade Volley Fire adds 1 to the Attacks of ranged weapons in the unit it leads (issue 381). Experimental Prototype Cadre enhancements Supernova Launcher, Thermoneutronic Projector and Plasma Accelerator Rifle now apply their S, A, AP and D changes to the named weapon (issue 382). Coldstar Commander 0-point placeholder upgrade options removed (issue 402).
 
 - 1.5.52 T'au Empire: Coldstar extra weapon slots match the Enforcer while retaining the starting weapon and upgrades (issue 380). Broadside twin weapons are secondary additions, with legal pairs grouped and high-yield missile pods the only rail rifle replacement (issue 383). Drukhari: enhancement-granted Precision applies to melee and shooting.
 
