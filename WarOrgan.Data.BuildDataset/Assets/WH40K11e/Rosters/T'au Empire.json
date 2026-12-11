@@ -16578,7 +16578,42 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "2",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "S",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "t'au flamer",
+                "T'au flamer"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "AP",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "t'au flamer",
+                "T'au flamer"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "D",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "t'au flamer",
+                "T'au flamer"
+              ]
+            }
+          ]
         },
         {
           "Name": "Plasma Accelerator Rifle",
@@ -16591,7 +16626,53 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "2",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "S",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "plasma rifle",
+                "Plasma rifle"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "A",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "plasma rifle",
+                "Plasma rifle"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "AP",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "plasma rifle",
+                "Plasma rifle"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "D",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "plasma rifle",
+                "Plasma rifle"
+              ]
+            }
+          ]
         },
         {
           "Name": "Supernova Launcher",
@@ -16604,7 +16685,42 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "3",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "S",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "airbursting fragmentation projector",
+                "Airbursting fragmentation projector"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "AP",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "airbursting fragmentation projector",
+                "Airbursting fragmentation projector"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "D",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "airbursting fragmentation projector",
+                "Airbursting fragmentation projector"
+              ]
+            }
+          ]
         }
       ],
       "Effects": []
