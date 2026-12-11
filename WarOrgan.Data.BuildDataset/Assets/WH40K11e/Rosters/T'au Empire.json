@@ -819,11 +819,21 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
-                          "secondary weapons"
+                          "seeker missile"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin smart missile system"
                         ]
                       },
                       {
@@ -833,7 +843,32 @@
                       },
                       {
                         "Items": [
-                          "seeker missile"
+                          "seeker missile",
+                          "twin plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "seeker missile",
+                          "twin smart missile system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "seeker missile",
+                          "weapon support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin plasma rifle",
+                          "weapon support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin smart missile system",
+                          "weapon support system"
                         ]
                       }
                     ]
@@ -932,24 +967,6 @@
                         ]
                       }
                     ]
-                  },
-                  {
-                    "Max": 1,
-                    "Replaces": [
-                      "heavy rail rifle"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "twin plasma rifle"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "twin smart missile system"
-                        ]
-                      }
-                    ]
                   }
                 ]
               }
@@ -984,11 +1001,21 @@
                     ]
                   },
                   {
-                    "Max": 4,
+                    "Max": 2,
                     "Options": [
                       {
                         "Items": [
-                          "secondary weapons"
+                          "seeker missile"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin smart missile system"
                         ]
                       },
                       {
@@ -998,7 +1025,32 @@
                       },
                       {
                         "Items": [
-                          "seeker missile"
+                          "seeker missile",
+                          "twin plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "seeker missile",
+                          "twin smart missile system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "seeker missile",
+                          "weapon support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin plasma rifle",
+                          "weapon support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin smart missile system",
+                          "weapon support system"
                         ]
                       }
                     ]
@@ -1024,24 +1076,6 @@
                       {
                         "Items": [
                           "shield drone"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 2,
-                    "Replaces": [
-                      "heavy rail rifle"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "twin plasma rifle"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "twin smart missile system"
                         ]
                       }
                     ]
@@ -2159,11 +2193,6 @@
                         "Items": [
                           "additional t'au flamer 1"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "additional burst cannon 1"
-                        ]
                       }
                     ]
                   },
@@ -2189,11 +2218,6 @@
                         "Items": [
                           "additional t'au flamer 2"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "additional burst cannon 2"
-                        ]
                       }
                     ]
                   },
@@ -2218,11 +2242,6 @@
                       {
                         "Items": [
                           "additional t'au flamer 3"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "additional burst cannon 3"
                         ]
                       }
                     ]
