@@ -1643,7 +1643,21 @@
           "BREACHER TEAM",
           "STRIKE TEAM"
         ],
-        "Features": 0
+        "Features": 0,
+        "Abilities": [
+          {
+            "AbilityId": "Volley Fire",
+            "WeaponStatAdjustments": [
+              {
+                "Value": "1",
+                "Type": "Add",
+                "Scope": "AttachedUnit",
+                "TargetStatId": "A",
+                "WeaponSetId": "RANGED WEAPONS"
+              }
+            ]
+          }
+        ]
       },
       "Infos": [],
       "Keywords": [
