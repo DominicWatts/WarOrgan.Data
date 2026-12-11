@@ -100,3 +100,5 @@ When a model can take the same weapon several times (for example "up to three of
 - Nothing caps the total number of weapons across separate slots, so mention any overall limit in the unit's rule text if needed.
 
 The Commander in Coldstar Battlesuit and Commander in Enforcer Battlesuit in `T'au Empire.json` use this (issue 370).
+
+The build warns ("identical wargear choices in more than one option group") for every model where two option groups share an identical choice, naming the unit, model, the groups' replaced wargear and the shared choices. It stays a warning because some overlaps are intended; check each one against the rule above.
