@@ -2,7 +2,9 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.5.51.0
+## Coverage in 1.5.52.0
+
+- 1.5.52 T'au Empire: Coldstar extra weapon slots match the Enforcer while retaining the starting weapon and upgrades (issue 380). Broadside twin weapons are secondary additions, with legal pairs grouped and high-yield missile pods the only rail rifle replacement (issue 383). Drukhari: enhancement-granted Precision applies to melee and shooting.
 
 - 1.5.51 Chaos: Defiler can take two Hades lascannons or two heavy reaper autocannons, with electroscourge still limited to one (issue 377), and those weapons now cost 15 points in Chaos Space Marines, Emperor's Children and World Eaters (issue 379). Leagues of Votann: Guerrilla Adepts removed from every datasheet and granted only by the Persecution Prospect detachment (issue 376). Allies: Deathwatch added to Space Marines and the chapter factions; the 500-point cap is not enforced (issue 367). Conversion ability text added to conversion beam units in Imperial Knights, Chaos Knights, Chaos Space Marines Legends and Space Marines Legends (issues 372-375). Drukhari: weapon profiles no longer duplicate Sustained Hits or Lethal Hits granted by detachments or enhancements.
 
