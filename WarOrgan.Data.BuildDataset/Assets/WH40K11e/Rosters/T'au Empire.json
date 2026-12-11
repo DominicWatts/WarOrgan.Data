@@ -2265,36 +2265,6 @@
                     "Options": [
                       {
                         "Items": [
-                          "plasma accelerator rifle upgrade"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "supernova launcher upgrade"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "thermoneutronic projector upgrade"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Options": [
-                      {
-                        "Items": [
-                          "trademark weapon upgrade"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Options": [
-                      {
-                        "Items": [
                           "twin pulse carbine"
                         ]
                       },
@@ -2489,11 +2459,6 @@
             ]
           },
           {
-            "Key": "plasma accelerator rifle upgrade",
-            "DisplayName": "Plasma Accelerator Rifle upgrade",
-            "Cost": 0
-          },
-          {
             "Key": "shield drone",
             "DisplayName": "Shield Drone",
             "Cost": 0,
@@ -2516,21 +2481,6 @@
             "GrantsAbilities": [
               "Shield Generator"
             ]
-          },
-          {
-            "Key": "supernova launcher upgrade",
-            "DisplayName": "Supernova Launcher upgrade",
-            "Cost": 0
-          },
-          {
-            "Key": "thermoneutronic projector upgrade",
-            "DisplayName": "Thermoneutronic Projector upgrade",
-            "Cost": 0
-          },
-          {
-            "Key": "trademark weapon upgrade",
-            "DisplayName": "Trademark Weapon upgrade",
-            "Cost": 0
           },
           {
             "Key": "weapon support system",
