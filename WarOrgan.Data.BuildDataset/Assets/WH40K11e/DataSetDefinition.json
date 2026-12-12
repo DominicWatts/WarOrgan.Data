@@ -171,6 +171,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -364,6 +374,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -400,6 +420,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -429,6 +459,16 @@
         },
         {
           "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [
@@ -517,6 +557,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -546,6 +596,16 @@
         },
         {
           "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [
@@ -589,6 +649,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -618,6 +688,16 @@
         },
         {
           "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [
@@ -661,6 +741,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -697,6 +787,16 @@
               ]
             }
           ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
         }
       ]
     },
@@ -726,6 +826,16 @@
         },
         {
           "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
           "UnitIncludeRules": [
             {
               "AddedKeywords": [

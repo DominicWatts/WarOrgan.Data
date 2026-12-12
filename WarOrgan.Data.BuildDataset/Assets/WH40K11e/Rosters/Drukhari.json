@@ -8909,7 +8909,10 @@
               "Type": "Add",
               "Scope": "Unit",
               "TargetStatId": "Keywords",
-              "WeaponSetId": "MELEE WEAPONS"
+              "WeaponSetId": "MELEE WEAPONS",
+              "ExcludedKeywords": [
+                "Lethal Hits"
+              ]
             }
           ]
         }
@@ -9000,7 +9003,20 @@
               "Type": "Add",
               "Scope": "Unit",
               "TargetStatId": "Keywords",
-              "WeaponSetId": "RANGED WEAPONS"
+              "WeaponSetId": "RANGED WEAPONS",
+              "ExcludedKeywords": [
+                "Precision"
+              ]
+            },
+            {
+              "Value": "Precision",
+              "Type": "Add",
+              "Scope": "Unit",
+              "TargetStatId": "Keywords",
+              "WeaponSetId": "MELEE WEAPONS",
+              "ExcludedKeywords": [
+                "Precision"
+              ]
             }
           ]
         }
@@ -9022,7 +9038,10 @@
               "Type": "Add",
               "Scope": "Unit",
               "TargetStatId": "Keywords",
-              "WeaponSetId": "RANGED WEAPONS"
+              "WeaponSetId": "RANGED WEAPONS",
+              "ExcludedKeywords": [
+                "Sustained Hits"
+              ]
             }
           ]
         },
@@ -9042,7 +9061,10 @@
               "Type": "Add",
               "Scope": "Unit",
               "TargetStatId": "Keywords",
-              "WeaponSetId": "RANGED WEAPONS"
+              "WeaponSetId": "RANGED WEAPONS",
+              "ExcludedKeywords": [
+                "Sustained Hits"
+              ]
             }
           ]
         }

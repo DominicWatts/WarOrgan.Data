@@ -819,11 +819,21 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
-                          "secondary weapons"
+                          "seeker missile"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin smart missile system"
                         ]
                       },
                       {
@@ -833,7 +843,32 @@
                       },
                       {
                         "Items": [
-                          "seeker missile"
+                          "seeker missile",
+                          "twin plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "seeker missile",
+                          "twin smart missile system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "seeker missile",
+                          "weapon support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin plasma rifle",
+                          "weapon support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin smart missile system",
+                          "weapon support system"
                         ]
                       }
                     ]
@@ -932,24 +967,6 @@
                         ]
                       }
                     ]
-                  },
-                  {
-                    "Max": 1,
-                    "Replaces": [
-                      "heavy rail rifle"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "twin plasma rifle"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "twin smart missile system"
-                        ]
-                      }
-                    ]
                   }
                 ]
               }
@@ -984,11 +1001,21 @@
                     ]
                   },
                   {
-                    "Max": 4,
+                    "Max": 2,
                     "Options": [
                       {
                         "Items": [
-                          "secondary weapons"
+                          "seeker missile"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin smart missile system"
                         ]
                       },
                       {
@@ -998,7 +1025,32 @@
                       },
                       {
                         "Items": [
-                          "seeker missile"
+                          "seeker missile",
+                          "twin plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "seeker missile",
+                          "twin smart missile system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "seeker missile",
+                          "weapon support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin plasma rifle",
+                          "weapon support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin smart missile system",
+                          "weapon support system"
                         ]
                       }
                     ]
@@ -1024,24 +1076,6 @@
                       {
                         "Items": [
                           "shield drone"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 2,
-                    "Replaces": [
-                      "heavy rail rifle"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "twin plasma rifle"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "twin smart missile system"
                         ]
                       }
                     ]
@@ -1609,7 +1643,21 @@
           "BREACHER TEAM",
           "STRIKE TEAM"
         ],
-        "Features": 0
+        "Features": 0,
+        "Abilities": [
+          {
+            "AbilityId": "Volley Fire",
+            "WeaponStatAdjustments": [
+              {
+                "Value": "1",
+                "Type": "Add",
+                "Scope": "AttachedUnit",
+                "TargetStatId": "A",
+                "WeaponSetId": "RANGED WEAPONS"
+              }
+            ]
+          }
+        ]
       },
       "Infos": [],
       "Keywords": [
@@ -2159,11 +2207,6 @@
                         "Items": [
                           "additional t'au flamer 1"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "additional burst cannon 1"
-                        ]
                       }
                     ]
                   },
@@ -2189,11 +2232,6 @@
                         "Items": [
                           "additional t'au flamer 2"
                         ]
-                      },
-                      {
-                        "Items": [
-                          "additional burst cannon 2"
-                        ]
                       }
                     ]
                   },
@@ -2218,41 +2256,6 @@
                       {
                         "Items": [
                           "additional t'au flamer 3"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "additional burst cannon 3"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Options": [
-                      {
-                        "Items": [
-                          "plasma accelerator rifle upgrade"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "supernova launcher upgrade"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "thermoneutronic projector upgrade"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Options": [
-                      {
-                        "Items": [
-                          "trademark weapon upgrade"
                         ]
                       }
                     ]
@@ -2456,11 +2459,6 @@
             ]
           },
           {
-            "Key": "plasma accelerator rifle upgrade",
-            "DisplayName": "Plasma Accelerator Rifle upgrade",
-            "Cost": 0
-          },
-          {
             "Key": "shield drone",
             "DisplayName": "Shield Drone",
             "Cost": 0,
@@ -2483,21 +2481,6 @@
             "GrantsAbilities": [
               "Shield Generator"
             ]
-          },
-          {
-            "Key": "supernova launcher upgrade",
-            "DisplayName": "Supernova Launcher upgrade",
-            "Cost": 0
-          },
-          {
-            "Key": "thermoneutronic projector upgrade",
-            "DisplayName": "Thermoneutronic Projector upgrade",
-            "Cost": 0
-          },
-          {
-            "Key": "trademark weapon upgrade",
-            "DisplayName": "Trademark Weapon upgrade",
-            "Cost": 0
           },
           {
             "Key": "weapon support system",
@@ -16545,7 +16528,42 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "2",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "S",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "t'au flamer",
+                "T'au flamer"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "AP",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "t'au flamer",
+                "T'au flamer"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "D",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "t'au flamer",
+                "T'au flamer"
+              ]
+            }
+          ]
         },
         {
           "Name": "Plasma Accelerator Rifle",
@@ -16558,7 +16576,53 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "2",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "S",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "plasma rifle",
+                "Plasma rifle"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "A",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "plasma rifle",
+                "Plasma rifle"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "AP",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "plasma rifle",
+                "Plasma rifle"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "D",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "plasma rifle",
+                "Plasma rifle"
+              ]
+            }
+          ]
         },
         {
           "Name": "Supernova Launcher",
@@ -16571,7 +16635,42 @@
           ],
           "RequiredOneOfKeywords": [],
           "ExcludedKeywords": [],
-          "RequiredAbilities": []
+          "RequiredAbilities": [],
+          "WeaponStatAdjustments": [
+            {
+              "Value": "3",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "S",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "airbursting fragmentation projector",
+                "Airbursting fragmentation projector"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "AP",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "airbursting fragmentation projector",
+                "Airbursting fragmentation projector"
+              ]
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "D",
+              "WeaponSetId": "RANGED WEAPONS",
+              "NameFilter": [
+                "airbursting fragmentation projector",
+                "Airbursting fragmentation projector"
+              ]
+            }
+          ]
         }
       ],
       "Effects": []

@@ -189,6 +189,10 @@
         {
           "Title": "Tzeentch",
           "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
+        },
+        {
+          "Title": "Conversion (conversion beam cannon)",
+          "Text": "Each time an attack is made with this weapon, if the target is more than 12\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "Infos": [],
@@ -3941,6 +3945,10 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Conversion (decimator conversion beamer)",
+          "Text": "Each time an attack made with this weapon targets a unit more than 12\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "Infos": [],

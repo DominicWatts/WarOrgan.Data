@@ -48,6 +48,10 @@
         {
           "Title": "Invulnerable Save (5+*)",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
+        },
+        {
+          "Title": "Conversion (twin conversion beam cannon)",
+          "Text": "Each time an attack is made with this weapon, if the target is more than 24\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "Infos": [],
@@ -1031,6 +1035,10 @@
         {
           "Title": "Damaged: 1-5 Wounds Remaining",
           "Text": "While this model has 1-5 wounds remaining, subtract 3 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Conversion (conversion beam cannon)",
+          "Text": "Each time an attack made with this weapon targets an enemy unit that is not within 12\", an unmodified Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "Infos": [],
@@ -4016,6 +4024,10 @@
         {
           "Title": "Damaged: 1-9 Wounds Remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Conversion (conversion beam obliterator)",
+          "Text": "Each time an attack is made with this weapon, if the target is more than 18\" away from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "Infos": [],
