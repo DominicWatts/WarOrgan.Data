@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-21 : 1.6.14.0 - Trygon Prime improves melee WS from 3+ to 2+ (#488). Penumbral Puppetry grants conditional Stealth beyond 12" and applies -1 to melee hit rolls (#511). T'au unit cards now show 24" for Harnessed Alien Instincts and 9" for Localised Stealth Projectors, including Pathfinder Team (#512). Restored Astra Militarum's On My Signal order with an 8" trigger (#513).
+
 2026-12-21 : 1.6.13.0 - Army and detachment rules updated to GW's December 2026 text: Super-Heavy Walker now deals D3 mortal wounds on a 1 instead of Battle-shock (issue 490); Chaos Knights Harbingers of Dread, Super-heavy Walker and five detachments (issue 486); Astra Militarum, Imperial Knights, Adeptus Mechanicus, Adeptus Custodes and Agents of the Imperium (issues 491-493, 509, 510); Deathwatch Support in every chapter, Dark Angels, Blood Angels, Iron Hands, Raven Guard, Ultramarines and Space Wolves (issues 494-500); Aeldari, Drukhari, Genestealer Cults, Leagues of Votann, Necrons and T'au Empire (issues 501-506); Thousand Sons (issue 507).
 
 2026-12-21 : 1.6.12.0 - Tyranids: in Subterranean Assault a Trygon can take a CHARACTER option, so it can take the Trygon Prime enhancement, which now adds SYNAPSE and +1 Strength and Weapon Skill to its melee weapons (issue 488, from community PR 487).
