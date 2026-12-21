@@ -2706,7 +2706,7 @@
             {
               "Id": "twin heavy onslaught gatling cannon",
               "DisplayName": "Twin Heavy Onslaught Gatling Cannon",
-              "Keywords": "Devastating Wounds: non-Monster/Vehicle, Sustained Hits 2: non-Monster/Vehicle Twin-Linked",
+              "Keywords": "Devastating Wounds: non-Monster/Vehicle, Sustained Hits 2: non-Monster/Vehicle, Twin-linked",
               "Flags": "None",
               "Stats": [
                 {
