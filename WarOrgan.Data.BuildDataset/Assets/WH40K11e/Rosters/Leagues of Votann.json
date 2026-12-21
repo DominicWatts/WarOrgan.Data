@@ -7238,7 +7238,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Assailed From Every Angle",
-        "Text": "LEAGUES OF VOTANN units from your army have the following ability:\n\nGuerrilla Adepts: In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding MONSTERS and VEHICLES). Until the end of the phase, attacks made by models in this unit can only target that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements and Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it."
+        "Text": "Friendly HERNKYN units have the following ability:\n\nGuerrilla Adepts: In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is assailed:\n- Friendly LEAGUES OF VOTANN units’ ranged attacks that target an assailed enemy unit have [IGNORES COVER]."
       },
       "ForceDispositions": [
         "Disruption"
@@ -7500,7 +7500,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Optimal Application",
-        "Text": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone and has one or more IRON-MASTER and/or MEMNYR STRATEGIST models from your army within range of it (to a maximum of 2YP gained from this Detachment rule per turn).\n\nIn your Shooting phase, each time a BRÔKHYR, IRONKIN STEELJACKS or ARKANYST EVALUATOR unit from your army is selected to shoot, you can spend 1YP. If you do, until the end of the phase, each time a model in that unit makes an attack, re-roll a Hit roll of 1."
+        "Text": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone.\n- Friendly BRÔKHYR/IRONKIN STEELJACKS/ARKANYST EVALUATOR units’ attacks can re-roll hit rolls of 1.\n- In your Shooting phase, when a friendly LEAGUES OF VOTANN unit is selected to shoot, you can spend 1YP. If you do, that unit’s attacks can re-roll hit rolls of 1."
       },
       "ForceDispositions": [
         "Priority Assets"
