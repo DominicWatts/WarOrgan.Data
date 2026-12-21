@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-21 : 1.7.3.0 - Faction weapon keywords Linked Fire, Psychic Assassin, Overcharge, Harpooned, Reverberating Summons and Conversion now explain their rule (#533). Necrons: Skorpekh and Ophydian Destroyers can take 1 Plasmacyte per 3 models (#537). Orks Legends: Grot Mega-tank Dual Big Shoota has Lethal Hits: non-Monster/Vehicle and Rapid Fire 4 (#534). Black Templars: Twin Heavy Onslaught Gatling Cannon shows Twin-linked as its own keyword (#535). Agents of the Imperium: Animus speculum shows Psychic Assassin (#536).
+
 2026-12-21 : 1.7.2.0 - Conditional weapon keywords such as Lethal Hits: non-Monster/Vehicle, Devastating Wounds: Infantry and Sustained Hits 1: non-Monster/Vehicle now explain the full rule and that it only applies against the keywords shown, instead of a one-line placeholder (#532).
 
 2026-12-21 : 1.7.1.0 - Weapon keywords (Pistol, Lethal Hits, Blast and so on) and unit core abilities (Deep Strike, Stealth, Lone Operative and so on) now explain the full GW core rule when tapped, instead of "Apply the current ... rule" (#531).
