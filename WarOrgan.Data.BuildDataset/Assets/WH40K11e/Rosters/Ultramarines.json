@@ -2700,7 +2700,7 @@
       "Cost": 3,
       "Rule": {
         "Title": "Mastered Doctrines",
-        "Text": "If your army includes a Marneus Calgar unit, you can select the assault doctrine/devastator doctrine/tactical doctrine each one additional time per battle."
+        "Text": "If your army includes a Marneus Calgar unit, you can select the assault doctrine/devastator doctrine/tactical doctrine each one additional time per battle.\n\nRestrictions: Your army can include Ultramarines units, but it cannot include any Adeptus Astartes units drawn from any other Chapter."
       },
       "ForceDispositions": [
         "Priority Assets",
