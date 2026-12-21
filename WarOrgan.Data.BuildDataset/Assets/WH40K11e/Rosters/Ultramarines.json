@@ -775,7 +775,7 @@
         },
         {
           "Title": "Support",
-          "Text": "This model can be attached to the following units:\nASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, STERNGUARD VETERAN SQUAD, VICTRIX HONOUR GUARD"
+          "Text": "This model can be attached to the following units:\nASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD, VICTRIX HONOUR GUARD"
         },
         {
           "Title": "Veteran Bodyguard",
@@ -791,6 +791,7 @@
           "ASSAULT INTERCESSOR SQUAD",
           "BLADEGUARD VETERAN SQUAD",
           "STERNGUARD VETERAN SQUAD",
+          "VANGUARD VETERAN SQUAD",
           "VICTRIX HONOUR GUARD"
         ],
         "LeaderType": "Support",
