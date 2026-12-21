@@ -17273,7 +17273,8 @@
           "Phase": "Any",
           "When": "Any phase, when an enemy unit has attacked.",
           "Target": "One friendly GRETCHIN unit that was just destroyed. You can target that unit with this stratagem even though that unit was just destroyed.",
-          "Effect": "Add a new GRETCHIN unit to your army identical to your destroyed unit, in strategic reserves, at its starting strength, with its full wounds remaining."
+          "Effect": "Add a new GRETCHIN unit to your army identical to your destroyed unit, in strategic reserves, at its starting strength, with its full wounds remaining.",
+          "Restrictions": "You can only use this Stratagem once per battle."
         },
         {
           "Name": "Grot Shields",
