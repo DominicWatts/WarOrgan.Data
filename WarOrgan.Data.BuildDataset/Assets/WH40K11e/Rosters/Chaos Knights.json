@@ -6938,7 +6938,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Paragons of Terror",
-        "Text": "At the start of the first battle round, after selecting one or more Dread abilities to be active for your army, you can select one additional Dread ability to be active for your army (this additional Dread ability cannot be randomly selected)."
+        "Text": "Instead of selecting Dread abilities as part of the Harbingers of Dread army rule, at the start of the first battle round, all Dread abilities are active for your army."
       },
       "ForceDispositions": [
         "Purge the Foe"
@@ -7282,7 +7282,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Marked Prey",
-        "Text": "At the start of your Command phase, select one unit from your opponent's army. Until the start of your next Command phase, each time a WAR DOG model from your army makes an attack that targets that enemy unit, if that unit is visible to the attacking model, that attack has the [Sustained Hits 1] ability.\n\nKeywords\nWhile using the Houndpack Lance Detachment, the following rules apply:\n- Your army must include 3 or more WAR DOG units.\n- WAR DOG units from your army have the BATTLELINE keyword.\n- When mustering your army, select 3 WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword.\n\nDesigner's Note: This means that the selected units can be given Enhancements and one of them can be selected as your WARLORD."
+        "Text": "In your Command phase, select up to one enemy unit. That enemy unit is marked prey until the end of the turn:\n- When a friendly WAR DOGS unit is selected to attack, that unit’s attacks that target a marked prey unit have:\n  - [LETHAL HITS].\n  - Or: [SUSTAINED HITS 1].\n\nKeywords\nWhile using the Houndpack Lance Detachment, the following rules apply:\n- Your army must include 3 or more WAR DOG units.\n- WAR DOG units from your army have the BATTLELINE keyword.\n- When mustering your army, select 3 WAR DOG units from your army. Until the end of the battle, those units have the CHARACTER keyword and the Strategic Commander army rule.\n\nDesigner's Note: This means that the selected units can be given Enhancements and one of them can be selected as your WARLORD."
       },
       "ForceDispositions": [
         "Reconnaissance"
@@ -7533,7 +7533,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Masters of the Pack",
-        "Text": "If a TITANIC CHAOS KNIGHTS unit from your army has an Aura ability that affects friendly WAR DOG units, while two or more friendly WAR DOG models are within range of that TITANIC CHAOS KNIGHTS unit’s Aura ability, that TITANIC CHAOS KNIGHTS unit is affected by that Aura ability as well."
+        "Text": "If a TITANIC CHAOS KNIGHTS unit from your army has an Aura ability that affects friendly WAR DOG units, while one or more friendly WAR DOG models are within range of that TITANIC CHAOS KNIGHTS unit’s Aura ability, that TITANIC CHAOS KNIGHTS unit is affected by that Aura ability as well.\n\nExample: One or more friendly WAR DOG models are within 9\" of a KNIGHT DESECRATOR when it is selected to shoot. As a result, the KNIGHT DESECRATOR Taskmaster ability also affects itself, even though it does not have the WAR DOG keyword, so each time that KNIGHT DESECRATOR makes a ranged attack, Hit rolls of 1 are re-rolled."
       },
       "ForceDispositions": [
         "Disruption"
@@ -7651,7 +7651,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Annihilate the Unworthy",
-        "Text": "Friendly KNIGHT TYRANT units’ attacks that target a battle-shocked unit have +1 to the hit roll."
+        "Text": "Friendly KNIGHT TYRANT units’ attacks that target a unit below Starting Strength have +1 to the Hit roll."
       },
       "ForceDispositions": [
         "Priority Assets"
@@ -7720,7 +7720,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Scenting Fear",
-        "Text": "(Once per battle round, per army) In your Shooting phase, you can select one visible enemy unit within 12\" of a friendly WAR DOG unit. That enemy unit has +6\" detection range.\nThis detachment has the WAR DOGS tag and cannot be taken with another WAR DOGS detachment."
+        "Text": "Friendly WAR DOG units have the following ability:\n\nScenting Fear: In your Shooting phase, you can select one visible enemy unit within 24\" of this unit. That unit is scented:\n- While a unit is scented, that unit has +3\" detection range.\n\nThis detachment has the WAR DOGS tag and cannot be taken with another WAR DOGS detachment."
       },
       "Tags": [
         "WAR DOGS"
@@ -7791,11 +7791,11 @@
   "ArmyRules": [
     {
       "Title": "Harbingers of Dread",
-      "Text": "If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability gains Dread abilities, depending which are active for your army (see below). The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, third and fifth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to apply by rolling two D6 and applying the results rolled, from those numbered 1-6 below.\n\nAny Dread abilities that have been selected are active until the end of the battle. You cannot select the same Dread ability more than once, and any duplicated Dread abilities (as a result of randomly selecting them) have no additional effect.\n\nDeathly Terror (Aura)\n\nWhile an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1.\n\n1 - Despair (Aura)\n\nWhile an enemy unit is within 9\" of this model, worsen the Leadership characteristic of models in that unit by 1. This is cumulative with the Deathly Terror ability (see above).\n\n2 - Doom\n\nEach time this model makes an attack, if the target of that attack is Battle-shocked, add 1 to the Wound roll.\n\n3 - Darkness\n\nThis model has Stealth.\n\n4 - Dismay (Aura)\n\nIn the Battle-shock step of your opponent’s Command phase, for each enemy unit that is below its Starting Strength and within 9\" of this model, that enemy unit must take a Battle-shock test.\n\n5 - Delirium (Aura)\n\nWhile an enemy unit that is Below Half-strength is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 mortal wounds.\n\n6 - Dominion\n\nAdd 3\" to the range of this model’s Aura abilities."
+      "Text": "If your Army Faction is CHAOS KNIGHTS, each unit from your army with this ability has Dread abilities, depending which are active for your army. The Deathly Terror ability is active for your army from the start of the battle. In addition, at the start of the first, second and fourth battle rounds, you can either select one of the other Dread abilities or randomly select two Dread abilities to be active for your army by rolling two D6, re-rolling duplicate results, and applying the results rolled, from those numbered 1-6 below.\n\nAny Dread abilities that have been selected are active for your army until the end of the battle. You cannot select the same Dread ability more than once per battle.\n\nDeathly Terror (Aura)\n\nWhile an enemy unit is within 9\" of this unit, worsen the Leadership characteristic of models in that unit by 1.\n\n1 - Despair\n\nIn your Command phase, you can select one enemy unit within 12\" of a friendly CHARACTER unit with this ability. That enemy unit makes a Battle-shock roll.\n\n2 - Doom\n\nEach time a model in this unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll.\n\n3 - Darkness\n\nIn your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly CHAOS KNIGHTS units more than 12\" from that enemy unit have Stealth until that unit has shot.\n\n4 - Dismay (Aura)\n\nIn the Battle-shock step of your opponent’s Command phase, for each enemy unit that is below its Starting Strength and within 9\" of this model, that enemy unit must take a Battle-shock test.\n\n5 - Delirium (Aura)\n\nWhile an enemy unit is within 9\" of this model, each time that unit fails a Battle-shock test, it suffers D3 mortal wounds.\n\n6 - Dominion\n\nAdd 3\" to the range of this model’s Aura abilities."
     },
     {
       "Title": "Super-heavy Walker",
-      "Text": "Each time a model with this ability makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and sections of terrain features that are 4\" or less in height. When doing so:\n\n• It can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them.\n• It can also move through sections of terrain features that are more than 4\" in height, but if it does, after it has moved, roll one D6: on a 1, that model is Battle-shocked."
+      "Text": "Each time a unit with this ability makes a Normal, Advance or Fall Back move:\n\n- Models in that unit can move through enemy models (including MONSTER/VEHICLE models, but excluding TITANIC models) and can move horizontally through sections of terrain features that are 4\" or less in height.\n- Before moving that unit, you can select for all models in that unit to have the MOBILE keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit suffers D3 mortal wounds."
     },
     {
       "Title": "Dreadblades",
