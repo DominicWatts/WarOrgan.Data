@@ -54,8 +54,7 @@
           "INFERNUS SQUAD",
           "INTERCESSOR SQUAD",
           "STERNGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD WITH JUMP PACKS"
+          "VANGUARD VETERAN SQUAD"
         ],
         "Features": 0
       },
@@ -257,8 +256,8 @@
           "COMPANY HEROES",
           "ERADICATOR SQUAD WITH MELTA RIFLES",
           "INFERNUS SQUAD",
-          "VANGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD WITH JUMP PACKS"
+          "STERNGUARD VETERAN SQUAD",
+          "VANGUARD VETERAN SQUAD"
         ],
         "Features": 0
       },

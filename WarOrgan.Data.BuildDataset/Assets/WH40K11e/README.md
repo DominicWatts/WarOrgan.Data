@@ -2,8 +2,9 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.6.14.0
+## Coverage in 1.6.15.0
 
+- 1.6.15 Ignores Cover now shows the Stealth exception (#516). Updated Yvraine, Wraithknight and Wave Serpent rules (#517), added once-per-battle limits to three replacement stratagems (#518–#520), and clarified that Urgent Metamorphosis allows both shooting and charging (#525). Restored Ork attachment options (#521) and aligned Space Marine attachments with GW 1008, including Vanguard Veterans, Commander Dante and Marneus Calgar (#522–#524, #526–#530).
 - 1.6.14 Trygon Prime improves melee WS from 3+ to 2+ (#488). Penumbral Puppetry grants conditional Stealth beyond 12" and applies -1 to melee hit rolls (#511). T'au unit cards now show 24" for Harnessed Alien Instincts and 9" for Localised Stealth Projectors, including Pathfinder Team (#512). Restored Astra Militarum's On My Signal order with an 8" trigger (#513).
 - 1.6.13 Army and detachment rules updated to GW's December 2026 text: Super-Heavy Walker now deals D3 mortal wounds on a 1 instead of Battle-shock (issue 490); Chaos Knights Harbingers of Dread, Super-heavy Walker and five detachments (issue 486); Astra Militarum, Imperial Knights, Adeptus Mechanicus, Adeptus Custodes and Agents of the Imperium (issues 491-493, 509, 510); Deathwatch Support in every chapter, Dark Angels, Blood Angels, Iron Hands, Raven Guard, Ultramarines and Space Wolves (issues 494-500); Aeldari, Drukhari, Genestealer Cults, Leagues of Votann, Necrons and T'au Empire (issues 501-506); Thousand Sons (issue 507).
 - 1.6.12 Tyranids: in Subterranean Assault a Trygon can take a CHARACTER option, so it can take the Trygon Prime enhancement, which now adds SYNAPSE and +1 Strength and Weapon Skill to its melee weapons (issue 488, from community PR 487).

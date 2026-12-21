@@ -9364,7 +9364,8 @@
           "Phase": "Any",
           "When": "Any phase.",
           "Target": "One NURGLINGS unit from your army that was just destroyed. You can target that unit with this Stratagem even though it was just destroyed.",
-          "Effect": "Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength and with its full wounds remaining."
+          "Effect": "Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength and with its full wounds remaining.",
+          "Restrictions": "You can only use this Stratagem once per battle."
         },
         {
           "Name": "Clutching Corruption",

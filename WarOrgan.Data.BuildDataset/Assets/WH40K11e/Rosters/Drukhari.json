@@ -9098,9 +9098,9 @@
           "Category": "Tools of Torment Stratagem",
           "CPCost": 1,
           "Phase": "Movement",
-          "When": "Your Movement phase, when a friendly <k>Haemonculus Covens</k> unit is selected to make a <b>fall‑back move</b>.",
-          "Target": "That <k>Haemonculus Covens</k> unit.",
-          "Effect": "That move does not prevent your unit from being <b>eligible to shoot</b> or <b>eligible to declare a charge</b>."
+          "When": "Your Movement phase, when a friendly Haemonculus Covens unit is selected to make a fall‑back move.",
+          "Target": "That Haemonculus Covens unit.",
+          "Effect": "That move does not prevent your unit from being eligible to shoot and eligible to declare a charge."
         },
         {
           "Name": "Sacrificial Sloughskin",

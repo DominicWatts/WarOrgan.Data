@@ -59,8 +59,7 @@
           "INFERNUS SQUAD",
           "INTERCESSOR SQUAD",
           "STERNGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD WITH JUMP PACKS"
+          "VANGUARD VETERAN SQUAD"
         ],
         "Features": 0
       },
@@ -559,8 +558,7 @@
           "INFERNUS SQUAD",
           "INTERCESSOR SQUAD",
           "STERNGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD WITH JUMP PACKS"
+          "VANGUARD VETERAN SQUAD"
         ],
         "Features": 0
       },
@@ -775,7 +773,7 @@
         },
         {
           "Title": "Support",
-          "Text": "This model can be attached to the following units:\nASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, STERNGUARD VETERAN SQUAD, VICTRIX HONOUR GUARD"
+          "Text": "This model can be attached to the following units:\nASSAULT INTERCESSOR SQUAD, BLADEGUARD VETERAN SQUAD, STERNGUARD VETERAN SQUAD, VANGUARD VETERAN SQUAD, VICTRIX HONOUR GUARD"
         },
         {
           "Title": "Veteran Bodyguard",
@@ -791,6 +789,7 @@
           "ASSAULT INTERCESSOR SQUAD",
           "BLADEGUARD VETERAN SQUAD",
           "STERNGUARD VETERAN SQUAD",
+          "VANGUARD VETERAN SQUAD",
           "VICTRIX HONOUR GUARD"
         ],
         "LeaderType": "Support",
@@ -1022,6 +1021,19 @@
       ],
       "LeaderInfo": {
         "UnitNames": [
+          "AGGRESSOR SQUAD",
+          "ASSAULT INTERCESSOR SQUAD",
+          "BLADEGUARD VETERAN SQUAD",
+          "COMPANY HEROES",
+          "ERADICATOR SQUAD WITH HEAVY BOLTERS",
+          "ERADICATOR SQUAD WITH MELTA RIFLES",
+          "HEAVY INTERCESSOR SQUAD",
+          "INFERNUS SQUAD",
+          "INTERCESSOR SQUAD",
+          "STERNGUARD VETERAN SQUAD",
+          "TERMINATOR ASSAULT SQUAD",
+          "TERMINATOR SQUAD",
+          "VANGUARD VETERAN SQUAD",
           "VICTRIX HONOUR GUARD"
         ],
         "Features": 0
@@ -1849,8 +1861,7 @@
           "BLADEGUARD VETERAN SQUAD",
           "INTERCESSOR SQUAD",
           "STERNGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD WITH JUMP PACKS"
+          "VANGUARD VETERAN SQUAD"
         ],
         "LeaderType": "Support",
         "Features": 0

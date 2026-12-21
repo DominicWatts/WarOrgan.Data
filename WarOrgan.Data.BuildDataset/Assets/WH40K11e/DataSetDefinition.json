@@ -1320,7 +1320,7 @@
     },
     {
       "Regex": "^Ignores Cover$",
-      "Description": "Targets cannot receive the Benefit of Cover against attacks made with this weapon."
+      "Description": "When an [Ignores Cover] attack targets a unit:\n- If that unit has Stealth, [Ignores Cover] has no effect.\n- Otherwise, that unit cannot have the benefit of cover against that attack (13.08), including from other rules that give a model or unit the benefit of cover."
     },
     {
       "Regex": "^Torrent$",

@@ -1408,6 +1408,7 @@
           "BOYZ",
           "BREAKA BOYZ",
           "FLASH GITZ",
+          "LOOTAS",
           "MEK GUNZ",
           "NOBZ",
           "TANKBUSTAS"
@@ -2345,6 +2346,7 @@
       "LeaderInfo": {
         "UnitNames": [
           "BOYZ",
+          "LOOTAS",
           "MEK GUNZ",
           "NOBZ",
           "TANKBUSTAS"
@@ -9744,13 +9746,14 @@
         },
         {
           "Title": "Support",
-          "Text": "This model can be attached to the following units:\n- BOYZ\n- FLASH GITZ\n- MEK GUNZ\n- NOBZ\n- TANKBUSTAS"
+          "Text": "This model can be attached to the following units:\n- BOYZ\n- FLASH GITZ\n- LOOTAS\n- MEK GUNZ\n- NOBZ\n- TANKBUSTAS"
         }
       ],
       "LeaderInfo": {
         "UnitNames": [
           "BOYZ",
           "FLASH GITZ",
+          "LOOTAS",
           "MEK GUNZ",
           "NOBZ",
           "TANKBUSTAS"
@@ -11802,14 +11805,16 @@
         },
         {
           "Title": "Support",
-          "Text": "This model can be attached to the following units:\n- BOYZ\n- BREAKA BOYZ\n- FLASH GITZ\n- NOBZ\n- TANKBUSTAS"
+          "Text": "This model can be attached to the following units:\n- BOYZ\n- BREAKA BOYZ\n- BURNA BOYZ\n- FLASH GITZ\n- LOOTAS\n- NOBZ\n- TANKBUSTAS"
         }
       ],
       "LeaderInfo": {
         "UnitNames": [
           "BOYZ",
           "BREAKA BOYZ",
+          "BURNA BOYZ",
           "FLASH GITZ",
+          "LOOTAS",
           "NOBZ",
           "TANKBUSTAS"
         ],
@@ -17273,7 +17278,8 @@
           "Phase": "Any",
           "When": "Any phase, when an enemy unit has attacked.",
           "Target": "One friendly GRETCHIN unit that was just destroyed. You can target that unit with this stratagem even though that unit was just destroyed.",
-          "Effect": "Add a new GRETCHIN unit to your army identical to your destroyed unit, in strategic reserves, at its starting strength, with its full wounds remaining."
+          "Effect": "Add a new GRETCHIN unit to your army identical to your destroyed unit, in strategic reserves, at its starting strength, with its full wounds remaining.",
+          "Restrictions": "You can only use this Stratagem once per battle."
         },
         {
           "Name": "Grot Shields",

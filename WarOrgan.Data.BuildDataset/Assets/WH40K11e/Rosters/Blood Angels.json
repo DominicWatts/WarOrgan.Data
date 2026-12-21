@@ -1401,7 +1401,9 @@
       ],
       "LeaderInfo": {
         "UnitNames": [
-          "SANGUINARY GUARD"
+          "ASSAULT INTERCESSORS WITH JUMP PACKS",
+          "SANGUINARY GUARD",
+          "VANGUARD VETERAN SQUAD WITH JUMP PACKS"
         ],
         "Features": 0
       },
