@@ -1359,8 +1359,16 @@
       "Description": "The bearer can shoot this weapon only in its Shooting phase after Remaining Stationary, and not in a phase in which it used Deathstrike Missile to Designate or Adjust its target. Resolve its attacks separately against every unit within 6\" of the centre of its Deathstrike Target marker."
     },
     {
-      "Regex": "^(?:Lethal Hits|Devastating Wounds|Sustained Hits (?:\\d+|D3|D6)): [A-Za-z' /-]+$",
-      "Description": "Apply the named weapon rule only against targets matching the condition shown."
+      "Regex": "^Lethal Hits: [A-Za-z' /-]+$",
+      "Description": "Each time an attack made with a [LETHAL HITS] weapon results in a critical hit, you can choose for that attack to automatically wound the target.\nIf a weapon ability is followed by one or more keywords, when making attacks with that weapon, that ability only applies if the target unit has one or more of those keywords."
+    },
+    {
+      "Regex": "^Devastating Wounds: [A-Za-z' /-]+$",
+      "Description": "Each time an attack made with a [DEVASTATING WOUNDS] weapon results in a critical wound, the attack sequence for that attack ends and the target unit suffers a number of mortal wounds equal to the D characteristic of that weapon. These are inflicted after resolving any normal damage inflicted by those attacks.\nMortal wounds inflicted by [DEVASTATING WOUNDS] weapons can damage a maximum of one model for each critical wound; any remaining mortal wounds inflicted by that attack are lost.\nIf a weapon ability is followed by one or more keywords, when making attacks with that weapon, that ability only applies if the target unit has one or more of those keywords."
+    },
+    {
+      "Regex": "^Sustained Hits (?:\\d+|D3|D6): [A-Za-z' /-]+$",
+      "Description": "This ability always takes the form [SUSTAINED HITS X]. Each time an attack made with a [SUSTAINED HITS] weapon results in a critical hit, that attack results in a number of additional hits on the target as denoted by X.\nIf a weapon ability is followed by one or more keywords, when making attacks with that weapon, that ability only applies if the target unit has one or more of those keywords."
     },
     {
       "Regex": "^Close-quarters$",
@@ -1371,7 +1379,31 @@
       "Description": "This ability always takes the form [CLEAVE X]. Each time you gather attack dice for a [CLEAVE] weapon, if you only selected one target for all of that weapon's attacks, add X additional attack dice for every five models that were in the target unit in the Select Targets step (rounding down)."
     },
     {
-      "Regex": "^(?:Conversion|Doctrina Imperatives|Harpooned|Hooked|Linked Fire|Overcharge|Psychic Assassin|Reverberating Summons)$",
+      "Regex": "^Conversion$",
+      "Description": "Each time an attack is made with this weapon, if the target is more than a set distance from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit.\nThe distance depends on the weapon (12\", 18\" or 24\"): see this unit's Conversion ability."
+    },
+    {
+      "Regex": "^Harpooned$",
+      "Description": "When this unit declares a charge, if an enemy MONSTER/VEHICLE unit is within 12\" of this unit and was hit by an attack made by this weapon this turn, you can use this ability. If you do:\n- This unit has +2 to charge rolls until the end of the phase.\n- This unit must end that charge move engaged with that MONSTER/VEHICLE unit."
+    },
+    {
+      "Regex": "^Linked Fire$",
+      "Description": "When selecting targets for this weapon, you can measure range and determine visibility from another friendly FIRE PRISM model that is visible to the bearer. When doing so, this weapon has an Attacks characteristic of 1."
+    },
+    {
+      "Regex": "^Overcharge$",
+      "Description": "Each time the bearer takes a Hazardous test for this weapon profile, subtract 2 from the result."
+    },
+    {
+      "Regex": "^Psychic Assassin$",
+      "Description": "Each time you select a PSYKER unit as the target for this weapon, until those attacks are resolved, change the Attacks characteristic of this weapon to 6."
+    },
+    {
+      "Regex": "^Reverberating Summons$",
+      "Description": "Each time a model is destroyed by this weapon, you can select one friendly PLAGUEBEARERS unit within 12\" of the bearer and return 1 destroyed Plaguebearer model to that unit."
+    },
+    {
+      "Regex": "^(?:Doctrina Imperatives|Hooked)$",
       "Description": "A faction weapon ability; see the faction's datasheet or army rules."
     }
   ],
