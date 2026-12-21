@@ -559,28 +559,9 @@
           "AdditionalFactionKeywords": [
             "Harlequins"
           ],
-          "ArmyPercentageRestriction": 0.5,
-          "AllowedDetachments": [
-            "Reaper's Wager"
-          ],
-          "UnitIncludeRules": [
-            {
-              "AllKeywordFilter": [
-                "Harlequins"
-              ],
-              "AddedKeywords": [
-                "Allied Units"
-              ]
-            }
-          ]
-        },
-        {
-          "FactionKeyword": "Asuryani",
-          "AdditionalFactionKeywords": [
-            "Harlequins"
-          ],
           "ArmyPercentageRestriction": 0.25,
           "AllowedDetachments": [
+            "Reaper's Wager",
             "Realspace Raiders",
             "Skysplinter Assault",
             "Covenite Coterie",
@@ -592,15 +573,8 @@
           ],
           "UnitIncludeRules": [
             {
-              "AllKeywordFilter": [
-                "Harlequins"
-              ],
-              "AddedKeywords": [
-                "Allied Units"
-              ]
-            },
-            {
-              "AllKeywordFilter": [
+              "AnyKeywordFilter": [
+                "Harlequins",
                 "Anhrathe"
               ],
               "AddedKeywords": [
