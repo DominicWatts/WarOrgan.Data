@@ -9879,7 +9879,7 @@
           "Name": "BALEFUL HALO",
           "Category": "Rad-Zone Corps – Battle Tactic Stratagem",
           "CPCost": 2,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One ADEPTUS MECHANICUS unit from your army (excluding VEHICLE units) that was selected as the target of one or more of that enemy unit’s attacks. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.",
           "Effect": "Until the end of the phase, each time an attack targets one of those units from your army, subtract 1 from the Wound roll."
@@ -9888,7 +9888,7 @@
           "Name": "EXTINCTION ORDER",
           "Category": "Rad-Zone Corps – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One TECH-PRIEST model from your army and one objective marker within 24\" of that model.",
           "Effect": "Roll one D6 for each enemy unit within range of that objective marker. On a 4+, that unit suffers 1 mortal wound and it must take a Battle-shock test."
@@ -9897,7 +9897,7 @@
           "Name": "AGGRESSOR IMPERATIVE",
           "Category": "Rad-Zone Corps – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One SKITARII unit from your army that has not been selected to move this phase. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.",
           "Effect": "Until the end of the phase, each time one of those units Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit."
@@ -9906,7 +9906,7 @@
           "Name": "PRE-CALIBRATED PURGE SOLUTION",
           "Category": "Rad-Zone Corps – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One ADEPTUS MECHANICUS unit from your army that has not been selected to shoot this phase. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.",
           "Effect": "Until the end of the phase, each time a model in one of those units makes a ranged attack, if the target of that attack is within your opponent’s deployment zone, you can re-roll the Hit roll."
@@ -9915,7 +9915,7 @@
           "Name": "LETHAL DOSAGE",
           "Category": "Rad-Zone Corps – Wargear Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One ADEPTUS MECHANICUS unit from your army that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] ability."
@@ -9924,7 +9924,7 @@
           "Name": "BULWARK IMPERATIVE",
           "Category": "Rad-Zone Corps – Battle Tactic Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One SKITARII unit from your army that was selected as the target of one or more of the attacking unit’s attacks. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding BATTLELINE units) within 6\" of it.",
           "Effect": "Until the end of the phase, models in those units from your army have a 4+ invulnerable save."
@@ -9993,7 +9993,7 @@
           "Name": "BIONIC ENDURANCE",
           "Category": "Skitarii Hunter Cohort – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One SICARIAN, PTERAXII or SYDONIAN unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability."
@@ -10002,7 +10002,7 @@
           "Name": "BINHARIC OFFENCE",
           "Category": "Skitarii Hunter Cohort – Strategic Ploy Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "The start of your Shooting phase or the start of the Fight phase.",
           "Target": "Two SKITARII units from your army that have not been selected to shoot or fight this phase, and one enemy unit.",
           "Effect": "Until the end of the phase, improve the Armour Penetration characteristic of weapons equipped by models in both of your units by 1.",
@@ -10012,7 +10012,7 @@
           "Name": "EXPEDITED PURGE PROTOCOL",
           "Category": "Skitarii Hunter Cohort – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase.",
           "Target": "One SKITARII unit from your army.",
           "Effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced."
@@ -10021,7 +10021,7 @@
           "Name": "ISOLATE AND DESTROY",
           "Category": "Skitarii Hunter Cohort – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One SICARIAN, PTERAXII, SYDONIAN, IRONSTRIDER BALLISTARII or SKITARII MOUNTED unit from your army that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack, if there are no other enemy units within 6\" of the unit targeted by that attack, add 1 to the Wound roll."
@@ -10030,7 +10030,7 @@
           "Name": "SHROUD PROTOCOLS",
           "Category": "Skitarii Hunter Cohort – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One SKITARII INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
@@ -10039,7 +10039,7 @@
           "Name": "PROGRAMMED WITHDRAWAL",
           "Category": "Skitarii Hunter Cohort – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "Up to two SICARIAN units from your army, or one SKITARII INFANTRY or SKITARII MOUNTED unit from your army.",
           "Effect": "Remove those units from the battlefield and place them into Strategic Reserves.",
@@ -10117,7 +10117,7 @@
           "Name": "CACHED ACQUISITION",
           "Category": "Explorator Maniple – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase.",
           "Target": "One ADEPTUS MECHANICUS unit from your army that was just destroyed while it was within range of an objective marker you controlled. You can use this Stratagem on that unit even though it was just destroyed.",
           "Effect": "That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
@@ -10126,7 +10126,7 @@
           "Name": "PRIORITY RECLAMATION",
           "Category": "Explorator Maniple – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just before an ADEPTUS MECHANICUS unit from your army Consolidates.",
           "Target": "That ADEPTUS MECHANICUS unit.",
           "Effect": "Until the end of the phase, each time a model in your unit makes a Consolidation move, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within range of your Acquisition objective marker.",
@@ -10136,7 +10136,7 @@
           "Name": "INFOSLAVE SKULL",
           "Category": "Explorator Maniple – Wargear Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One TECH-PRIEST model from your army and one objective marker within 24\" of that model (excluding your Acquisition objective marker].",
           "Effect": "Until the start of your next Command phase, that objective marker is also considered to be one of your Acquisition objective markers for all rules purposes."
@@ -10145,7 +10145,7 @@
           "Name": "AUTO-ORACULAR RETRIEVAL",
           "Category": "Explorator Maniple – Battle Tactic Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One ADEPTUS MECHANICUS unit from your army that disembarked from a TRANSPORT this turn.",
           "Effect": "Until the end of the phase, each time a model in your unit makes a ranged attack that targets an enemy unit within range of your Acquisition objective marker, add 1 to the Wound roll."
@@ -10154,7 +10154,7 @@
           "Name": "INCENSE EXHAUSTS",
           "Category": "Explorator Maniple – Wargear Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One ADEPTUS MECHANICUS INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly ADEPTUS MECHANICUS SMOKE unit within 6\" of it.",
           "Effect": "Until the end of the phase, both of those units have the Stealth ability and the Benefit of Cover."
@@ -10163,7 +10163,7 @@
           "Name": "REACTIVE SAFEGUARD",
           "Category": "Explorator Maniple – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "opponent",
           "When": "Your opponent’s Charge phase, just after an enemy unit has declared a charge.",
           "Target": "One ADEPTUS MECHANICUS INFANTRY unit from your army within range of your Acquisition objective marker that was selected as a target of that charge, and one friendly ADEPTUS MECHANICUS TRANSPORT.",
           "Effect": "Your unit can embark within that TRANSPORT.",
@@ -10244,7 +10244,7 @@
           "Name": "INCANTATION OF THE IRON SOUL",
           "Category": "Data-Psalm Conclave – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, just after you allocate a mortal wound to a CULT MECHANICUS model from your army.",
           "Target": "That CULT MECHANICUS model’s unit.",
           "Effect": "Until the end of the phase, CULT MECHANICUS models in your unit have the Feel No Pain 4+ ability against mortal wounds."
@@ -10253,7 +10253,7 @@
           "Name": "CHANT OF THE REMORSELESS FIST",
           "Category": "Data-Psalm Conclave – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One CULT MECHANICUS unit from your army that has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, each time a CULT MECHANICUS model in your unit makes a melee attack, add 1 to the Wound roll."
@@ -10262,7 +10262,7 @@
           "Name": "VERSE OF VENGEANCE",
           "Category": "Data-Psalm Conclave – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One CULT MECHANICUS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time a CULT MECHANICUS model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
@@ -10271,7 +10271,7 @@
           "Name": "TRIBUTE OF EMPHATIC VENERATION",
           "Category": "Data-Psalm Conclave – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Start of your Movement phase.",
           "Target": "One CULT MECHANICUS unit from your army and one enemy unit within 18\" of it.",
           "Effect": "That enemy unit must take a Battle-shock test. If that test is failed, until the start of your next Command phase, each time a model in that enemy unit makes an attack, subtract 1 from the Hit roll."
@@ -10280,7 +10280,7 @@
           "Name": "LITANY OF THE ELECTROMANCER",
           "Category": "Data-Psalm Conclave – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One CULT MECHANICUS unit from your army.",
           "Effect": "Roll one D6 for each enemy unit within 6\" of one or more CULT MECHANICUS models in your unit, adding 1 to the result if that model is an ELECTRO-PRIEST. On a 5+, that enemy unit suffers D3 mortal wounds."
@@ -10289,7 +10289,7 @@
           "Name": "LUMINESCENT BLESSING",
           "Category": "Data-Psalm Conclave – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One CULT MECHANICUS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, CULT MECHANICUS models in your unit have a 4+ invulnerable save."
@@ -10366,7 +10366,7 @@
           "Name": "MOTIVE IMPERATIVE",
           "Category": "Cohort Cybernetica – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One ADEPTUS MECHANICUS VEHICLE unit from your army.",
           "Effect": "Until the start of your next Command phase, add 3\" to the Move characteristic of models in your unit and add 1 to Advance and Charge rolls made for it."
@@ -10375,7 +10375,7 @@
           "Name": "AUTO-DIVINATORY TARGETING",
           "Category": "Cohort Cybernetica – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army, and one objective marker.",
           "Effect": "Until the start of your next Command phase, ranged weapons equipped by models in your unit have a Ballistic Skill characteristic of 3+ and the [IGNORES COVER] ability, but they can only target units within range of the selected objective marker."
@@ -10384,7 +10384,7 @@
           "Name": "MACHINE SPIRIT RESURGENT",
           "Category": "Cohort Cybernetica – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army that is below its Starting Strength.",
           "Effect": "Until the start of your next Command phase, each time a model in your unit makes an attack, you can re-roll the Hit roll. If your unit is Below Half-strength, you can re-roll the Wound roll as well."
@@ -10393,7 +10393,7 @@
           "Name": "MACHINE SUPERIORITY",
           "Category": "Cohort Cybernetica – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army.",
           "Effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back and you can ignore any or all modifiers to its characteristics and/or to any roll or test made for it (excluding modifiers to saving throws)."
@@ -10402,7 +10402,7 @@
           "Name": "TRANSCENDENT COGITATION",
           "Category": "Cohort Cybernetica – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army.",
           "Effect": "Until the start of your next Command phase, the Conqueror Imperative and Protector Imperative are both active for your unit."
@@ -10411,7 +10411,7 @@
           "Name": "BENEVOLENCE OF THE OMNISSIAH",
           "Category": "Cohort Cybernetica – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army.",
           "Effect": "Until the start of your next Command phase, models in your unit have the Feel No Pain 6+ ability, which is improved to Feel No Pain 5+ against mortal wounds."
@@ -10489,7 +10489,7 @@
           "Name": "Eradication Protocols",
           "Category": "Haloscreed Battleclade Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One ADEPTUS MECHANICUS unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack, re‑roll a Wound roll of 1, and, if it is a HALO OVERRIDE unit, re‑roll a Hit roll of 1."
@@ -10498,7 +10498,7 @@
           "Name": "Targeting Override",
           "Category": "Haloscreed Battleclade Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One ADEPTUS MECHANICUS unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit."
@@ -10507,7 +10507,7 @@
           "Name": "Neural Overload",
           "Category": "Haloscreed Battleclade Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One ADEPTUS MECHANICUS unit from your army.",
           "Effect": "If your unit is a HALO OVERRIDE unit, it suffers D3 mortal wounds. Select one Override ability. Until the start of your next Command phase, that ability is active for your unit.\n\nDesigner’s Note: *This means that if the targeted unit already has the* HALO OVERRIDE *keyword, it can be affected by multiple Override abilities at the same time, but suffers mortal wounds to do so. Alternatively, if your unit does not have the* HALO OVERRIDE *keyword, it instead has the chosen Override ability until the start of your next Command phase, but does not benefit from any other Override abilities that are active.*"
@@ -10516,7 +10516,7 @@
           "Name": "Aggressive Impulse",
           "Category": "Haloscreed Battleclade Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One SKORPIUS DUNERIDER model from your army that has not been selected to move this phase.",
           "Effect": "Until the end of the turn, each time an ADEPTUS MECHANICUS unit disembarks from that model after it has made a Normal move, that unit is still eligible to declare a charge this turn."
@@ -10525,7 +10525,7 @@
           "Name": "Guided Retreat",
           "Category": "Haloscreed Battleclade Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ADEPTUS MECHANICUS unit is selected to make a fall-back move.",
           "Target": "That ADEPTUS MECHANICUS unit.",
           "Effect": "▫ If your unit is a HALO OVERRIDE unit, your unit can re-roll hazard rolls.\n▫ That fall-back move does not prevent your unit from:\n▫ Being eligible to shoot.\n▫ Being eligible to declare a charge."
@@ -10534,7 +10534,7 @@
           "Name": "Analytical Divination",
           "Category": "Haloscreed Battleclade Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
           "Target": "One ADEPTUS MECHANICUS INFANTRY unit (excluding KATAPHRON units) from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
           "Effect": "Your unit can make a Normal move of up to D6\", or up to 6\" instead if it is a HALO OVERRIDE unit."
@@ -10610,7 +10610,7 @@
           "Name": "SERVO‑DRIVEN CHARGE",
           "Category": "Eradication Cohort – Wargear Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One ADEPTUS MECHANICUS unit from your army that has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [LANCE] ability."
@@ -10619,7 +10619,7 @@
           "Name": "UNRELENTING AGGRESSION",
           "Category": "Eradication Cohort – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, just after an ADEPTUS MECHANICUS unit from your army Falls Back.",
           "Target": "That ADEPTUS MECHANICUS unit.",
           "Effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back. If your unit has the SKITARII keyword, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back instead."
@@ -10628,7 +10628,7 @@
           "Name": "UNSHACKLED WRATH",
           "Category": "Eradication Cohort – Wargear Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One SKITARII unit from your army that has not been selected to shoot this phase.",
           "Effect": "Select the [SUSTAINED HITS 1] or [LETHAL HITS] ability. Until the end of the phase, ranged weapons equipped by models in your unit have the selected ability. You can instead select the [SUSTAINED HITS 1], [LETHAL HITS] and [HAZARDOUS] abilities to apply to those weapons until the end of the phase."
@@ -10637,7 +10637,7 @@
           "Name": "THREAT‑COGITATION TARGETERS",
           "Category": "Eradication Cohort – Wargear Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One SKITARII VEHICLE unit from your army that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, each time a ranged attack made by a model in your unit is allocated to a MONSTER or VEHICLE model, you can re-roll the Damage roll."
@@ -10646,7 +10646,7 @@
           "Name": "PRECISION ONSLAUGHT",
           "Category": "Eradication Cohort – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase, just after a SICARIAN unit from your army declares a charge.",
           "Target": "That SICARIAN unit.",
           "Effect": "Until the end of the phase, when your unit ends a Charge move, select one enemy unit within Engagement Range of it, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound."
@@ -10655,7 +10655,7 @@
           "Name": "ANALYTIC REPRISALS",
           "Category": "Eradication Cohort – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
           "Target": "One SKITARII INFANTRY unit from your army that lost one or more models as a result of the attacking unit’s attacks.",
           "Effect": "Your unit can shoot as if it were your Shooting phase, but must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target."
@@ -10730,7 +10730,7 @@
           "Name": "DEFECT SCRUTINY",
           "Category": "Cohort Acquisitus Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ADEPTUS MECHANICUS unit is selected to shoot.",
           "Target": "That ADEPTUS MECHANICUS unit.",
           "Effect": "Select one visible enemy unit within 12\" of a friendly RECON AUGURY unit. Your unit’s ranged attacks that target that enemy unit have [IGNORES COVER]."
@@ -10739,7 +10739,7 @@
           "Name": "REPOLARISED AUGURS",
           "Category": "Cohort Acquisitus Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Start of your opponent’s Movement phase.",
           "Target": "One friendly unengaged RECON AUGURY unit.",
           "Effect": "Your unit has -3\" detection range until the end of the turn."
@@ -10748,7 +10748,7 @@
           "Name": "CLANDESTINE REPOSITION",
           "Category": "Cohort Acquisitus Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "One friendly unengaged INFILTRATORS/PTERAXII unit.",
           "Effect": "Place your unit in strategic reserves."
@@ -10799,7 +10799,7 @@
           "Name": "SCRIPTURAL PROGNOSIS",
           "Category": "Lords of the Forge Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "In your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TECH-PRIEST unit that is within range of an objective.",
           "Target": "That TECH-PRIEST unit.",
           "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
@@ -10808,7 +10808,7 @@
           "Name": "OVERLOADED SAFEGUARDS",
           "Category": "Lords of the Forge Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly TECH-PRIEST unit is selected to make a fall-back move.",
           "Target": "That TECH-PRIEST unit.",
           "Effect": "That move does not prevent your unit from being eligible to shoot/declare a charge."
@@ -10817,7 +10817,7 @@
           "Name": "HOLY AVARICE",
           "Category": "Lords of the Forge Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly TECH-PRIEST unit starts an action.",
           "Target": "That TECH-PRIEST unit.",
           "Effect": "That action does not prevent your unit from being eligible to shoot."
@@ -10871,7 +10871,7 @@
           "Name": "ECHOES OF THE CONDUIT WARS",
           "Category": "Luminen Auto-choir Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase, when a friendly ELECTRO-PRIESTS unit is selected to attack.",
           "Target": "That ELECTRO-PRIESTS unit.",
           "Effect": "Your unit’s attacks that target a unit within range of an objective can:\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1."
@@ -10880,7 +10880,7 @@
           "Name": "CHANT OF ELECTROTRACTION",
           "Category": "Luminen Auto-choir Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ELECTRO-PRIESTS BATTLECLADE unit is selected to make an advance move.",
           "Target": "That ELECTRO-PRIESTS unit.",
           "Effect": "That move does not prevent your unit from being eligible to declare a charge."
@@ -10889,7 +10889,7 @@
           "Name": "MOMENTUM FEEDBACK",
           "Category": "Luminen Auto-choir Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged ELECTRO-PRIESTS unit has shot.",
           "Target": "That ELECTRO-PRIESTS unit.",
           "Effect": "Your unit can make a surge move of up to D6\"."

@@ -10862,7 +10862,7 @@
           "Name": "RAPID REGENERATION",
           "Category": "Invasion Fleet – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One TYRANIDS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, models in your unit have the Feel No Pain 6+ ability. If your unit is within Synapse Range of your army, models in your unit have the Feel No Pain 5+ ability instead."
@@ -10871,7 +10871,7 @@
           "Name": "ADRENAL SURGE",
           "Category": "Invasion Fleet – Battle Tactic Stratagem",
           "CPCost": 2,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "Up to two TYRANIDS units from your army that are within Synapse Range of your army and are eligible to fight, or one other TYRANIDS unit from your army that is eligible to fight.",
           "Effect": "Until the end of the phase, each time a model in any of those selected units makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit."
@@ -10880,7 +10880,7 @@
           "Name": "DEATH FRENZY",
           "Category": "Invasion Fleet – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One TYRANIDS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
@@ -10889,7 +10889,7 @@
           "Name": "OVERRUN",
           "Category": "Invasion Fleet – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just before a TYRANIDS unit from your army Consolidates.",
           "Target": "That TYRANIDS unit.",
           "Effect": "Until the end of the phase, each time your unit Consolidates, models in it can move an additional 3\" as long as your unit can end that move within Engagement Range of one or more enemy units. If your unit is within Synapse Range of your army and not within Engagement Range of any enemy units, instead of making that Consolidation move, it can make a Normal move of up to 6\"."
@@ -10898,7 +10898,7 @@
           "Name": "PREDATORY IMPERATIVE",
           "Category": "Invasion Fleet – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "Up to two TYRANIDS units from your army that are within Synapse Range of your army, or one other TYRANIDS unit from your army.",
           "Effect": "Select one Hyper-adaptation. Until the start of your next Command phase, that Hyper-adaptation is active for those selected units in addition to any other that may be active for your army.",
@@ -10908,7 +10908,7 @@
           "Name": "ENDLESS SWARM",
           "Category": "Invasion Fleet – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "Up to two ENDLESS MULTITUDE units from your army that are within Synapse Range of your army, or one other ENDLESS MULTITUDE unit from your army.",
           "Effect": "You can return up to D3+3 destroyed models to each of the selected units."
@@ -10977,7 +10977,7 @@
           "Name": "BROODGUARD IMPULSE",
           "Category": "Assimilation Swarm – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase.",
           "Target": "One HARVESTER unit from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.",
           "Effect": "Until the end of the battle, each time a friendly TYRANIDS model makes an attack that targets the enemy unit that just destroyed your HARVESTER unit, add 1 to the Wound roll."
@@ -10986,7 +10986,7 @@
           "Name": "RECLAIM BIOMASS",
           "Category": "Assimilation Swarm – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a TYRANIDS unit from your army is destroyed, before the last model in it is removed from play.",
           "Target": "One HARVESTER unit from your army that is within 6\" of that destroyed unit.",
           "Effect": "Regenerate one friendly TYRANIDS unit within 6\" of your HARVESTER unit (See Feed the Swarm)."
@@ -10995,7 +10995,7 @@
           "Name": "TYRANNOFORMED",
           "Category": "Assimilation Swarm – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "any",
           "When": "Command phase.",
           "Target": "One HARVESTER unit from your army that is within range of an objective marker you control.",
           "Effect": "That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
@@ -11004,7 +11004,7 @@
           "Name": "ABLATIVE CARAPACE",
           "Category": "Assimilation Swarm – Epic Deed Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One HARVESTER unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability. If your unit is within range of an objective marker you control, until the end of the phase models in your unit have the Feel No Pain 4+ ability instead."
@@ -11013,7 +11013,7 @@
           "Name": "SECURE BIOMASS",
           "Category": "Assimilation Swarm – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One TYRANIDS unit from your army that has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [LETHAL HITS] ability. If your unit is a HARVESTER unit, each time a model in that unit makes a melee attack, a successful unmodified Hit roll of 5+ scores a Critical Hit as well."
@@ -11022,7 +11022,7 @@
           "Name": "RAPACIOUS HUNGER",
           "Category": "Assimilation Swarm – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "friendly",
           "When": "Your Fight phase.",
           "Target": "One TYRANIDS unit from your army that just destroyed an enemy unit.",
           "Effect": "Your unit immediately Regenerates (See Feed the Swarm). When doing so, if your unit is a HARVESTER unit and you choose for one model to regain up to D3 lost wounds, that model regains up to 3 lost wounds instead."
@@ -11093,7 +11093,7 @@
           "Name": "CORROSIVE VISCERA",
           "Category": "Crusher Stampede – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after a TYRANIDS MONSTER model from your army with the Deadly Demise ability that cannot FLY is destroyed.",
           "Target": "That TYRANIDS MONSTER model. You can use this Stratagem on that model even though it was just destroyed.",
           "Effect": "Do not roll one D6 to determine whether mortal wounds are inflicted by your model’s Deadly Demise ability. Instead, mortal wounds are automatically inflicted."
@@ -11102,7 +11102,7 @@
           "Name": "RAMPAGING MONSTROSITIES",
           "Category": "Crusher Stampede – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One TYRANIDS MONSTER unit from your army that has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll."
@@ -11111,7 +11111,7 @@
           "Name": "SAVAGE ROAR",
           "Category": "Crusher Stampede – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One TYRANIDS MONSTER unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "That enemy unit must take a Battle-shock test and, until the end of the phase, each time a model in that enemy unit makes an attack that targets your unit, subtract 1 from the Hit roll. If that Battle-shock test was failed, subtract 1 from the Wound roll as well."
@@ -11120,7 +11120,7 @@
           "Name": "UNTRAMMELLED FEROCITY",
           "Category": "Crusher Stampede – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Movement or Charge",
+          "Phase": "friendly",
           "When": "Your Movement/Charge phase, when a friendly TYRANIDS MONSTER unit is selected to move or declares a charge.",
           "Target": "That TYRANIDS MONSTER unit.",
           "Effect": "Your unit has MOBILE."
@@ -11129,7 +11129,7 @@
           "Name": "SWARM-GUIDED SALVOES",
           "Category": "Crusher Stampede – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One TYRANIDS MONSTER unit from your army that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability, and until the end of the phase each time a model in your unit makes an attack, you can ignore any or all modifiers to that model’s Ballistic Skill characteristic and any or all modifiers to the Hit roll."
@@ -11138,7 +11138,7 @@
           "Name": "SUBDERMAL CYSTS",
           "Category": "Crusher Stampede – Epic Deed Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANIDS MONSTER unit.",
           "Target": "That TYRANIDS MONSTER unit.",
           "Effect": "Attacks that target your unit have ‑1 D until that enemy unit has attacked."
@@ -11215,7 +11215,7 @@
           "Name": "THE SMOTHERING SHADOW",
           "Category": "Synaptic Nexus – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, just after an enemy unit fails a Battle-shock test.",
           "Target": "One SYNAPSE unit from your army within 12\" of that enemy unit.",
           "Effect": "Roll six D6: for each 3+, that enemy unit suffers 1 mortal wound."
@@ -11224,7 +11224,7 @@
           "Name": "SYNAPTIC CHANNELLING",
           "Category": "Synaptic Nexus – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "any",
           "When": "Command phase.",
           "Target": "One SYNAPSE unit from your army.",
           "Effect": "Until the end of the turn, while a friendly TYRANIDS unit is within 9\" of the selected unit, that unit is within Synapse Range of your army."
@@ -11233,7 +11233,7 @@
           "Name": "IRRESISTIBLE WILL",
           "Category": "Synaptic Nexus – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One SYNAPSE unit from your army that has not been selected to shoot or fight this phase, and one enemy unit within 24\" of and visible to the SYNAPSE unit.",
           "Effect": "Until the end of the phase, each time a friendly TYRANIDS model makes an attack that targets that enemy unit, if the attacking model’s unit is within 6\" of your SYNAPSE unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1."
@@ -11242,7 +11242,7 @@
           "Name": "REINFORCED HIVE NODE",
           "Category": "Synaptic Nexus – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One SYNAPSE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
@@ -11251,7 +11251,7 @@
           "Name": "IMPERATIVE DOMINANCE",
           "Category": "Synaptic Nexus – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One TYRANIDS unit from your army that is within Synapse Range of your army.",
           "Effect": "Select one Synaptic Imperative, even if you have already selected that imperative this battle. Until the start of your next Command phase, that Synaptic Imperative is active for your unit instead of any other Synaptic Imperative that is active for your army."
@@ -11260,7 +11260,7 @@
           "Name": "OVERRIDE INSTINCTS",
           "Category": "Synaptic Nexus – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One TYRANIDS unit from your army that is within Synapse Range of your army and made a Fall Back move this phase.",
           "Effect": "Your unit is eligible to shoot and declare a charge this turn."
@@ -11337,7 +11337,7 @@
           "Name": "SYNAPTIC GOADING",
           "Category": "Unending Swarm – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, just before an ENDLESS MULTITUDE unit from your army that is within Synapse Range of your army makes a surge move.",
           "Target": "That ENDLESS MULTITUDE unit.",
           "Effect": "When making that surge move, you can re-roll the D6 to determine how far your unit moves, and your unit can end that move as close as possible to the closest objective marker (instead of as close as possible to the closest enemy unit]. All other rules for making surge moves still apply."
@@ -11346,7 +11346,7 @@
           "Name": "UNENDING WAVES",
           "Category": "Unending Swarm – Strategic Ploy Stratagem",
           "CPCost": 2,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase.",
           "Target": "One ENDLESS MULTITUDE unit from your army that was just destroyed. You can use this Stratagem on that unit even though it was just destroyed.",
           "Effect": "Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength.",
@@ -11356,7 +11356,7 @@
           "Name": "TEEMING MASSES",
           "Category": "Unending Swarm – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One ENDLESS MULTITUDE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
@@ -11365,7 +11365,7 @@
           "Name": "SWARMING MASSES",
           "Category": "Unending Swarm – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One ENDLESS MULTITUDE unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability, and If your unit contains 15 or more models, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit."
@@ -11374,7 +11374,7 @@
           "Name": "BOUNDING ADVANCE",
           "Category": "Unending Swarm – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One ENDLESS MULTITUDE unit from your army.",
           "Effect": "Until the end of the phase, each time your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
@@ -11383,7 +11383,7 @@
           "Name": "PRESERVATION IMPERATIVE",
           "Category": "Unending Swarm – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One ENDLESS MULTITUDE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, your unit is treated as containing fewer than five models for the purpose of the [BLAST] ability."
@@ -11452,7 +11452,7 @@
           "Name": "SURPRISE ASSAULT",
           "Category": "Vanguard Onslaught – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase, just after a VANGUARD INVADER unit from your army has selected its targets.",
           "Target": "That VANGUARD INVADER unit.",
           "Effect": "Select one enemy unit that was selected as the target of one or more of your unit’s attacks. That enemy unit must take a Battle-shock test. Until the end of the phase, each time a model in your unit makes an attack that targets that enemy unit, add 1 to the Hit roll. If the Battle-shock test was failed, add 1 to the Wound roll as well."
@@ -11461,7 +11461,7 @@
           "Name": "ASSASSIN BEASTS",
           "Category": "Vanguard Onslaught – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One VANGUARD INVADER INFANTRY unit from your army that has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, melee weapons equipped by models in your unit have the [PRECISION] ability."
@@ -11470,7 +11470,7 @@
           "Name": "SEEDED BROODS",
           "Category": "Vanguard Onslaught – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One TYRANIDS unit from your army that is in Reserves, or up to two VANGUARD INVADER units from your army that are in Reserves.",
           "Effect": "Until the end of the phase, for the purposes of setting up those selected units on the battlefield, treat the current battle round number as being one higher than it actually is."
@@ -11479,7 +11479,7 @@
           "Name": "HYPERSENSORY SCILLIA",
           "Category": "Vanguard Onslaught – Strategic Ploy Stratagem",
           "CPCost": 2,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
           "Target": "Up to two VANGUARD INVADER units from your army that are within 8\" of that enemy unit, or one other TYRANIDS INFANTRY unit from your army that is within 8\" of that enemy unit.",
           "Effect": "Those selected units can each make a Normal move of up to 6\".",
@@ -11489,7 +11489,7 @@
           "Name": "UNSEEN LURKERS",
           "Category": "Vanguard Onslaught – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One VANGUARD INVADER unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\" or, if your unit has the Lone Operative ability, if the attacking model is within 6\". Your opponent can select new targets for the attacking unit’s attacks."
@@ -11498,7 +11498,7 @@
           "Name": "INVISIBLE HUNTER",
           "Category": "Vanguard Onslaught – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "Up to two VANGUARD INVADER units from your army, or one TYRANIDS INFANTRY unit from your army.",
           "Effect": "Remove the targeted units from the battlefield and place them into Strategic Reserves.",
@@ -11572,7 +11572,7 @@
           "Name": "ALIEN PHYSIOLOGY",
           "Category": "Warrior Bioform Onslaught Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TYRANID WARRIORS unit.",
           "Target": "That TYRANID WARRIORS unit.",
           "Effect": "Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
@@ -11581,7 +11581,7 @@
           "Name": "SYNAPTIC MICRONODES",
           "Category": "Warrior Bioform Onslaught Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "End of your Movement phase.",
           "Target": "One friendly TYRANID WARRIORS unit.",
           "Effect": "Select one objective your unit is controlling. That objective is secured."
@@ -11590,7 +11590,7 @@
           "Name": "PARASITIC PAYLOAD",
           "Category": "Warrior Bioform Onslaught Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly TYRANID WARRIORS unit is selected to shoot.",
           "Target": "That TYRANID WARRIORS unit.",
           "Effect": "Your unit’s ranged attacks have [IGNORE COVER]."
@@ -11644,7 +11644,7 @@
           "Name": "ADAPTIVE OPTIMISATION",
           "Category": "Subterranean Assault – Wargear Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "any",
           "When": "Command phase.",
           "Target": "One MAWLOC or TRYGON unit from your army.",
           "Effect": "Until the start of your next Command phase, your unit has the SYNAPSE keyword."
@@ -11653,7 +11653,7 @@
           "Name": "REPLENISHING SWARMS",
           "Category": "Subterranean Assault – Wargear Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One TYRANIDS unit from your army, wholly within 9\" of one or more Tunnel Markers you placed.",
           "Effect": "One model in your unit regains up to D3+1 lost wounds, or you can return up to D3+1 destroyed models with a Wounds characteristic of 1 to your unit, with their full wounds remaining, instead."
@@ -11662,7 +11662,7 @@
           "Name": "ENFILADING EMERGENCE",
           "Category": "Subterranean Assault – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "End of your Movement phase.",
           "Target": "One TYRANIDS unit from your army that was set up as Reinforcements this turn.",
           "Effect": "Until the end of your next Fight phase, weapons equipped by models in your unit have the [SUSTAINED HITS 1] and [IGNORES COVER] abilities."
@@ -11671,7 +11671,7 @@
           "Name": "TUNNEL NETWORK",
           "Category": "Subterranean Assault – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "End of your Movement phase.",
           "Target": "One TYRANIDS unit from your army that is wholly within 9\" of one or more of your Tunnel Markers and not within Engagement Range of one or more enemy units.",
           "Effect": "Remove your unit from the battlefield and set it up again, wholly within 9\" of another Tunnel Marker you placed, and more than 6\" horizontally away from all enemy units."
@@ -11680,7 +11680,7 @@
           "Name": "SWARMING ASSAULT",
           "Category": "Subterranean Assault – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase.",
           "Target": "One TYRANIDS MONSTER unit from your army that was set up as Reinforcements this turn.",
           "Effect": "Until the end of the phase, friendly TYRANIDS units within 6\" of your unit can re-roll Charge rolls."
@@ -11689,7 +11689,7 @@
           "Name": "RETREAT BELOW",
           "Category": "Subterranean Assault – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "One TYRANIDS unit or up to two BURROWER units from your army that are not within Engagement Range of one or more enemy units.",
           "Effect": "Remove your unit from the battlefield and place it into Strategic Reserves."
@@ -11786,7 +11786,7 @@
           "Name": "COUNTERPREDATION",
           "Category": "Ambush Predators Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly DEATHLEAPER/LICTOR/ NEUROLICTOR/VON RYAN’S LEAPERS unit is selected to fight.",
           "Target": "That DEATHLEAPER/LICTOR/NEUROLICTOR/VON RYAN’S LEAPERS unit.",
           "Effect": "Your unit’s attacks that target a hidden unit have +1 S and AP."
@@ -11795,7 +11795,7 @@
           "Name": "HYPERSENSORY ADAPTATIONS",
           "Category": "Ambush Predators Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Start of your Shooting phase.",
           "Target": "One friendly DEATHLEAPER/LICTOR/NEUROLICTOR/VON RYAN’S LEAPERS unit.",
           "Effect": "Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range."
@@ -11804,7 +11804,7 @@
           "Name": "SCANNER GHEIST",
           "Category": "Ambush Predators Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "One friendly unengaged DEATHLEAPER/LICTOR/ NEUROLICTOR unit.",
           "Effect": "Place your unit in strategic reserves."
@@ -11857,7 +11857,7 @@
           "Name": "CATALYTIC BIOFORTIFICATION",
           "Category": "Talons of the Norn Queen Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a friendly NORN ASSIMILATOR unit suffers a mortal wound.",
           "Target": "That NORN ASSIMILATOR unit.",
           "Effect": "Your unit has Feel No Pain 4+ against mortal wounds."
@@ -11866,7 +11866,7 @@
           "Name": "LESSER PREY",
           "Category": "Talons of the Norn Queen Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly NORN ASSIMILATOR/NORN EMISSARY unit is selected to fight.",
           "Target": "That NORN ASSIMILATOR/NORN EMISSARY unit.",
           "Effect": "Your unit’s melee attacks have +2 S."
@@ -11875,7 +11875,7 @@
           "Name": "TANGLESTRIKE ROUNDS",
           "Category": "Talons of the Norn Queen Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly NORN ASSIMILATOR unit has shot.",
           "Target": "That NORN ASSIMILATOR unit.",
           "Effect": "Select one enemy unit hit by those attacks. That enemy unit is tethered until the start of your next Command phase: While a unit is tethered, that unit has -2\" M."

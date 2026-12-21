@@ -132,15 +132,15 @@ return 0;
 static string? EmptyAsNull(string value)
     => string.IsNullOrWhiteSpace(value) ? null : value;
 
+// Whose turn the stratagem is used in; WarOrgan colours stratagems by this (any, friendly, opponent).
 static string PhaseFor(string when)
 {
-    if (when.Contains("Movement phase", StringComparison.OrdinalIgnoreCase)) return "Movement";
-    if (when.Contains("Shooting phase", StringComparison.OrdinalIgnoreCase)) return "Shooting";
-    if (when.Contains("Fight phase", StringComparison.OrdinalIgnoreCase)) return "Fight";
-    if (when.Contains("Charge phase", StringComparison.OrdinalIgnoreCase)) return "Charge";
-    if (when.Contains("Command phase", StringComparison.OrdinalIgnoreCase)) return "Command";
-    if (when.Contains("Morale phase", StringComparison.OrdinalIgnoreCase)) return "Morale";
-    return "Any";
+    var text = when.Replace('\u2019', '\'');
+    if (text.Contains("Any phase", StringComparison.OrdinalIgnoreCase)) return "any";
+    if (text.StartsWith("Fight phase", StringComparison.OrdinalIgnoreCase) || text.Contains("the Fight phase", StringComparison.OrdinalIgnoreCase)) return "any";
+    if (text.Contains("opponent's", StringComparison.OrdinalIgnoreCase)) return "opponent";
+    if (text.Contains("your", StringComparison.OrdinalIgnoreCase)) return "friendly";
+    return "any";
 }
 
 /// <summary>Downloads each Wahapedia page once a day; local files are read directly.</summary>

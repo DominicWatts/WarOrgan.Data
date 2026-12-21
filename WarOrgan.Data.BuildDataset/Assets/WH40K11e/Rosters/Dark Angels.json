@@ -4788,7 +4788,7 @@
           "Name": "ARMOUR OF CONTEMPT",
           "Category": "Gladius Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
@@ -4797,7 +4797,7 @@
           "Name": "A WORTHY DEATH",
           "Category": "Gladius Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6: On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
@@ -4806,7 +4806,7 @@
           "Name": "MIGHT OF ANGELS",
           "Category": "Gladius Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "Your unit’s melee attacks have [Lance]."
@@ -4815,7 +4815,7 @@
           "Name": "ADAPTIVE STRATEGY",
           "Category": "Gladius Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One friendly ADEPTUS ASTARTES unit.",
           "Effect": "Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase."
@@ -4824,7 +4824,7 @@
           "Name": "STORM OF DEVASTATION",
           "Category": "Gladius Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "Your unit’s ranged attacks have [IGNORES COVER]."
@@ -4833,7 +4833,7 @@
           "Name": "RESPONSIVE TACTICS",
           "Category": "Gladius Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
           "Target": "That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
           "Effect": "Your unit can make a normal move of up to D6\"."
@@ -4909,7 +4909,7 @@
           "Name": "LAYERED CERAMITE",
           "Category": "Ironstorm Spearhead Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit suffers a mortal wound.",
           "Target": "That ADEPTUS ASTARTES VEHICLE unit.",
           "Effect": "Your unit has Feel No Pain 5+ against mortal wounds."
@@ -4918,7 +4918,7 @@
           "Name": "MIGHT OF THE MACHINE SPIRIT",
           "Category": "Ironstorm Spearhead Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One friendly ADEPTUS ASTARTES VEHICLE unit (excluding DEDICATED TRANSPORT/FLY/WALKER units).",
           "Effect": "Until the start of your next Command phase, your unit can ignore modifiers to your unit’s: M. BS. Hit rolls and wound rolls."
@@ -4927,7 +4927,7 @@
           "Name": "HEADHUNTER DOCTRINE",
           "Category": "Ironstorm Spearhead Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ADEPTUS ASTARTES VEHICLE unit (excluding DEDICATED TRANSPORT/FLY/WALKER units) is selected to shoot.",
           "Target": "That ADEPTUS ASTARTES VEHICLE unit.",
           "Effect": "Your unit’s ranged attacks have [Lethal Hits: Monster/Vehicle]."
@@ -4986,7 +4986,7 @@
           "Name": "WIND-SWIFT EVASION",
           "Category": "Stormlance Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "End of the Fight phase.",
           "Target": "One friendly ADEPTUS ASTARTES MOUNTED unit that was eligible to fight this phase.",
           "Effect": "If your unit is unengaged, your unit can make a normal move. Or: If your unit is engaged, your unit can make a fall-back move."
@@ -4995,7 +4995,7 @@
           "Name": "SUDDEN ONSLAUGHT",
           "Category": "Stormlance Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ADEPTUS ASTARTES MOUNTED/SPEEDER unit is selected to make an advance move.",
           "Target": "That ADEPTUS ASTARTES MOUNTED/SPEEDER unit.",
           "Effect": "Your unit can change its advance rolls to a 6."
@@ -5004,7 +5004,7 @@
           "Name": "HURTLING TARGETS",
           "Category": "Stormlance Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly ADEPTUS ASTARTES MOUNTED/SPEEDER unit.",
           "Target": "That ADEPTUS ASTARTES MOUNTED/SPEEDER unit.",
           "Effect": "Ranged attacks that target your unit have -1 to hit rolls."
@@ -5055,7 +5055,7 @@
           "Name": "Duty Unto Death",
           "Category": "Inner Circle Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when an enemy unit targets a friendly Deathwing unit.",
           "Target": "That Deathwing unit.",
           "Effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is engaged with an enemy unit within range of your vowed objective:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
@@ -5064,7 +5064,7 @@
           "Name": "Relic Teleportarium",
           "Category": "Inner Circle Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly Deathwing unit with the Deep Strike ability is selected to make an ingress move.",
           "Target": "That Deathwing unit.",
           "Effect": "- Your unit can be set up more than 6” horizontally from all enemy units (instead of more than 8”).\n- Your unit is not eligible to declare a charge until the end of this turn."
@@ -5073,7 +5073,7 @@
           "Name": "Wrath of the Lion",
           "Category": "Inner Circle Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase, when a friendly Deathwing unit ends a charge move.",
           "Target": "That Deathwing unit.",
           "Effect": "Select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit engaged with that enemy unit:\n- For each 3+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds)."
@@ -5131,7 +5131,7 @@
           "Name": "Knights of Iron",
           "Category": "Wrath of the Rock Stratagem",
           "CPCost": 1,
-          "Phase": "Movement or Charge",
+          "Phase": "friendly",
           "When": "Your Movement/Charge phase, when a friendly Ravenwing unit is selected to move or declares a charge.",
           "Target": "That Ravenwing unit.",
           "Effect": "Your unit has Mobile."
@@ -5140,7 +5140,7 @@
           "Name": "Relics of the Dark Age",
           "Category": "Wrath of the Rock Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to shoot.",
           "Target": "That Adeptus Astartes Infantry/Mounted unit.",
           "Effect": "Your unit’s ranged attacks have +2 S."
@@ -5149,7 +5149,7 @@
           "Name": "Inescapable Justice",
           "Category": "Wrath of the Rock Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "The Fight phase, when a friendly Adeptus Astartes unit is selected to fight.",
           "Target": "That Adeptus Astartes unit.",
           "Effect": "Your unit's melee attacks have [Precision]."
@@ -5158,7 +5158,7 @@
           "Name": "Lion's Will",
           "Category": "Wrath of the Rock Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "any",
           "When": "Command phase.",
           "Target": "One friendly Adeptus Astartes unit that is within range of an objective.",
           "Effect": "Your unit has +1 OC until the end of the turn."
@@ -5167,7 +5167,7 @@
           "Name": "Tactical Mastery",
           "Category": "Wrath of the Rock Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One friendly Deathwing/Ravenwing unit.",
           "Effect": "Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase."
@@ -5176,7 +5176,7 @@
           "Name": "In Sacrifice, Victory",
           "Category": "Wrath of the Rock Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a friendly Deathwing/Ravenwing unit within range of an objective is destroyed.",
           "Target": "That Deathwing/Ravenwing unit. You can target that unit with this stratagem even though it is destroyed.",
           "Effect": "Select one objective:\n- That no enemy units (excluding AIRCRAFT units) are within range of.\n- That your unit was controlling at the end of the previous phase.\nThat objective is secured."
@@ -5253,7 +5253,7 @@
           "Name": "Wings of Shadow",
           "Category": "Darkflight Pursuit Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent's Shooting phase, when an enemy unit targets a friendly Ravenwing Fly/Mounted unit.",
           "Target": "That Ravenwing Fly/Mounted unit.",
           "Effect": "Your unit has Stealth."
@@ -5262,7 +5262,7 @@
           "Name": "Skyborne Surveillance",
           "Category": "Darkflight Pursuit Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly Ravenwing Fly unit has shot.",
           "Target": "That Ravenwing Fly unit.",
           "Effect": "Visible enemy units within 6\" of your unit have +3\" detection range."
@@ -5271,7 +5271,7 @@
           "Name": "We Are Vengeance",
           "Category": "Darkflight Pursuit Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent's Shooting phase, when an enemy unit that targeted a friendly unengaged Ravenwing Fly unit has shot.",
           "Target": "That Ravenwing Fly unit.",
           "Effect": "Your unit can make a normal move of up to D3+3\"."
@@ -5328,7 +5328,7 @@
           "Name": "ARMOUR OF CONTEMPT",
           "Category": "Assault Brethren Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
@@ -5337,7 +5337,7 @@
           "Name": "GENE-WROUGHT MIGHT",
           "Category": "Assault Brethren Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "Your unit’s melee attacks have: [Lance]. Or: If the assault doctrine is active for your unit, [Lance] and +1 AP."
@@ -5346,7 +5346,7 @@
           "Name": "DUTY IN DEATH",
           "Category": "Assault Brethren Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if the assault doctrine is active for your unit: On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
@@ -5437,7 +5437,7 @@
           "Name": "ARMOUR OF CONTEMPT",
           "Category": "Tactical Brethren Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
@@ -5446,7 +5446,7 @@
           "Name": "DOMINATION FIRE",
           "Category": "Tactical Brethren Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ADEPTUS ASTARTES unit has shot.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "Select one enemy unit hit by those attacks. That enemy unit is suppressed until the start of your next turn: While a unit is suppressed, that unit’s attacks have -1 to hit rolls."
@@ -5455,7 +5455,7 @@
           "Name": "MASTERFUL TACTICS",
           "Category": "Tactical Brethren Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
           "Target": "That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
           "Effect": "Your unit can make a normal move of: Up to D6\". Or: If the tactical doctrine is active for your unit, up to 6\"."
@@ -5507,7 +5507,7 @@
           "Name": "ARMOUR OF CONTEMPT",
           "Category": "Devastator Brethren Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
@@ -5516,7 +5516,7 @@
           "Name": "STORM OF FIRE",
           "Category": "Devastator Brethren Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "Your unit’s ranged attacks have: [Ignores Cover]. Or: If the devastator doctrine is active for your unit, [Ignores Cover] and +1 AP."
@@ -5525,7 +5525,7 @@
           "Name": "HAIL OF VENGEANCE",
           "Category": "Devastator Brethren Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, when an enemy unit has shot, if those attacks destroyed a model in a friendly ADEPTUS ASTARTES unit.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit."
@@ -5578,7 +5578,7 @@
           "Name": "TACTICAL DREADNOUGHT FORTITUDE",
           "Category": "Terminator Storm Force Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES TERMINATOR unit.",
           "Target": "That ADEPTUS ASTARTES TERMINATOR unit.",
           "Effect": "Attacks that target your unit have -1 D until that enemy unit has attacked."
@@ -5587,7 +5587,7 @@
           "Name": "MERCILESS VETERANS",
           "Category": "Terminator Storm Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ADEPTUS ASTARTES TERMINATOR unit is selected to shoot.",
           "Target": "That ADEPTUS ASTARTES TERMINATOR unit.",
           "Effect": "Your unit’s ranged attacks have: [Lethal Hits]. [Sustained Hits 1]."
@@ -5596,7 +5596,7 @@
           "Name": "GUNSHIP EXTRACTION",
           "Category": "Terminator Storm Force Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "One friendly unengaged ADEPTUS ASTARTES TERMINATOR unit.",
           "Effect": "Place your unit in strategic reserves."
@@ -5650,7 +5650,7 @@
           "Name": "RELENTLESS ASSAULT",
           "Category": "Tacticus Attack Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase, when a friendly TACTICUS unit is selected to attack.",
           "Target": "That TACTICUS unit.",
           "Effect": "Your unit’s attacks have: [Sustained Hits 1: non-Monster/Vehicle]. Or: [Lethal Hits: Monster/Vehicle]."
@@ -5659,7 +5659,7 @@
           "Name": "TRANSHUMAN SWIFTNESS",
           "Category": "Tacticus Attack Force Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when an enemy unit has fought.",
           "Target": "One friendly TACTICUS unit that is within range of an objective and is eligible to fight.",
           "Effect": "Your unit has Fights First and must be the next unit you select to fight."
@@ -5668,7 +5668,7 @@
           "Name": "TACTICAL FOCUS",
           "Category": "Tacticus Attack Force Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly TACTICUS unit is selected to make a consolidation move.",
           "Target": "That TACTICUS unit.",
           "Effect": "When making that consolidation move, your unit can move up to D3+3\"."
@@ -5722,7 +5722,7 @@
           "Name": "FOR THE EMPEROR!",
           "Category": "Tacticus Firestorm Force Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "any",
           "When": "Command phase.",
           "Target": "One friendly TACTICUS unit that is within range of an objective.",
           "Effect": "Your unit has +1 OC until the end of the turn."
@@ -5731,7 +5731,7 @@
           "Name": "RELENTLESS ASSAULT",
           "Category": "Tacticus Firestorm Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase, when a friendly TACTICUS unit is selected to attack.",
           "Target": "That TACTICUS unit.",
           "Effect": "Your unit’s attacks have: [Sustained Hits 1: non-Monster/Vehicle]. Or: [Lethal Hits: Monster/Vehicle]."
@@ -5740,7 +5740,7 @@
           "Name": "POINT-BLANK BRUTALITY",
           "Category": "Tacticus Firestorm Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly engaged TACTICUS unit is selected to shoot.",
           "Target": "That TACTICUS unit.",
           "Effect": "Your unit’s ranged attacks (excluding [Blast] attacks) have: [Close-Quarters]. [Ignores Cover]."
@@ -5794,7 +5794,7 @@
           "Name": "STRIKE FROM THE SHADOWS",
           "Category": "Phobos Shadow Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase, when a friendly hidden PHOBOS unit is selected to attack.",
           "Target": "That PHOBOS unit.",
           "Effect": "Your unit’s attacks have: +1 S. [Lethal Hits]."
@@ -5803,7 +5803,7 @@
           "Name": "MORTIS SNARES",
           "Category": "Phobos Shadow Force Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "End of your Movement phase.",
           "Target": "One friendly unengaged PHOBOS/SCOUT SQUAD unit.",
           "Effect": "If your unit is controlling an objective, that objective is snared. While an objective is snared, when an enemy unit ends a move within range of that objective, roll one D6: On a 2+, that enemy unit suffers D6 mortal wounds. That objective is no longer snared."
@@ -5812,7 +5812,7 @@
           "Name": "TACTICAL WITHDRAWAL",
           "Category": "Phobos Shadow Force Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "One friendly unengaged PHOBOS/SCOUT SQUAD unit.",
           "Effect": "Place your unit in strategic reserves."
@@ -5866,7 +5866,7 @@
           "Name": "STRIKE FROM THE SHADOWS",
           "Category": "Phobos Shock Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase, when a friendly hidden PHOBOS unit is selected to attack.",
           "Target": "That PHOBOS unit.",
           "Effect": "Your unit’s attacks have: +1 S. [Lethal Hits]."
@@ -5875,7 +5875,7 @@
           "Name": "TRANSHUMAN REACTIONS",
           "Category": "Phobos Shock Force Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged PHOBOS unit.",
           "Target": "That PHOBOS unit.",
           "Effect": "Your unit can make a normal move of: Up to D6\". Or: If the tactical doctrine is active for your unit, up to 6\"."
@@ -5884,7 +5884,7 @@
           "Name": "UMBRAL EVASION",
           "Category": "Phobos Shock Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly PHOBOS unit.",
           "Target": "That PHOBOS unit.",
           "Effect": "Ranged attacks that target your unit have -1 to hit rolls."
@@ -5938,7 +5938,7 @@
           "Name": "ANNIHILATING FORCE",
           "Category": "Gravis Linebreaker Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase, when a friendly GRAVIS unit is selected to attack.",
           "Target": "That GRAVIS unit.",
           "Effect": "Your unit’s attacks have [Lethal Hits]."
@@ -5947,7 +5947,7 @@
           "Name": "PURGATION PUSH",
           "Category": "Gravis Linebreaker Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly GRAVIS unit has shot.",
           "Target": "That GRAVIS unit.",
           "Effect": "If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective. Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn."
@@ -5956,7 +5956,7 @@
           "Name": "ARMOURED IMPACT",
           "Category": "Gravis Linebreaker Force Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase, when a friendly GRAVIS unit ends a charge move.",
           "Target": "That GRAVIS unit.",
           "Effect": "When your unit ends a charge move, you can select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit engaged with that enemy unit: For each 3+, that enemy unit suffers 1 mortal wound."
@@ -6010,7 +6010,7 @@
           "Name": "ANNIHILATING FORCE",
           "Category": "Gravis Siege Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase, when a friendly GRAVIS unit is selected to attack.",
           "Target": "That GRAVIS unit.",
           "Effect": "Your unit’s attacks have [Lethal Hits]."
@@ -6019,7 +6019,7 @@
           "Name": "STAND UNYIELDING",
           "Category": "Gravis Siege Force Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "End of your Movement phase.",
           "Target": "One friendly GRAVIS unit.",
           "Effect": "Select one objective your unit is controlling. That objective is secured."
@@ -6028,7 +6028,7 @@
           "Name": "SUPPRESSION VOLLEYS",
           "Category": "Gravis Siege Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly GRAVIS unit has shot.",
           "Target": "That GRAVIS unit.",
           "Effect": "Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll."
@@ -6079,7 +6079,7 @@
           "Name": "ADAMANTINE TERROR",
           "Category": "Ironclad Champions Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Start of the Fight phase.",
           "Target": "One friendly DREADNOUGHT unit.",
           "Effect": "Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll."
@@ -6088,7 +6088,7 @@
           "Name": "MERCY IS WEAKNESS",
           "Category": "Ironclad Champions Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase, when a friendly DREADNOUGHT unit is selected to attack.",
           "Target": "That DREADNOUGHT unit.",
           "Effect": "Your unit’s attacks have: [lethal hits]. Or: [Sustained Hits 1]."
@@ -6097,7 +6097,7 @@
           "Name": "UPSTOPPABLE ADVANCE",
           "Category": "Ironclad Champions Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Movement/Charge phase, when a friendly DREADNOUGHT unit is selected to move or declares a charge.",
           "Target": "That DREADNOUGHT unit.",
           "Effect": "Your unit has MOBILE."
@@ -6148,7 +6148,7 @@
           "Name": "AGGRESSIVE DISEMBARKATION",
           "Category": "Gauntlet Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a friendly ADEPTUS ASTARTES unit embarked within a TRANSPORT is selected to move.",
           "Target": "That ADEPTUS ASTARTES unit.",
           "Effect": "While making that move, each model in your unit can be set up within the set-up distance of that TRANSPORT. This allows you to set up your unit within the set-up distance of your TRANSPORT, instead of wholly within that distance."
@@ -6157,7 +6157,7 @@
           "Name": "DUTY IS NEVER DONE",
           "Category": "Gauntlet Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "End of the Fight phase.",
           "Target": "One friendly unengaged ADEPTUS ASTARTES INFANTRY unit that was eligible to fight this phase, is wholly within 6\" of a friendly TRANSPORT unit, and is eligible to embark within that TRANSPORT unit.",
           "Effect": "Your unit embarks within that TRANSPORT unit."
@@ -6166,7 +6166,7 @@
           "Name": "STORM AND SECURE",
           "Category": "Gauntlet Task Force Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "End of your Movement phase.",
           "Target": "One friendly ADEPTUS ASTARTES TRANSPORT unit that has an ADEPTUS ASTARTES BATTLELINE unit embarked within it.",
           "Effect": "Select one objective your unit is controlling. That objective is secured."
@@ -6217,7 +6217,7 @@
           "Name": "KRAKEN ROUNDS",
           "Category": "Deathwatch Support Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
           "Target": "That KILL TEAM unit.",
           "Effect": "Your unit’s ranged attacks have: Have +6\" R. Have +1 S."
@@ -6226,7 +6226,7 @@
           "Name": "DRAGONFIRE ROUNDS",
           "Category": "Deathwatch Support Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
           "Target": "That KILL TEAM unit.",
           "Effect": "Your unit’s ranged attacks: Can re-roll wound rolls of 1. Have [IGNORES COVER]."
@@ -6235,7 +6235,7 @@
           "Name": "HELLFIRE ROUNDS",
           "Category": "Deathwatch Support Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
           "Target": "That KILL TEAM unit.",
           "Effect": "Your unit’s ranged attacks (excluding [DEVASTATING WOUNDS] attacks) have [ANTI-non-VEHICLE 4+]."
@@ -6244,7 +6244,7 @@
           "Name": "BLACKSTAR EXTRACTION",
           "Category": "Deathwatch Support Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "One friendly unengaged KILL TEAM unit.",
           "Effect": "Place your unit in strategic reserves."

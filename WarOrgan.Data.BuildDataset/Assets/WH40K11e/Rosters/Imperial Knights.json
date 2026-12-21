@@ -8515,7 +8515,7 @@
           "Name": "RUN THEM THROUGH!",
           "Category": "Valourstrike Lance – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, melee weapons equipped by your models have the [LANCE] ability."
@@ -8524,7 +8524,7 @@
           "Name": "THUNDERSTOMP",
           "Category": "Valourstrike Lance – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One IMPERIAL KNIGHTS model from your army that has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, the Attacks characteristic of any armoured Feet melee weapons equipped by your model is 8, the Attacks characteristic of any titanic Feet melee weapons equipped by your model is 12, and improve the Armour Penetration characteristic of those weapons by 1."
@@ -8533,7 +8533,7 @@
           "Name": "FULL TILT",
           "Category": "Valourstrike Lance – Battle Tactic Stratagem",
           "CPCost": 2,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that has not been selected to move this phase.",
           "Effect": "Until the end of the phase, add 2\" to the Move characteristic of your models and add 2 to Advance rolls made for those model’s units."
@@ -8542,7 +8542,7 @@
           "Name": "VOW OF RETRIBUTION",
           "Category": "Valourstrike Lance – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, ranged weapons equipped by your models have the [LETHAL HITS] ability."
@@ -8551,7 +8551,7 @@
           "Name": "TACTICAL FOIL",
           "Category": "Valourstrike Lance – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
           "Target": "One IMPERIAL KNIGHTS model from your army that is within 8\" of that unit.",
           "Effect": "Your model can make a Normal move of up to D6\"."
@@ -8560,7 +8560,7 @@
           "Name": "ROTATE ION SHIELDS",
           "Category": "Valourstrike Lance – Wargear Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save."
@@ -8629,7 +8629,7 @@
           "Name": "OMNISSIAH’S GRACE",
           "Category": "Questor Forgepact Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a friendly IMPERIAL KNIGHTS unit suffers a mortal wound.",
           "Target": "That IMPERIAL KNIGHTS unit.",
           "Effect": "Your unit has Feel No Pain 5+ against mortal wounds."
@@ -8638,7 +8638,7 @@
           "Name": "VENGEANCE OF THE MACHINE CULT",
           "Category": "Questor Forgepact Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a friendly IMPERIAL KNIGHTS TITANIC unit is destroyed by an enemy unit.",
           "Target": "One friendly ADEPTUS MECHANICUS unit.",
           "Effect": "That enemy unit is marked until the end of the battle: While a unit is marked, friendly ADEPTUS MECHANICUS units’ attacks that target that unit can re-roll wound rolls."
@@ -8647,7 +8647,7 @@
           "Name": "IN THE SHADOW OF GIANTS",
           "Category": "Questor Forgepact Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ADEPTUS MECHANICUS unit is selected to make an advance/fall-back move.",
           "Target": "That ADEPTUS MECHANICUS unit.",
           "Effect": "That move does not prevent your unit from being eligible to start an action."
@@ -8696,7 +8696,7 @@
           "Name": "DRIVE THEM OUT!",
           "Category": "Gate Warden Lance – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit on your defensive line, an unmodified Hit roll of 5+ scores a Critical Hit."
@@ -8705,7 +8705,7 @@
           "Name": "LANCEBREAKER",
           "Category": "Gate Warden Lance – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that was selected as the target of one or more of the attacking unit’s attacks and is on your defensive line.",
           "Effect": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll."
@@ -8714,7 +8714,7 @@
           "Name": "STEADFAST SUPERIORITY",
           "Category": "Gate Warden Lance – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that is within Engagement Range of one or more enemy units, that is on your defensive line and that has not already been selected to fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll."
@@ -8723,7 +8723,7 @@
           "Name": "MARSHAL THE DEFENCE",
           "Category": "Gate Warden Lance – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "Up to two IMPERIAL KNIGHTS units from your army that have not been selected to move this phase.",
           "Effect": "Until the end of the phase, add 3\" to the Move characteristic of models in your units."
@@ -8732,7 +8732,7 @@
           "Name": "TITANIC BOMBARDMENT",
           "Category": "Gate Warden Lance – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One IMPERIAL KNIGHTS TITANIC unit from your army that Remained Stationary this turn, that is on your defensive line and that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [SUSTAINED HITS 2] ability."
@@ -8741,7 +8741,7 @@
           "Name": "FORTRESS OF INTIMIDATION",
           "Category": "Gate Warden Lance – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "opponent",
           "When": "Start of your opponent’s Charge phase.",
           "Target": "One IMPERIAL KNIGHTS TITANIC unit from your army that is on your defensive line.",
           "Effect": "Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, that unit must take a Battle-shock test, subtracting 1 from the result."
@@ -8811,7 +8811,7 @@
           "Name": "COURAGEOUS STAND",
           "Category": "Questoris Companions – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One IMPERIAL KNIGHTS TITANIC unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, models in your unit have the Feel No Pain 6+ ability."
@@ -8820,7 +8820,7 @@
           "Name": "TITANIC DUEL",
           "Category": "Questoris Companions – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One IMPERIAL KNIGHTS TITANIC model from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time your model makes an attack that targets a MONSTER, TITANIC or WALKER unit, add 1 to the Hit roll and add 1 to the Wound roll."
@@ -8829,7 +8829,7 @@
           "Name": "MOMENT OF GLORY",
           "Category": "Questoris Companions – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just before an IMPERIAL KNIGHTS TITANIC unit from your army Consolidates.",
           "Target": "That IMPERIAL KNIGHTS TITANIC unit.",
           "Effect": "Until the end of the phase, each time your unit Consolidates, models in it can move an additional 3\" provided your unit can end that move within Engagement Range of one or more enemy units."
@@ -8838,7 +8838,7 @@
           "Name": "HERO’S TREAD",
           "Category": "Questoris Companions – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "End of your Command phase.",
           "Target": "One IMPERIAL KNIGHTS TITANIC model from your army that is within range of an objective marker you control.",
           "Effect": "Your Level of Control over that objective marker is 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
@@ -8847,7 +8847,7 @@
           "Name": "UNSTOPPABLE WARRIOR",
           "Category": "Questoris Companions – Epic Deed Stratagem",
           "CPCost": 2,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, just after an IMPERIAL KNIGHTS TITANIC unit from your army Falls Back.",
           "Target": "That IMPERIAL KNIGHTS TITANIC unit.",
           "Effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
@@ -8856,7 +8856,7 @@
           "Name": "DRIVEN BY THE PAST",
           "Category": "Questoris Companions – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase.",
           "Target": "One IMPERIAL KNIGHTS TITANIC unit from your army.",
           "Effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced."
@@ -8928,7 +8928,7 @@
           "Name": "VIRTUE OF COURAGE",
           "Category": "Spearhead-At-Arms – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Start of the Fight phase.",
           "Target": "One ARMIGER model from your army, or one IMPERIAL KNIGHTS TITANIC model from your army, and one or more friendly ARMIGER models affected by that model’s Bondsman ability.",
           "Effect": "Select one enemy unit. Until the end of the phase, each time one of your ARMIGER models makes an attack that targets that enemy unit, add 1 to the Hit roll."
@@ -8937,7 +8937,7 @@
           "Name": "EXEMPLAR’S WISDOM",
           "Category": "Spearhead-At-Arms – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, just after an IMPERIAL KNIGHTS TITANIC model from your army has shot.",
           "Target": "That IMPERIAL KNIGHTS TITANIC model, and one or more friendly ARMIGER models affected by that model’s Bondsman ability.",
           "Effect": "Select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time one of your ARMIGER models makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1."
@@ -8946,7 +8946,7 @@
           "Name": "MANTLE OF THE MENTOR",
           "Category": "Spearhead-At-Arms – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Start of your Shooting phase.",
           "Target": "One ARMIGER model from your army, or one IMPERIAL KNIGHTS TITANIC model from your army, and one or more friendly ARMIGER models affected by that model’s Bondsman ability.",
           "Effect": "Until the end of the phase, your ARMIGER models are eligible to shoot in a turn in which they Fell Back."
@@ -8955,7 +8955,7 @@
           "Name": "THIN THEIR RANKS",
           "Category": "Spearhead-At-Arms – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Start of your Shooting phase.",
           "Target": "One ARMIGER model from your army, or one IMPERIAL KNIGHTS TITANIC model from your army, and one or more friendly ARMIGER models affected by that model’s Bondsman ability.",
           "Effect": "Until the end of the phase, ranged weapons equipped by your ARMIGER models have the [RAPID FIRE 1] ability."
@@ -8964,7 +8964,7 @@
           "Name": "LET DUTY BE YOUR SHIELD",
           "Category": "Spearhead-At-Arms – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One ARMIGER unit from your army that was selected as the target of one or more of the attacking units attacks.",
           "Effect": "Until the end of the phase, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
@@ -8973,7 +8973,7 @@
           "Name": "SQUIRES OF THE HUNT",
           "Category": "Spearhead-At-Arms – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "One ARMIGER model from your army, or one IMPERIAL KNIGHTS TITANIC model from your army, and one or more friendly ARMIGER models affected by that model’s Bondsman ability.",
           "Effect": "For each of your ARMIGER models that is within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units, remove that ARMIGER model from the battlefield and place it into Strategic Reserves."
@@ -9043,7 +9043,7 @@
           "Name": "NOBLE SACRIFICE",
           "Category": "Freeblade Company – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that was just destroyed. You can target that unit with this Stratagem even though it was just destroyed.",
           "Effect": "Your unit’s Deadly Demise ability inflicts mortal wounds on a D6 roll of 4+, adding 1 to the result if it is an ARMIGER unit, instead of only a 6."
@@ -9052,7 +9052,7 @@
           "Name": "STRENGTH FROM EXILE",
           "Category": "Freeblade Company – Battle Tactic Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack, if there are no other friendly units within 9\" of your unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1."
@@ -9061,7 +9061,7 @@
           "Name": "FULL TILT",
           "Category": "Freeblade Company – Wargear Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One IMPERIAL KNIGHTS unit from your army.",
           "Effect": "Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit, or 9\" instead if your unit is an ARMIGER or DESTRIER unit."
@@ -9070,7 +9070,7 @@
           "Name": "POINT-BLANK BARRAGE",
           "Category": "Freeblade Company – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, when making ranged attacks with Blast weapons, models in your unit can target enemy units within Engagement Range of your unit (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, until the end of the phase, your unit does not suffer the penalty to its Hit rolls for being within Engagement Range of one or more enemy units, but each time a model in your unit makes an attack with a Blast weapon that targets a unit within Engagement Range of your unit, on an unmodified Hit roll of 1, your unit suffers 1 mortal wound after all of its attacks have been resolved."
@@ -9079,7 +9079,7 @@
           "Name": "SURVIVOR OF STRIFE",
           "Category": "Freeblade Company – Epic Deed Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One IMPERIAL KNIGHTS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll."
@@ -9088,7 +9088,7 @@
           "Name": "FLANKING MANOEUVRES",
           "Category": "Freeblade Company – Strategic Ploy Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "One ARMIGER unit from your army that is within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units.",
           "Effect": "Remove your unit from the battlefield and place it into Strategic Reserves."
@@ -9157,7 +9157,7 @@
           "Name": "GROUND-SHAKING STRIDES",
           "Category": "Dominus Foebreakers Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly IMPERIAL KNIGHTS DOMINUS unit is selected to move.",
           "Target": "That IMPERIAL KNIGHTS DOMINUS unit.",
           "Effect": "Your unit has +2\" M."
@@ -9166,7 +9166,7 @@
           "Name": "FOEBREAKER FIRESTORM",
           "Category": "Dominus Foebreakers Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly engaged IMPERIAL KNIGHTS DOMINUS unit is selected to shoot.",
           "Target": "That IMPERIAL KNIGHTS DOMINUS unit.",
           "Effect": "Your unit’s [BLAST] ranged attacks: Do not have [BLAST]. Have +1 A."
@@ -9175,7 +9175,7 @@
           "Name": "FIRE SHOCKED",
           "Category": "Dominus Foebreakers Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly IMPERIAL KNIGHTS DOMINUS unit has shot.",
           "Target": "That IMPERIAL KNIGHTS DOMINUS unit.",
           "Effect": "Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll."
@@ -9229,7 +9229,7 @@
           "Name": "NEURAL LASH",
           "Category": "Throne-Bonded Outriders Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "any",
           "When": "Command phase.",
           "Target": "One friendly IMPERIAL KNIGHTS TITANIC unit.",
           "Effect": "Select one friendly battle-shocked ARMIGER unit within 12\" of your unit. That ARMIGER unit is no longer battle-shocked."
@@ -9238,7 +9238,7 @@
           "Name": "HELM CONDITIONING",
           "Category": "Throne-Bonded Outriders Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase, when a friendly IMPERIAL KNIGHTS unit uses a Bondsman ability.",
           "Target": "That IMPERIAL KNIGHTS unit.",
           "Effect": "When selecting an ARMIGER model for that Bondsman ability, you can select one within 18\" of your unit (excluding models already affected by a Bondsman ability)."
@@ -9247,7 +9247,7 @@
           "Name": "HONOURED TO SERVE",
           "Category": "Throne-Bonded Outriders Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ARMIGER unit has shot.",
           "Target": "That ARMIGER unit.",
           "Effect": "Those attacks do not prevent your unit from being eligible to start an action."

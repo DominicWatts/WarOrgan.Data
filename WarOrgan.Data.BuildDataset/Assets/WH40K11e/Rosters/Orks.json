@@ -16657,7 +16657,7 @@
           "Name": "Breakin’ Heads",
           "Category": "War Horde Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a friendly attached ORKS INFANTRY unit becomes battle-shocked.",
           "Target": "That ORKS INFANTRY unit. You can target that unit with this stratagem even though it is battle-shocked.",
           "Effect": "Roll one D3:\n- Your unit suffers a number of mortal wounds equal to the result.\n- Your unit is no longer battle-shocked."
@@ -16666,7 +16666,7 @@
           "Name": "Hit ’Em Harder",
           "Category": "War Horde Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly ORKS unit is selected to fight.",
           "Target": "That ORKS unit.",
           "Effect": "Your unit’s melee attacks have [LETHAL HITS]."
@@ -16675,7 +16675,7 @@
           "Name": "Fungus-fuel Injection",
           "Category": "War Horde Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ORKS MOUNTED/VEHICLE unit is selected to move.",
           "Target": "That ORKS MOUNTED/VEHICLE unit.",
           "Effect": "Your unit has +2\" M."
@@ -16684,7 +16684,7 @@
           "Name": "Close-range Dakka",
           "Category": "War Horde Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ORKS unit is selected to shoot.",
           "Target": "That ORKS unit.",
           "Effect": "Your unit’s ranged attacks have:\n- [RAPID FIRE 1].\n- Or: If that attack already has [RAPID FIRE], +1 to the value of that [RAPID FIRE] (e.g. [RAPID FIRE 1] becomes [RAPID FIRE 2])."
@@ -16693,7 +16693,7 @@
           "Name": "Orks Is Never Beaten",
           "Category": "War Horde Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when an enemy unit targets a friendly ORKS unit (excluding TITANIC units).",
           "Target": "That ORKS unit.",
           "Effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is riled up:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
@@ -16702,7 +16702,7 @@
           "Name": "Mow ’Em Down",
           "Category": "War Horde Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly ORKS VEHICLE unit (excluding WALKER units) that made a charge move this turn is selected to fight.",
           "Target": "That ORKS VEHICLE unit.",
           "Effect": "Your unit’s melee attacks have:\n- [CLEAVE 1].\n- Or: If that attack already has [CLEAVE], +1 to the value of that [CLEAVE] (e.g. [CLEAVE 1] becomes [CLEAVE 2])."
@@ -16771,7 +16771,7 @@
           "Name": "Instinctive Hunters",
           "Category": "Da Big Hunt Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "One friendly unengaged BEAST SNAGGA unit within 6\" of a battlefield edge.",
           "Effect": "Place your unit in strategic reserves."
@@ -16780,7 +16780,7 @@
           "Name": "Where D’ya Fink You’re Going?",
           "Category": "Da Big Hunt Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit is selected to make a fall-back move, if that enemy unit is engaged with a friendly BEAST SNAGGA unit.",
           "Target": "That BEAST SNAGGA unit.",
           "Effect": "When an enemy unit engaged with your unit is selected to make a fall-back move, that enemy unit must use the desperate escape mode. If that enemy unit is a MONSTER/VEHICLE unit, that enemy unit makes three additional hazard rolls for each BEAST SNAGGA unit it is engaged with, with -1 from those hazard rolls if that enemy unit is battle-shocked."
@@ -16789,7 +16789,7 @@
           "Name": "Goaded Into Action",
           "Category": "Da Big Hunt Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, when an enemy unit has shot.",
           "Target": "One friendly unengaged BEAST SNAGGA unit that lost a wound as a result of those attacks.",
           "Effect": "Your unit can make a surge move of up to D6\". If your unit is riled up, it can re-roll that D6."
@@ -16840,7 +16840,7 @@
           "Name": "Stomping Juggernaut",
           "Category": "Dread Mob Stratagem",
           "CPCost": 1,
-          "Phase": "Movement or Charge",
+          "Phase": "friendly",
           "When": "Your Movement/Charge phase, when a friendly ORKS WALKER unit is selected to move or declares a charge.",
           "Target": "That ORKS WALKER unit.",
           "Effect": "Your unit has MOBILE."
@@ -16849,7 +16849,7 @@
           "Name": "Dread Power",
           "Category": "Dread Mob Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One friendly ORKS WALKER unit.",
           "Effect": "Your unit is riled up until the start of your next turn."
@@ -16858,7 +16858,7 @@
           "Name": "Crazed Rampage",
           "Category": "Dread Mob Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when an enemy unit targets a friendly ORKS WALKER unit (excluding TITANIC units).",
           "Target": "That ORKS WALKER unit.",
           "Effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has DEFF DREAD:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
@@ -16910,7 +16910,7 @@
           "Name": "’Ere We Go",
           "Category": "Green Tide Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly BEAST SNAGGA BOYZ/BOYZ unit is selected to move.",
           "Target": "That BEAST SNAGGA BOYZ/BOYZ unit.",
           "Effect": "Your unit has +2 to advance rolls."
@@ -16919,7 +16919,7 @@
           "Name": "Unbridled Carnage",
           "Category": "Green Tide Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly BOYZ unit that made a charge move this turn is selected to fight.",
           "Target": "That BOYZ unit.",
           "Effect": "Your unit’s melee attacks have +1 A."
@@ -16928,7 +16928,7 @@
           "Name": "Mob Mentality",
           "Category": "Green Tide Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Start of the Battle-shock step of your Command phase.",
           "Target": "One friendly ORKS INFANTRY unit of 13+ models.",
           "Effect": "Select one visible friendly ORKS unit within 12\" of your unit. That unit’s battle-shock rolls are automatically successful."
@@ -16979,7 +16979,7 @@
           "Name": "Armed To Da Teef",
           "Category": "Bully Boyz Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase, when a friendly MEGANOBZ/NOBZ unit is selected to attack.",
           "Target": "That MEGANOBZ/NOBZ unit.",
           "Effect": "Your unit’s attacks can:\n- Re-roll hit rolls of 1.\n- If your unit is riled up, re-roll hit rolls."
@@ -16988,7 +16988,7 @@
           "Name": "Hulking Brutes",
           "Category": "Bully Boyz Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly MEGANOBZ/NOBZ unit.",
           "Target": "That MEGANOBZ/NOBZ unit.",
           "Effect": "Ranged attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.",
@@ -17004,7 +17004,7 @@
           "Name": "Too Arrogant to Die",
           "Category": "Bully Boyz Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when an enemy unit targets a friendly MEGANOBZ/NOBZ unit.",
           "Target": "That MEGANOBZ/NOBZ unit.",
           "Effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is riled up:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
@@ -17055,7 +17055,7 @@
           "Name": "Delicious Eating Squigs",
           "Category": "Kult of Speed Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One friendly RUKKATRUKK SQUIGBUGGIES unit.",
           "Effect": "Select any number of friendly ORKS INFANTRY units within 3\" of your unit. Each selected unit heals 3 wounds."
@@ -17064,7 +17064,7 @@
           "Name": "Dakkastorm",
           "Category": "Kult of Speed Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly SPEED FREEKS unit is selected to shoot.",
           "Target": "That SPEED FREEKS unit.",
           "Effect": "Your unit’s ranged attacks have [SUSTAINED HITS 1]."
@@ -17073,7 +17073,7 @@
           "Name": "Speediest Freeks",
           "Category": "Kult of Speed Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly SPEED FREEKS unit.",
           "Target": "That SPEED FREEKS unit.",
           "Effect": "Ranged attacks that target your unit fail on an unmodified hit roll of 1-3."
@@ -17124,7 +17124,7 @@
           "Name": "While Their Backs are Turned",
           "Category": "Taktikal Brigade Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "End of your opponent’s Movement phase.",
           "Target": "One friendly unengaged BOYZ/KOMMANDOS/STORMBOYZ unit that was engaged at the start of the phase.",
           "Effect": "Your unit can make a normal move of up to 6\"."
@@ -17133,7 +17133,7 @@
           "Name": "Mind Mostly on the Mission",
           "Category": "Taktikal Brigade Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly BOYZ/KOMMANDOS/STORMBOYZ unit is selected to make an advance/fall-back move.",
           "Target": "That BOYZ/KOMMANDOS/STORMBOYZ unit.",
           "Effect": "That move does not prevent your unit from being eligible to start an action."
@@ -17142,7 +17142,7 @@
           "Name": "Dubious Restraint",
           "Category": "Taktikal Brigade Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Start/end of your Movement phase.",
           "Target": "One friendly BOYZ/KOMMANDOS/STORMBOYZ unit.",
           "Effect": "Select one objective your unit is controlling. That objective is secured."
@@ -17197,7 +17197,7 @@
           "Name": "Readied Brawlers",
           "Category": "Blitz Brigade Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly WAGON unit ends a normal move.",
           "Target": "That WAGON unit.",
           "Effect": "Units embarked within your unit can make an assault disembark move (pg 121)."
@@ -17206,7 +17206,7 @@
           "Name": "Impending Krunch",
           "Category": "Blitz Brigade Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase, when a friendly WAGON unit ends a charge move.",
           "Target": "That WAGON unit.",
           "Effect": "Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll."
@@ -17215,7 +17215,7 @@
           "Name": "Keep It Runnin’",
           "Category": "Blitz Brigade Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "End of the Fight phase.",
           "Target": "One friendly unengaged ORKS INFANTRY unit that was eligible to fight this phase and is wholly within 6\" of a friendly TRANSPORT unit that INFANTRY unit is able to embark within.",
           "Effect": "Your INFANTRY unit embarks within that TRANSPORT unit."
@@ -17266,7 +17266,7 @@
           "Name": "Scarper!",
           "Category": "Runt Swarm Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged GRETCHIN unit.",
           "Target": "That GRETCHIN unit.",
           "Effect": "Your unit can make a normal move of:\n- Up to D6\".\n- Or: Up to 6\" instead if your unit is an attached unit."
@@ -17275,7 +17275,7 @@
           "Name": "Infested War Zone",
           "Category": "Runt Swarm Stratagem",
           "CPCost": 2,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when an enemy unit has attacked.",
           "Target": "One friendly GRETCHIN unit that was just destroyed. You can target that unit with this stratagem even though that unit was just destroyed.",
           "Effect": "Add a new GRETCHIN unit to your army identical to your destroyed unit, in strategic reserves, at its starting strength, with its full wounds remaining.",
@@ -17285,7 +17285,7 @@
           "Name": "Grot Shields",
           "Category": "Runt Swarm Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly ORKS INFANTRY unit (excluding GRETCHIN units).",
           "Target": "One friendly GRETCHIN unit within 3\" of that ORKS INFANTRY unit.",
           "Effect": "When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ORKS INFANTRY unit, your opponent does the following:\n- Select one hit.\n- End the attack sequence for that hit.\n- Your GRETCHIN unit suffers one mortal wound.\nYour opponent repeats these steps until there are no hits to resolve, or until your GRETCHIN unit is destroyed (whichever happens first). When your GRETCHIN unit is destroyed, the attack sequence continues for any remaining hits."
@@ -17336,7 +17336,7 @@
           "Name": "Kustom Dakka",
           "Category": "Shoota Boyz Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ORKS INFANTRY unit is selected to shoot.",
           "Target": "That ORKS INFANTRY unit.",
           "Effect": "Your unit’s ranged attacks that target a unit (excluding MONSTER/VEHICLE units) have +1 to wound rolls."
@@ -17345,7 +17345,7 @@
           "Name": "Glowin’ Dakka",
           "Category": "Shoota Boyz Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ORKS INFANTRY unit is selected to shoot.",
           "Target": "That ORKS INFANTRY unit.",
           "Effect": "Your unit’s ranged attacks that target a unit within 9\" have +1 AP."
@@ -17354,7 +17354,7 @@
           "Name": "Never Enough Dakka",
           "Category": "Shoota Boyz Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ORKS INFANTRY unit is selected to shoot.",
           "Target": "That ORKS INFANTRY unit.",
           "Effect": "Your unit’s ranged attacks have [SUSTAINED HITS 1]."
@@ -17409,7 +17409,7 @@
           "Name": "Drive-By Bustin’",
           "Category": "Wreckas Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ORKS TRANSPORT unit is selected to shoot.",
           "Target": "That ORKS TRANSPORT unit.",
           "Effect": "Your unit’s ranged attacks with weapons selected for the Firing Deck ability have +1 to hit rolls."
@@ -17418,7 +17418,7 @@
           "Name": "Grab It",
           "Category": "Wreckas Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly unengaged BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit has shot.",
           "Target": "That BREAKA BOYZ/FLASH GITZ/TANKBUSTAS unit.",
           "Effect": "- Your unit can make a normal move of up to 6\", and must end that move within range of an objective.\n- Your unit is not eligible to declare a charge or embark within a TRANSPORT until the end of the turn."
@@ -17427,7 +17427,7 @@
           "Name": "Gun-crazy Show-offs",
           "Category": "Wreckas Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, when an enemy unit has shot.",
           "Target": "One friendly FLASH GITZ/TANKBUSTAS unit hit by those attacks.",
           "Effect": "Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit."
@@ -17481,7 +17481,7 @@
           "Name": "Vindictive Artillerists",
           "Category": "Madcap Meks Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly MEK GUNZ unit is selected to shoot.",
           "Target": "That MEK GUNZ unit.",
           "Effect": "Your unit’s ranged attacks have:\n- [LETHAL HITS].\n- Or: [SUSTAINED HITS 1].\n- Or: [HAZARDOUS], [LETHAL HITS], [SUSTAINED HITS 1]."
@@ -17545,7 +17545,7 @@
           "Name": "Long, Uncontrolled Bursts",
           "Category": "Flyboyz Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ORKS AIRCRAFT/DEFFKOPTAS unit is selected to shoot.",
           "Target": "That ORKS AIRCRAFT/DEFFKOPTAS unit.",
           "Effect": "When your unit’s ranged attacks target a FLY unit, those attacks can re-roll hit rolls."
@@ -17554,7 +17554,7 @@
           "Name": "Flyin’ Headbutt",
           "Category": "Flyboyz Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a friendly ORKS AIRCRAFT unit is destroyed, before rolling for any Deadly Demise.",
           "Target": "That ORKS unit.",
           "Effect": "Your unit does not have the Deadly Demise ability. Select one enemy unit within 12\" of your unit and roll eight D6:\n- For each 4+, that enemy unit suffers 1 mortal wound.\nThen remove your unit from the battlefield."
@@ -17563,7 +17563,7 @@
           "Name": "Whirligig Evasion",
           "Category": "Flyboyz Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit ends a move.",
           "Target": "One friendly unengaged DEFFKOPTAS unit within 8\" of that enemy unit.",
           "Effect": "Your unit can make a normal move of:\n- Up to D6\".\n- Or: If your unit is riled up, up to 6\"."
