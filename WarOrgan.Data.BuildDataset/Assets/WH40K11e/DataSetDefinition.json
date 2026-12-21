@@ -1153,6 +1153,9 @@
       "Allies": [
         {
           "FactionKeyword": "Asuryani",
+          "AdditionalFactionKeywords": [
+            "Harlequins"
+          ],
           "ArmyPercentageRestriction": 0.5,
           "AllowedDetachments": [
             "Reaper's Wager"
@@ -1170,6 +1173,9 @@
         },
         {
           "FactionKeyword": "Asuryani",
+          "AdditionalFactionKeywords": [
+            "Harlequins"
+          ],
           "ArmyPercentageRestriction": 0.25,
           "AllowedDetachments": [
             "Realspace Raiders",
