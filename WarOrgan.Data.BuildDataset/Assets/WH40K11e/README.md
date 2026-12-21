@@ -2,7 +2,8 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.6.16.0
+## Coverage in 1.6.17.0
+- 1.6.17 Drukhari: Harlequins and Anhrathe allies now appear in every allowed detachment, including Reaper's Wager. The app shows one 25% limit; Reaper's Wager allows 50% of Harlequins, and Anhrathe are not allowed in Reaper's Wager (#319).
 - 1.6.16 Drukhari armies can now take Harlequins as allies: up to 50% in Reaper's Wager and 25% in the other detachments, alongside Anhrathe (#319).
 
 - 1.6.15 Ignores Cover now shows the Stealth exception (#516). Updated Yvraine, Wraithknight and Wave Serpent rules (#517), added once-per-battle limits to three replacement stratagems (#518–#520), and clarified that Urgent Metamorphosis allows both shooting and charging (#525). Restored Ork attachment options (#521) and aligned Space Marine attachments with GW 1008, including Vanguard Veterans, Commander Dante and Marneus Calgar (#522–#524, #526–#530).
