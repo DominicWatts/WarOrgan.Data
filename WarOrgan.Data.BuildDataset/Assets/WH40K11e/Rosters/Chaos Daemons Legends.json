@@ -754,7 +754,7 @@
         },
         {
           "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
+          "Text": "SHADOW LEGION TZEENTCH units only.\n- In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot.\n- Melee attacks that target this unit have -1 to hit rolls."
         }
       ],
       "Infos": [],
@@ -978,7 +978,7 @@
         },
         {
           "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
+          "Text": "SHADOW LEGION TZEENTCH units only.\n- In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot.\n- Melee attacks that target this unit have -1 to hit rolls."
         }
       ],
       "Infos": [],
@@ -2264,7 +2264,7 @@
         },
         {
           "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
+          "Text": "SHADOW LEGION TZEENTCH units only.\n- In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly SHADOW LEGION TZEENTCH units more than 12\" from that enemy unit have Stealth until that unit has shot.\n- Melee attacks that target this unit have -1 to hit rolls."
         }
       ],
       "Infos": [],
