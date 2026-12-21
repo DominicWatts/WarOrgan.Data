@@ -3903,7 +3903,6 @@
           "STERNGUARD VETERAN SQUAD",
           "SWORD BRETHREN SQUAD",
           "VANGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD WITH JUMP PACKS",
           "VICTRIX HONOUR GUARD"
         ],
         "Features": 0
@@ -6042,7 +6041,6 @@
           "BLADEGUARD VETERAN SQUAD",
           "CRUSADER SQUAD",
           "DEATH COMPANY MARINES",
-          "DEATH COMPANY MARINES WITH JUMP PACKS",
           "DEATHWATCH VETERANS",
           "DECIMUS KILL TEAM",
           "FORTIS KILL TEAM",
@@ -6052,8 +6050,7 @@
           "INTERCESSOR SQUAD",
           "STERNGUARD VETERAN SQUAD",
           "SWORD BRETHREN SQUAD",
-          "VANGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD WITH JUMP PACKS"
+          "VANGUARD VETERAN SQUAD"
         ],
         "Features": 0
       },
@@ -16163,8 +16160,7 @@
           "INNER CIRCLE COMPANIONS",
           "INTERCESSOR SQUAD",
           "STERNGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD",
-          "VANGUARD VETERAN SQUAD WITH JUMP PACKS"
+          "VANGUARD VETERAN SQUAD"
         ],
         "Features": 0
       },
