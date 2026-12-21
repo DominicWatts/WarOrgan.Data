@@ -1409,12 +1409,40 @@
                   "bio-electric pulse",
                   "trygon scything talons"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "character trygon"
+                        ]
+                      }
+                    ],
+                    "RequiredDetachment": "Subterranean Assault"
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "character trygon",
+            "DisplayName": "Subterranean Assault CHARACTER",
+            "Cost": 0,
+            "DatasheetAdjustments": [
+              {
+                "Target": "Keywords",
+                "Type": "Add",
+                "Scope": "Model",
+                "Values": [
+                  "Character"
+                ]
+              }
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -11684,6 +11712,32 @@
           "Description": "TRYGON model only. The bearer gains the SYNAPSE keyword. Improve the Strength and Weapon Skill characteristics of melee weapons equipped by the bearer by 1.",
           "Cost": 20,
           "Features": "None",
+          "WeaponStatAdjustments": [
+            {
+              "Value": "1",
+              "Type": "Subtract",
+              "Scope": "Model",
+              "TargetStatId": "WS",
+              "WeaponSetId": "MELEE WEAPONS"
+            },
+            {
+              "Value": "1",
+              "Type": "Add",
+              "Scope": "Model",
+              "TargetStatId": "S",
+              "WeaponSetId": "MELEE WEAPONS"
+            }
+          ],
+          "DatasheetAdjustments": [
+            {
+              "Target": "Keywords",
+              "Type": "Add",
+              "Scope": "Model",
+              "Values": [
+                "Synapse"
+              ]
+            }
+          ],
           "RequiredUnitNames": [],
           "RequiredKeywords": [],
           "RequiredOneOfKeywords": [

@@ -9983,7 +9983,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Stealth Optimisation",
-        "Text": "Friendly SKITARII INFANTRY, SKITARII MOUNTED and IRONSTRIDER BALLISTARII units have Stealth.\n\nStealth\n\nIf every model in a unit has this ability, each time a ranged attack targets that unit, that unit has the benefit of cover against that attack (13.08)."
+        "Text": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly SKITARII INFANTRY/SKITARII MOUNTED/IRONSTRIDER BALLISTARII units more than 12\" from that enemy unit have Stealth until that unit has shot.\n\nStealth\n\nIf every model in a unit has this ability, each time a ranged attack targets that unit, that unit has the benefit of cover against that attack (13.08)."
       },
       "ForceDispositions": [
         "Reconnaissance"

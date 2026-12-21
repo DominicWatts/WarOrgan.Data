@@ -2476,7 +2476,7 @@
         },
         {
           "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
+          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
         },
         {
           "Title": "Baggage Harness (Aura)",
@@ -2972,7 +2972,7 @@
       "UnitAbilities": [
         {
           "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
+          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
         }
       ],
       "Infos": [],
