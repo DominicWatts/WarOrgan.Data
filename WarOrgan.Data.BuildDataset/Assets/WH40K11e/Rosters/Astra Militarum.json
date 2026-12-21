@@ -30326,7 +30326,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Fire Zone Purge",
-        "Text": "- If a friendly MILITARUM TEMPESTUS OFFICER model is your WARLORD, friendly TEMPESTUS SCIONS units have:\n-- BATTLELINE.\n-- +1 OC.\n- When a friendly MILITARUM TEMPESTUS unit is selected to shoot, if that unit was set up this turn, that unit’s ranged attacks have +1 to hit rolls."
+        "Text": "- If a friendly MILITARUM TEMPESTUS OFFICER model is your WARLORD, friendly TEMPESTUS SCIONS units have:\n  - BATTLELINE.\n  - +1 OC.\n- When a friendly MILITARUM TEMPESTUS unit is selected to shoot, if that unit was set up this turn, that unit’s ranged attacks have +1 to hit rolls.\n\nFriendly MILITARUM TEMPESTUS COMMAND SQUAD units have the following ability:\n\nEnemy Position Identified (Once per phase, per army): In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ASTRA MILITARUM units’ ranged attacks that target that enemy unit have [IGNORES COVER]."
       },
       "ForceDispositions": [
         "Priority Assets"
@@ -30773,7 +30773,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Masters of Camouflage",
-        "Text": "Friendly ASTRA MILITARUM units (excluding TITANIC units) have Stealth."
+        "Text": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly ASTRA MILITARUM units (excluding TITANIC units) more than 12\" from that enemy unit have Stealth until that unit has shot."
       },
       "Tags": [
         "RECON"
@@ -31284,7 +31284,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Absolutist Principles",
-        "Text": "Friendly BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS units have ABHUMAN.\n- Friendly COMMISSAR models can:\n-- Issue the Take Aim! Order.\n-- Issue 1 Order to a friendly ABHUMAN unit.\nThis detachment has the ABHUMAN tag and cannot be taken with another ABHUMAN detachment."
+        "Text": "- Friendly BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS units have ABHUMAN.\n- Friendly COMMISSAR models can:\n  - Issue the Take Aim! Order.\n  - Issue 1 Order to a friendly ABHUMAN unit.\n\nThis detachment has the ABHUMAN tag and cannot be taken with another ABHUMAN detachment.\n\nFriendly COMMISSAR/RATLINGS units have the following ability:\n\nEnemy Position Identified (Once per phase, per army): In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ASTRA MILITARUM units’ ranged attacks that target that enemy unit have [IGNORES COVER]."
       },
       "Tags": [
         "ABHUMAN"
@@ -31356,7 +31356,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Designated Targets",
-        "Text": "Friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE units have the Signal Flares ability.\n\nThis detachment has the RECON tag and cannot be taken with another RECON detachment."
+        "Text": "Friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE units have the following abilities:\n\nSignal Flares: In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is designated:\n- While a unit is designated, that unit has +3\" detection range.\n\nEnemy Position Identified (Once per phase, per army): In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ASTRA MILITARUM units’ ranged attacks that target that enemy unit have [IGNORES COVER]."
       },
       "Tags": [
         "RECON"
@@ -31429,7 +31429,7 @@
   "ArmyRules": [
     {
       "Title": "Voice of Command",
-      "Text": "If your Army Faction is ASTRA MILITARUM, OFFICER models with this ability can issue Orders. Each OFFICER's datasheet will specify how many Orders it can issue and which units are eligible to receive those Orders. Each time an OFFICER model issues an Order, select one of the Orders below, then select one eligible friendly unit within 6\" of that OFFICER model to issue it to. OFFICER models can issue Orders in your Command phase and at the end of a phase in which they disembarked from a TRANSPORT or were set up on the battlefield.\n\nUntil the start of your next Command phase, the unit you selected is affected by that Order. Unless otherwise stated, a unit can only be affected by one Order at a time (any Order subsequently issued to that unit replaces the current one). Orders cannot be issued to Battle-shocked units, and if a unit being affected by an Order becomes Battle-shocked, that Order ceases to affect that unit.\n\n\nOnly ASTRA MILITARUM models gain the benefit of an Order issued to their unit.\n\nMOVE! MOVE! MOVE!\nAdd 3\" to the Move characteristic of models in this unit.\n\nFIX BAYONETS!\nImprove the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n\nTAKE AIM!\nImprove the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nImprove the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n\nTAKE COVER!\nImprove the Save characteristic of models in this unit by 1 (this cannot improve a model’s Save to better than 3+).\n\nDUTY AND HONOUR!\nImprove the Leadership and Objective Control characteristics of models in this unit by 1."
+      "Text": "If your Army Faction is ASTRA MILITARUM, OFFICER models with this ability can issue Orders. Each OFFICER datasheet will specify how many Orders it can issue in a battle round and which units are eligible to receive those Orders. Each time an OFFICER model issues an Order, select one of the Orders below, then select one eligible friendly unit within 6\" of that OFFICER model to issue it to.\n\nOFFICER models can issue Orders in your Command phase and at the end of a phase in which they disembarked from a TRANSPORT or were set up on the battlefield.\n\nUntil the start of your next Command phase, the unit you selected is affected by that Order. Unless otherwise stated, a unit can only be affected by one Order at a time (any Order subsequently issued to that unit replaces the current one). Orders cannot be issued to Battle-shocked units.\n\nOnly ASTRA MILITARUM models gain the benefit of an Order issued to their unit.\n\nMOVE! MOVE! MOVE!\nAdd 3\" to the Move characteristic of models in this unit.\n\nFIX BAYONETS!\nImprove the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n\nTAKE AIM!\nImprove the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n\nFIRST RANK, FIRE! SECOND RANK, FIRE!\nImprove the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n\nTAKE COVER!\nImprove the Save characteristic of models in this unit by 1 (this cannot improve a model’s Save to better than 3+).\n\nDUTY AND HONOUR!\nImprove the Leadership and Objective Control characteristics of models in this unit by 1."
     }
   ]
 }
