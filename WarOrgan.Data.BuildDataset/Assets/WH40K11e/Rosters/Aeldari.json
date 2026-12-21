@@ -18381,7 +18381,7 @@
         },
         {
           "Title": "Transport",
-          "Text": "This model has a transport capacity of 12 ASURYANI INFANTRY models. Each WRAITH CONSTRUCT model takes the space of 2 models. It cannot transport JUMP PACK models or YNNARI models (excluding ASURYANI, YVRAINE and THE VISARCH models)."
+          "Text": "This model has a transport capacity of 12 AELDARI INFANTRY models. Each WRAITH CONSTRUCT model takes the space of 2 models. It cannot transport JUMP PACK models or YNNARI models (excluding ASURYANI, YVRAINE and THE VISARCH models)."
         },
         {
           "Title": "Damaged: 1-4 Wounds Remaining",
@@ -19564,8 +19564,8 @@
           "Text": "Each time this model makes a Normal, Advance or Fall Back move, it can move through models (excluding Titanic models) and sections of terrain features that are 4\" or less in height. When doing so:\nIt can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them.\nIt can also move through sections of terrain features that are more than 4\" in height, but if it does, after it has moved, roll one D6: on a 1, this model is battle-shocked."
         },
         {
-          "Title": "Point-blank Devastation",
-          "Text": "Each time this model's Heavy Wraithcannon or Suncannon targets a unit within half range, you can re-roll the dice to determine the number of attacks made."
+          "Title": "Relentless Fusillade",
+          "Text": "When this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to shoot."
         },
         {
           "Title": "Scattershield",
@@ -23745,7 +23745,7 @@
         },
         {
           "Title": "Herald of Ynnead",
-          "Text": "At the start of the Fight phase, select one enemy unit within Engagement Range of this model. Until the end of the phase, each time a friendly AELDARI model makes an attack that targets that unit, you can re‑roll a Wound roll of 1."
+          "Text": "At the start of the Fight phase, select one enemy unit within Engagement Range of this model. Until the end of the phase, each time a friendly AELDARI model makes an attack that targets that unit, that model’s attacks can:\n- Re‑roll hit rolls of 1.\n- Re‑roll wound rolls of 1."
         },
         {
           "Title": "Word of the Phoenix (Psychic)",
