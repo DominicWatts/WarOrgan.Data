@@ -1408,6 +1408,7 @@
           "BOYZ",
           "BREAKA BOYZ",
           "FLASH GITZ",
+          "LOOTAS",
           "MEK GUNZ",
           "NOBZ",
           "TANKBUSTAS"
@@ -2345,6 +2346,7 @@
       "LeaderInfo": {
         "UnitNames": [
           "BOYZ",
+          "LOOTAS",
           "MEK GUNZ",
           "NOBZ",
           "TANKBUSTAS"
@@ -9751,6 +9753,7 @@
         "UnitNames": [
           "BOYZ",
           "FLASH GITZ",
+          "LOOTAS",
           "MEK GUNZ",
           "NOBZ",
           "TANKBUSTAS"
@@ -11809,7 +11812,9 @@
         "UnitNames": [
           "BOYZ",
           "BREAKA BOYZ",
+          "BURNA BOYZ",
           "FLASH GITZ",
+          "LOOTAS",
           "NOBZ",
           "TANKBUSTAS"
         ],
