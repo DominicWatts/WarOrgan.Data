@@ -7128,7 +7128,7 @@
       ],
       "Rule": {
         "Title": "Hypermorphic Fury",
-        "Text": "Add 1 to Charge rolls made for ABERRANTS, BIOPHAGUS and PURESTRAIN GENESTEALERS units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in that unit."
+        "Text": "Add 1 to Charge rolls made for ABERRANTS, BIOPHAGUS and PURESTRAIN GENESTEALERS units from your army. In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, that unit’s melee attacks have [SUSTAINED HITS 1]."
       },
       "Stratagems": [
         {
@@ -7387,11 +7387,11 @@
   "ArmyRules": [
     {
       "Title": "Cult Ambush",
-      "Text": "If your Army Faction is GENESTEALER CULTS, you start the battle with a number of Resurgence points, depending on the battle size:\n\n- Incursion: 6 Resurgence points\n- Strike Force: 10 Resurgence points\n- Onslaught: 14 Resurgence points\n\nEach time a unit from your army is destroyed, if every model (excluding CHARACTER models) in that unit has this ability, you can spend the relevant number of Resurgence points shown below based on that unit's Starting Strength (not including attached CHARACTER models).\n\n- Aberrants: 5 models 4 points; 10 models 8 points\n- Acolyte Hybrids with Autopistols, Acolyte Hybrids with Hand Flamers, Hybrid Metamorphs: 5 models 2 points; 10 models 4 points\n- Atalan Jackals: 5 models 2 points; 10 models 6 points\n- Neophyte Hybrids: 10 models 3 points; 20 models 6 points\n- Purestrain Genestealers: 5 models 2 points; 10 models 6 points\n\nIf you do:\n\n- Add a new unit to your army identical to that destroyed unit (excluding CHARACTER models), in Cult Ambush, at its Starting Strength, with all of its wounds remaining and any [ONE SHOT] weapons those models are equipped with considered as not having been shot.\n- Place one Cult Ambush marker anywhere on the battlefield that is more than 8\" horizontally away from all enemy units (if this is not possible, no marker is placed)."
+      "Text": "If your Army Faction is GENESTEALER CULTS, you start the battle with a number of Resurgence points, depending on the battle size:\n\n- Incursion: 6 Resurgence points\n- Strike Force: 10 Resurgence points\n- Onslaught: 14 Resurgence points\n\nEach time a unit from your army is destroyed, if every model (excluding CHARACTER models) in that unit has this ability, you can spend the relevant number of Resurgence points shown below based on that unit's Starting Strength (not including attached CHARACTER models).\n\n- Aberrants: 5 models 3 points; 10 models 6 points\n- Acolyte Hybrids with Autopistols, Acolyte Hybrids with Hand Flamers, Hybrid Metamorphs: 5 models 2 points; 10 models 3 points\n- Atalan Jackals: 5 models 2 points; 9 models 5 points; 10 models 5 points\n- Neophyte Hybrids: 10 models 2 points; 20 models 5 points\n- Purestrain Genestealers: 5 models 2 points; 10 models 5 points\n\nIf you do:\n\n- Add a new unit to your army identical to that destroyed unit (excluding CHARACTER models), in Cult Ambush, at its Starting Strength, with all of its wounds remaining and any [ONE SHOT] weapons those models are equipped with considered as not having been shot.\n- Place one Cult Ambush marker (see Cult Ambush Markers) anywhere on the battlefield that is more than 9\" horizontally away from all enemy units (if this is not possible, no marker is placed)."
     },
     {
       "Title": "Units in Cult Ambush",
-      "Text": "Cult Ambush is a type of Strategic Reserves. Units in Cult Ambush cannot be targeted with the Rapid Ingress Stratagem, but can be set up on the battlefield using a Cult Ambush marker, or by following the rules for Strategic Reserves in a subsequent turn. Units in Cult Ambush are not automatically destroyed at the end of the third battle round."
+      "Text": "Cult Ambush is a type of Strategic Reserves. Units in Cult Ambush cannot be targeted with the Rapid Ingress Stratagem, but can be set up on the battlefield using a Cult Ambush marker as described in Cult Ambush Markers, or by following the rules for Strategic Reserves in a subsequent turn (including in your first turn). Units in Cult Ambush are not automatically destroyed at the end of the third battle round."
     },
     {
       "Title": "Cult Ambush Markers",

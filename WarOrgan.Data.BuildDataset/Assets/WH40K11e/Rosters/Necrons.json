@@ -11630,7 +11630,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Annihilation Protocol",
-        "Text": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the charge roll as well.\nEach time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack."
+        "Text": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the charge roll as well.\nEach time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.\n\nFriendly NEKROSOR AMMENTAR models have Strategic Commander."
       },
       "ForceDispositions": [
         "Purge the Foe"
@@ -12343,7 +12343,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Cold Fervour",
-        "Text": "- Add 2 to the Strength characteristic of weapons equipped by DESTROYER CULT models from your army.\n- The first time each turn that a DESTROYER CULT unit from your army makes attacks that destroy a unit or cause it to become Below Half‑strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly NECRONS models (excluding DESTROYER CULT, MONSTER and TITANIC models)."
+        "Text": "- Add 2 to the Strength characteristic of weapons equipped by DESTROYER CULT models from your army.\n- The first time each turn that a DESTROYER CULT unit from your army makes attacks that destroy a unit or cause it to become Below Half‑strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly NECRONS models (excluding DESTROYER CULT, MONSTER and TITANIC models).\n\nFriendly NEKROSOR AMMENTAR models have Strategic Commander."
       },
       "ForceDispositions": [
         "Purge the Foe"
@@ -12791,11 +12791,11 @@
   "ArmyRules": [
     {
       "Title": "Reanimation Protocols",
-      "Text": "If your Army Faction is NECRONS, at the end of your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols:\n- When a unit’s Reanimation Protocols activate, that unit heals D3 wounds."
+      "Text": "If your Army Faction is NECRONS, in your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols:\n- When a unit’s Reanimation Protocols activate, that unit heals D3 wounds."
     },
     {
       "Title": "Annihilation Protocol",
-      "Text": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the charge roll as well.\nEach time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack."
+      "Text": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the charge roll as well.\nEach time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.\n\nFriendly NEKROSOR AMMENTAR models have Strategic Commander."
     },
     {
       "Title": "Command Protocols",
@@ -12823,7 +12823,7 @@
     },
     {
       "Title": "Cold Fervour",
-      "Text": "- Add 2 to the Strength characteristic of weapons equipped by DESTROYER CULT models from your army.\n- The first time each turn that a DESTROYER CULT unit from your army makes attacks that destroy a unit or cause it to become Below Half‑strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly NECRONS models (excluding DESTROYER CULT, MONSTER and TITANIC models)."
+      "Text": "- Add 2 to the Strength characteristic of weapons equipped by DESTROYER CULT models from your army.\n- The first time each turn that a DESTROYER CULT unit from your army makes attacks that destroy a unit or cause it to become Below Half‑strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly NECRONS models (excluding DESTROYER CULT, MONSTER and TITANIC models).\n\nFriendly NEKROSOR AMMENTAR models have Strategic Commander."
     },
     {
       "Title": "Cosmic Distortion",
