@@ -1359,8 +1359,16 @@
       "Description": "The bearer can shoot this weapon only in its Shooting phase after Remaining Stationary, and not in a phase in which it used Deathstrike Missile to Designate or Adjust its target. Resolve its attacks separately against every unit within 6\" of the centre of its Deathstrike Target marker."
     },
     {
-      "Regex": "^(?:Lethal Hits|Devastating Wounds|Sustained Hits (?:\\d+|D3|D6)): [A-Za-z' /-]+$",
-      "Description": "Apply the named weapon rule only against targets matching the condition shown."
+      "Regex": "^Lethal Hits: [A-Za-z' /-]+$",
+      "Description": "Each time an attack made with a [LETHAL HITS] weapon results in a critical hit, you can choose for that attack to automatically wound the target.\nIf a weapon ability is followed by one or more keywords, when making attacks with that weapon, that ability only applies if the target unit has one or more of those keywords."
+    },
+    {
+      "Regex": "^Devastating Wounds: [A-Za-z' /-]+$",
+      "Description": "Each time an attack made with a [DEVASTATING WOUNDS] weapon results in a critical wound, the attack sequence for that attack ends and the target unit suffers a number of mortal wounds equal to the D characteristic of that weapon. These are inflicted after resolving any normal damage inflicted by those attacks.\nMortal wounds inflicted by [DEVASTATING WOUNDS] weapons can damage a maximum of one model for each critical wound; any remaining mortal wounds inflicted by that attack are lost.\nIf a weapon ability is followed by one or more keywords, when making attacks with that weapon, that ability only applies if the target unit has one or more of those keywords."
+    },
+    {
+      "Regex": "^Sustained Hits (?:\\d+|D3|D6): [A-Za-z' /-]+$",
+      "Description": "This ability always takes the form [SUSTAINED HITS X]. Each time an attack made with a [SUSTAINED HITS] weapon results in a critical hit, that attack results in a number of additional hits on the target as denoted by X.\nIf a weapon ability is followed by one or more keywords, when making attacks with that weapon, that ability only applies if the target unit has one or more of those keywords."
     },
     {
       "Regex": "^Close-quarters$",
