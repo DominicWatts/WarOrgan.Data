@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-21 : 1.7.1.0 - Weapon keywords (Pistol, Lethal Hits, Blast and so on) and unit core abilities (Deep Strike, Stealth, Lone Operative and so on) now explain the full GW core rule when tapped, instead of "Apply the current ... rule" (#531).
+
 2026-12-21 : 1.7.0.0 - Stratagems are now colour coded by whose turn they are used in (your turn, opponent's turn or either). Every faction and core stratagem takes this from GW's app data, or from its When text where GW's flag disagrees (#514).
 
 2026-12-21 : 1.6.17.0 - Drukhari: Harlequins and Anhrathe allies now appear in every allowed detachment, including Reaper's Wager. The app shows one 25% limit; Reaper's Wager allows 50% of Harlequins, and Anhrathe are not allowed in Reaper's Wager (#319).
