@@ -7485,12 +7485,33 @@
                 "InitialWargear": [
                   "ophydian hyperphase weapons"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "PerXModels": 3,
+                    "Options": [
+                      {
+                        "Items": [
+                          "plasmacyte"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "plasmacyte",
+            "DisplayName": "Plasmacyte",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Plasmacyte"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -9140,12 +9161,33 @@
                 "InitialWargear": [
                   "skorpekh hyperphase weapons"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "PerXModels": 3,
+                    "Options": [
+                      {
+                        "Items": [
+                          "plasmacyte"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "plasmacyte",
+            "DisplayName": "Plasmacyte",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Plasmacyte"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
