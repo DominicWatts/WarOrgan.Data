@@ -673,7 +673,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Shadow Tactics",
-        "Text": "Friendly Adeptus Astartes units have Stealth.\n\n\nFriendly Phobos/Scout Squad units have -3\" detection range.\n\n\nFriendly Aethon Shaan units have the following ability:\n\n\nUnparalleled Tactician: (Once per battle round, per army) When you use the Into Darkness stratagem, that use is -1CP."
+        "Text": "In your opponent's Shooting phase, when an enemy unit is selected to shoot, friendly ADEPTUS ASTARTES units more than 12\" from that enemy unit have Stealth until that unit has shot.\n\nFriendly PHOBOS/SCOUT SQUAD units have -3\" detection range.\n\nFriendly AETHON SHAAN units have the following ability:\n\nUnparalleled Tactician: (Once per battle round, per army) When you use the Into Darkness stratagem, that use is -1CP.\n\nRestrictions: Your army can include RAVEN GUARD units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter."
       },
       "ForceDispositions": [
         "Disruption"
