@@ -27527,7 +27527,7 @@
           "Name": "Eye of the Gods",
           "Category": "Pactbound Zealots Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after a HERETIC ASTARTES CHARACTER unit from your army (excluding DAMNED, DAEMON AND EPIC HERO units) destroys an enemy unit.",
           "Target": "One HERETIC ASTARTES CHARACTER model in that unit.",
           "Effect": "Until the end of the battle, add 1 to the Move, Toughness and Wounds characteristics of that Character model, and add 1 to the Attacks, Strength and Damage characteristics of that CHARACTER models melee weapons."
@@ -27536,7 +27536,7 @@
           "Name": "Eternal Hate",
           "Category": "Pactbound Zealots Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if it is a KHORNE unit: on a 4+, do not remove it from play. That destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
@@ -27545,7 +27545,7 @@
           "Name": "Profane Zeal",
           "Category": "Pactbound Zealots Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One HERETIC ASTARTES CHAOS UNDIVIDED unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Wound roll."
@@ -27554,7 +27554,7 @@
           "Name": "Skinshift",
           "Category": "Pactbound Zealots Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One HERETIC ASTARTES unit from your army.",
           "Effect": "One model in your unit regains up to 3 lost wounds. In addition, if your unit is a TZEENTCH unit below its Starting Strength, one destroyed model (excluding CHARACTER models) is returned to your unit with its full wounds remaining."
@@ -27563,7 +27563,7 @@
           "Name": "Torpefying Refrain",
           "Category": "Pactbound Zealots Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One HERETIC ASTARTES unit from your army.",
           "Effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Fell Back. If your unit is a SLAANESH unit, until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced or Fell Back."
@@ -27572,7 +27572,7 @@
           "Name": "Festering Miasma",
           "Category": "Pactbound Zealots Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, your unit has the Stealth ability. In addition, if your unit is a NURGLE unit, it can only be selected as the target of a ranged attack if the attacking model is within 18\"."
@@ -27649,7 +27649,7 @@
           "Name": "Endless Ire",
           "Category": "Veterans of the Long War Stratagem",
           "CPCost": 2,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, just after your focus of hatred is destroyed.",
           "Target": "One HERETIC ASTARTES CHARACTER unit from your army (excluding Damned units).",
           "Effect": "Select one enemy unit within 12\" of and visible to your unit. Until the start of your next Command phase, that enemy unit is considered to be your focus of hatred."
@@ -27658,7 +27658,7 @@
           "Name": "Contemptuous Disregard",
           "Category": "Veterans of the Long War Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
@@ -27667,7 +27667,7 @@
           "Name": "Bringers of Despair",
           "Category": "Veterans of the Long War Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One HERETIC ASTARTES unit from your army (excluding DAMNED units) that is within Engagement Range of your focus of hatred.",
           "Effect": "Until the end of the phase, your unit has the Fights First ability."
@@ -27676,7 +27676,7 @@
           "Name": "Black Crusade",
           "Category": "Veterans of the Long War Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One HERETIC ASTARTES INFANTRY unit or HERETIC ASTARTES MOUNTED unit from your army (excluding DAMNED units).",
           "Effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced or Fell Back, and bolt pistols, boltguns and combi-bolters equipped by models in your unit have the [DEVASTATING WOUNDS] ability while your unit has not already inflicted 6 wounds this turn using that ability."
@@ -27685,7 +27685,7 @@
           "Name": "Let the Galaxy Burn",
           "Category": "Veterans of the Long War Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One HERETIC ASTARTES unit from your army (excluding TZEENTCH units) that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability, and change the Attacks characteristic of Torrent weapons equipped by models in your unit to 6."
@@ -27694,7 +27694,7 @@
           "Name": "Millennia of Experience",
           "Category": "Veterans of the Long War Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
           "Target": "One HERETIC ASTARTES INFANTRY or HERETIC ASTARTES MOUNTED unit from your army (excluding DAMNED units) that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
           "Effect": "Your unit can make a Normal move of up to 6\"."
@@ -27771,7 +27771,7 @@
           "Name": "Detonator",
           "Category": "Deceptors Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, just after an enemy model with the Deadly Demise ability (excluding TITANIC models) is destroyed.",
           "Target": "One HERETIC ASTARTES CHARACTER unit from your army that was within 18\" of that enemy model when it was destroyed.",
           "Effect": "Your opponent does not roll to determine whether mortal wounds are inflicted by their model’s Deadly Demise ability. Instead, mortal wounds are automatically inflicted (if that ability inflicts a random number of mortal wounds, your opponent rolls to determine that number as normal)."
@@ -27780,7 +27780,7 @@
           "Name": "From All Sides",
           "Category": "Deceptors Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Start of your Charge phase.",
           "Target": "One HERETIC ASTARTES unit from your army.",
           "Effect": "Until the end of the phase, add 1 to Charge rolls made for your unit for each other HERETIC ASTARTES unit from your army that made a Charge move this phase (to a maximum of +3)."
@@ -27789,7 +27789,7 @@
           "Name": "Pick Them Off",
           "Category": "Deceptors Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One HERETIC ASTARTES unit from your army that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is below its Starting Strength, you can re-roll the Hit roll. If the target is Below Half-strength, you can re-roll the Wound roll as well."
@@ -27798,7 +27798,7 @@
           "Name": "Coils of Deception",
           "Category": "Deceptors Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, just after a HERETIC ASTARTES unit from your army Falls Back.",
           "Target": "That HERETIC ASTARTES unit.",
           "Effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back."
@@ -27807,7 +27807,7 @@
           "Name": "Relentless Pursuit",
           "Category": "Deceptors Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
           "Target": "One HERETIC ASTARTES INFANTRY or HERETIC ASTARTES MOUNTED unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
           "Effect": "Your unit can make a Normal move of up to 6\"."
@@ -27816,7 +27816,7 @@
           "Name": "Scrambled Coordinates",
           "Category": "Deceptors Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Start of your opponent’s Movement phase.",
           "Target": "One HERETIC ASTARTES unit from your army.",
           "Effect": "Until the end of the phase, enemy units that are set up on the battlefield from Reserves cannot be set up within 12\" horizontally of your unit."
@@ -27897,7 +27897,7 @@
           "Name": "Unfailingly Obdurate",
           "Category": "Renegade Raiders Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
@@ -27906,7 +27906,7 @@
           "Name": "Scour and Seize",
           "Category": "Renegade Raiders Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One HERETIC ASTARTES unit from your army that has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit within range of an objective marker, that attack has the [PRECISION] ability."
@@ -27915,7 +27915,7 @@
           "Name": "Opportunistic Raiders",
           "Category": "Renegade Raiders Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "End of the Fight phase.",
           "Target": "One HERETIC ASTARTES unit from your army that was eligible to fight this phase.",
           "Effect": "If your unit is not within Engagement Range of one or more enemy units, it can make a Normal move of up to 6\" or up to 12\" if it is a MOUNTED unit. Otherwise, your unit can make a Fall Back move. It cannot embark within a TRANSPORT at the end of this move if it disembarked from a TRANSPORT this turn."
@@ -27924,7 +27924,7 @@
           "Name": "Warpcharged Engines",
           "Category": "Renegade Raiders Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One HERETIC ASTARTES TRANSPORT or HERETIC ASTARTES MOUNTED unit from your army that has not been selected to move this phase.",
           "Effect": "Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit."
@@ -27933,7 +27933,7 @@
           "Name": "Ruinous Raid",
           "Category": "Renegade Raiders Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "friendly",
           "When": "Your Shooting phase or your Fight phase.",
           "Target": "One HERETIC ASTARTES unit from your army that disembarked from a TRANSPORT this turn and has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack, if the target of that attack is within range of an objective marker, you can re-roll the Hit roll and you can re-roll the Wound roll."
@@ -27942,7 +27942,7 @@
           "Name": "Reaver’s Haste",
           "Category": "Renegade Raiders Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase.",
           "Target": "One HERETIC ASTARTES INFANTRY or HERETIC ASTARTES MOUNTED unit from your army.",
           "Effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced. If you select one or more units within range of an objective marker as a target of that charge, add 1 to the Charge roll."
@@ -28011,7 +28011,7 @@
           "Name": "Depthless Cruelty",
           "Category": "Dread Talons Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, improve the Armour Penetration characteristic of that attack by 1."
@@ -28020,7 +28020,7 @@
           "Name": "Bloody Example",
           "Category": "Dread Talons Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after a HERETIC ASTARTES unit from your army destroys a CHARACTER unit.",
           "Target": "That HERETIC ASTARTES unit.",
           "Effect": "Each enemy unit within 12\" of and visible to your unit must take a Battle-shock test."
@@ -28029,7 +28029,7 @@
           "Name": "Pitiless Hunters",
           "Category": "Dread Talons Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle-shocked and/or Below Half-strength, you can re-roll the Hit roll and you can re-roll the Wound roll."
@@ -28038,7 +28038,7 @@
           "Name": "Relentless Terror",
           "Category": "Dread Talons Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, just after a HERETIC ASTARTES INFANTRY unit from your army Falls Back.",
           "Target": "That HERETIC ASTARTES INFANTRY unit.",
           "Effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Fell Back."
@@ -28047,7 +28047,7 @@
           "Name": "Screaming Descent",
           "Category": "Dread Talons Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Reinforcements step of your Movement phase, from the second battle round onwards.",
           "Target": "One HERETIC ASTARTES JUMP PACK unit from your army that is in Reserves.",
           "Effect": "Set your unit up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units, but until the end of the turn, it is not eligible to declare a charge. Then select one enemy INFANTRY or MOUNTED unit within 9\" of and visible to your unit: that unit must take a Battle‐shock test."
@@ -28056,7 +28056,7 @@
           "Name": "Merciless Pursuit",
           "Category": "Dread Talons Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "End of your opponent’s Movement phase.",
           "Target": "One HERETIC ASTARTES INFANTRY unit from your army that is not within Engagement Range of one or more enemy units.",
           "Effect": "Select one enemy unit that Fell Back this turn and is within 6\" of your unit. Your unit can declare a charge as if it were your Charge phase. When doing so, you can only select that enemy unit as the target of that charge (and only if it is an eligible target). Note that even if this charge is successful, your unit does not receive any Charge bonus this turn."
@@ -28132,7 +28132,7 @@
           "Name": "Persistent Assailants",
           "Category": "Fellhammer Siege-host Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One HERETIC ASTARTES unit from your army that was selected as the target of one or more attacks this phase and has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll, and if your unit is Below Half-strength you can re-roll the Wound roll as well."
@@ -28141,7 +28141,7 @@
           "Name": "Brutal Attrition",
           "Category": "Fellhammer Siege-host Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES INFANTRY unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time a melee attack is allocated to your unit, after the attacking unit has finished making its attacks, roll one D6 (to a maximum of six D6 per attacking unit): for each 4+, the attacking unit suffers 1 mortal wound."
@@ -28150,7 +28150,7 @@
           "Name": "Pitiless Cannonade",
           "Category": "Fellhammer Siege-host Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One HERETIC ASTARTES unit from your army that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Below Half-strength, a successful unmodified Hit roll of 5+ scores a Critical Hit."
@@ -28159,7 +28159,7 @@
           "Name": "Point-blank Destruction",
           "Category": "Fellhammer Siege-host Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One HERETIC ASTARTES unit from your army that is within Engagement Range of one or more enemy units and has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, your unit’s ranged weapons (excluding Blast weapons) have the [PISTOL] ability."
@@ -28168,7 +28168,7 @@
           "Name": "Steadfast Determination",
           "Category": "Fellhammer Siege-host Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, models in your unit have the Feel No Pain 5+ ability."
@@ -28177,7 +28177,7 @@
           "Name": "Siegecraft",
           "Category": "Fellhammer Siege-host Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "opponent",
           "When": "Start of your opponent’s Charge phase.",
           "Target": "One HERETIC ASTARTES unit from your army.",
           "Effect": "Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, subtract 1 from the Charge roll (this is not cumulative with any other negative modifiers to that Charge roll)."
@@ -28252,7 +28252,7 @@
           "Name": "Chosen for Glory",
           "Category": "Chaos Cult Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One DAMNED unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Your unit can make a Desperate Pact. If it does, until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll, and if your unit did not fail the resulting Leadership test when making that Desperate Pact, you can re-roll the Wound roll as well."
@@ -28261,7 +28261,7 @@
           "Name": "Selfless Demise",
           "Category": "Chaos Cult Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One DAMNED unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the attacking unit has resolved all of its attacks, each time a model in your unit is destroyed, roll one D6: on a 6, the attacking unit suffers 1 mortal wound after all of its attacks have been resolved."
@@ -28270,7 +28270,7 @@
           "Name": "Infernal Sacrifice",
           "Category": "Chaos Cult Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One DAMNED unit from your army that has not been selected to fight this phase.",
           "Effect": "Your unit can make a Desperate Pact. If it does, your unit suffers D3 mortal wounds (in addition to any suffered for failing the resulting Leadership test), and until the end of the phase, add 1 to the Attacks characteristic of the melee weapons equipped by models in your unit, and if your unit did not fail the resulting Leadership test when making that Desperate Pact, until the end of the phase, improve the Strength characteristic of those weapons by 1 as well."
@@ -28279,7 +28279,7 @@
           "Name": "Crazed Focus",
           "Category": "Chaos Cult Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One DAMNED unit from your army that has not been selected to shoot this phase.",
           "Effect": "Your unit can make a Desperate Pact. If it does, until the end of the phase, each time a model in your unit makes an attack, improve the Armour Penetration characteristic of that attack by 1, and if your unit did not fail the resulting Leadership test when making that Desperate Pact, improve the Strength characteristic of that attack by 1 as well."
@@ -28288,7 +28288,7 @@
           "Name": "Reckless Haste",
           "Category": "Chaos Cult Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase.",
           "Target": "One DAMNED unit from your army.",
           "Effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced."
@@ -28297,7 +28297,7 @@
           "Name": "Mortal Thralls",
           "Category": "Chaos Cult Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES unit from your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly DAMNED unit within 3\" of your unit and visible to both your unit and the attacking unit.",
           "Effect": "Until the end of the phase, while your DAMNED unit is on the battlefield, each time your opponent would make a Wound roll for an attack that targets your HERETIC ASTARTES unit, if your DAMNED unit is visible to the attacking model and is an eligible target for that attack, no roll is made; instead, your DAMNED unit suffers a number of mortal wounds equal to the Damage characteristic of that attack."
@@ -28405,7 +28405,7 @@
           "Name": "Desperate Pledge",
           "Category": "Soulforged Warpack Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One HERETIC ASTARTES DAEMON VEHICLE unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, if your unit invokes its contract, each time it makes an attack, improve the Armour Penetration characteristic of that attack by 1."
@@ -28414,7 +28414,7 @@
           "Name": "Glut of Souls",
           "Category": "Soulforged Warpack Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One HERETIC ASTARTES DAEMON VEHICLE unit from your army (excluding TITANIC units) that has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, if your unit invokes its contract, each time it makes an attack that destroys an enemy model, roll one D6: on a 5+, your unit regains 1 lost wound after all of its attacks have been resolved (to a maximum of 6 wounds)."
@@ -28423,7 +28423,7 @@
           "Name": "Daemonic Possession",
           "Category": "Soulforged Warpack Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One HERETIC ASTARTES VEHICLE unit from your army (excluding DAEMON units).",
           "Effect": "Until the end of the battle, your unit has the DAEMON keyword."
@@ -28432,7 +28432,7 @@
           "Name": "Unstoppable Rampage",
           "Category": "Soulforged Warpack Stratagem",
           "CPCost": 1,
-          "Phase": "Movement or Charge",
+          "Phase": "friendly",
           "When": "Your Movement phase or your Charge phase.",
           "Target": "One HERETIC ASTARTES VEHICLE or VASHTORR THE ARKIFANE unit from your army that has not been selected to move or charge this phase.",
           "Effect": "Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features as if they were not there."
@@ -28441,7 +28441,7 @@
           "Name": "Predatory Pursuit",
           "Category": "Soulforged Warpack Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
           "Target": "One HERETIC ASTARTES VEHICLE or VASHTORR THE ARKIFANE unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
           "Effect": "Your unit can make a Normal move of up to 6\", but must end that move as close as possible to that enemy unit."
@@ -28450,7 +28450,7 @@
           "Name": "Feeding Frenzy",
           "Category": "Soulforged Warpack Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit (excluding MONSTERS and VEHICLES) is selected to Fall Back.",
           "Target": "One HERETIC ASTARTES DAEMON VEHICLE or VASHTORR THE ARKIFANE unit from your army that is within Engagement Range of that enemy unit.",
           "Effect": "Until the end of the phase, each time an enemy unit (excluding MONSTERS and VEHICLES) that is within Engagement Range of your unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests."
@@ -28522,7 +28522,7 @@
           "Name": "Monstrous Visages",
           "Category": "Creations of Bile Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
@@ -28531,7 +28531,7 @@
           "Name": "Masters Are Watching",
           "Category": "Creations of Bile Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, subtracting 1 from the result if it is a DAMNED unit: on a 4+, do not remove it from play. That destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
@@ -28540,7 +28540,7 @@
           "Name": "Specimens For The Spider",
           "Category": "Creations of Bile Stratagem",
           "CPCost": 2,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase.",
           "Target": "One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes a melee attack that targets a CHARACTER unit, you can re‑roll the Wound roll. After your unit has fought, if one or more enemy CHARACTER models were destroyed as a result of those attacks, select one enemy unit within 6\" of your unit. That enemy unit must take a Battle‑shock test. If the enemy WARLORD was destroyed as a result of those attacks, each enemy unit within 6\" of your unit must take a Battle‑shock test instead."
@@ -28549,7 +28549,7 @@
           "Name": "Delayed Mutations",
           "Category": "Creations of Bile Stratagem",
           "CPCost": 2,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One HERETIC ASTARTES INFANTRY unit (excluding DAMNED units) from your army.",
           "Effect": "Your unit suffers D3 mortal wounds. Then select one augmentation (see Experimental Augmentations). Until the start of your next Command phase, models in your unit have the selected augmentation in addition to any other augmentations they have."
@@ -28558,7 +28558,7 @@
           "Name": "Diabolic Regeneration",
           "Category": "Creations of Bile Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One HERETIC ASTARTES INFANTRY unit (excluding DAMNED units) from your army.",
           "Effect": "One destroyed model (excluding CHARACTER models) is returned to your unit. If your unit is a BATTLELINE unit, D3 destroyed models (excluding CHARACTER models) are returned to your unit instead."
@@ -28567,7 +28567,7 @@
           "Name": "Autostimulants",
           "Category": "Creations of Bile Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Start of your Charge phase.",
           "Target": "One HERETIC ASTARTES INFANTRY unit from your army.",
           "Effect": "Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced."
@@ -28648,7 +28648,7 @@
           "Name": "Fleshy Curse",
           "Category": "Cabal of Chaos Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Start of your Shooting phase.",
           "Target": "One friendly <k>Heretic Astartes Psyker</k> unit.",
           "Effect": "Select one <b>visible</b> enemy unit within 12\" of your unit. Roll one D6:\r<ul><li>On a 1, that enemy unit suffers 1 <b>mortal wound</b>.</li>\r<li>On a 2‑4, that enemy unit suffers D3 <b>mortal wounds</b>.</li>\r<li>On a 5‑6, that enemy unit suffers 2D3 <b>mortal wounds</b>.</li></ul>\rThese <b>mortal wounds</b> are inflicted by a <b>psychic attack</b>."
@@ -28657,7 +28657,7 @@
           "Name": "Infernal Vigour",
           "Category": "Cabal of Chaos Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One friendly <k>Heretic Astartes Psyker/Daemon</k> unit (excluding <k>Khorne</k> units).",
           "Effect": "Your unit <b>heals</b> D3+1 wounds."
@@ -28666,7 +28666,7 @@
           "Name": "Wreathed in Warpflame",
           "Category": "Cabal of Chaos Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly <k>Heretic Astartes Psyker</k> unit is <b>selected to shoot</b>.",
           "Target": "That <k>Heretic Astartes Psyker</k> unit.",
           "Effect": "Your unit’s ranged attacks have <k>[Ignores Cover]</k>."
@@ -28722,7 +28722,7 @@
           "Name": "Talons Sunk Deep",
           "Category": "Nightmare Hunt Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle‑shocked and/or Below Half‑strength, improve the Armour Penetration characteristic of that attack by 1."
@@ -28731,7 +28731,7 @@
           "Name": "Prey on the Weak",
           "Category": "Nightmare Hunt Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One HERETIC ASTARTES INFANTRY unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a unit that is Battle‑shocked and/or Below Half‑strength, you can re‑roll the Hit roll."
@@ -28740,7 +28740,7 @@
           "Name": "Sadistic Display",
           "Category": "Nightmare Hunt Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after a HERETIC ASTARTES unit from your army destroys an enemy unit.",
           "Target": "That HERETIC ASTARTES unit.",
           "Effect": "Each enemy unit within 6\" of and visible to your unit (excluding MONSTER and VEHICLE units) must take a Battle‑shock test."
@@ -28749,7 +28749,7 @@
           "Name": "Malicious Surge",
           "Category": "Nightmare Hunt Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase.",
           "Target": "One HERETIC ASTARTES INFANTRY unit from your army.",
           "Effect": "Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced."
@@ -28758,7 +28758,7 @@
           "Name": "Relentless Terror",
           "Category": "Nightmare Hunt Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, just after a HERETIC ASTARTES INFANTRY unit from your army Falls Back.",
           "Target": "That HERETIC ASTARTES unit.",
           "Effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
@@ -28767,7 +28767,7 @@
           "Name": "Horrific Incursion",
           "Category": "Nightmare Hunt Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One HERETIC ASTARTES unit from your army that arrived from Reserves this turn.",
           "Effect": "Select one enemy unit (excluding MONSTER and VEHICLE units) within 12\" of and visible to your unit: that unit must take a Battle‑shock test, subtracting 1 from the result."
@@ -28854,7 +28854,7 @@
           "Name": "Hardened Killers",
           "Category": "Huron's Marauders Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One DAMNED unit from your army.",
           "Effect": "Select one of the following effects:\n\n• Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n• Improve the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n• Improve the Save characteristic of models in this unit by 1.\n\nUntil the start of your next turn, your unit has the benefit of that effect."
@@ -28863,7 +28863,7 @@
           "Name": "At the Tyrant’s Command",
           "Category": "Huron's Marauders Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One HERETIC ASTARTES unit (excluding MONSTERS and VEHICLES) from your army.",
           "Effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced."
@@ -28872,7 +28872,7 @@
           "Name": "Seize the Prize",
           "Category": "Huron's Marauders Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, just after a HERETIC ASTARTES unit (excluding MONSTERS and VEHICLES) from your army has been selected to Advance.",
           "Target": "That HERETIC ASTARTES unit.",
           "Effect": "Do not make an Advance roll for your unit. Instead, until the end of the phase add 6\" to the Move characteristic of models in your unit."
@@ -28881,7 +28881,7 @@
           "Name": "Reavers’ Flurry",
           "Category": "Huron's Marauders Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "friendly",
           "When": "Your Fight phase.",
           "Target": "One HERETIC ASTARTES unit from your army that made a Charge move this turn.",
           "Effect": "Until the end of the phase, add 1 to the Attacks characteristics of melee weapons equipped by models in your unit."
@@ -28890,7 +28890,7 @@
           "Name": "To the Favoured the Spoils",
           "Category": "Huron's Marauders Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
           "Target": "One HERETIC ASTARTES unit from your army that lost one or more wounds as a result of those attacks.",
           "Effect": "Your unit can make a surge move of up to D6\"."
@@ -28899,7 +28899,7 @@
           "Name": "Encircling Surge",
           "Category": "Huron's Marauders Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "One HERETIC ASTARTES unit (excluding MONSTERS and VEHICLES) from your army that is within 6\" of one or more battlefield edges and not within Engagement Range of one or more enemy units.",
           "Effect": "Remove your unit from the battlefield and place it into Strategic Reserves."
@@ -28974,7 +28974,7 @@
           "Name": "Never Outgunned",
           "Category": "Renegade Warband Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One HERETIC ASTARTES unit from your army that has just been selected to shoot or fight.",
           "Effect": "Select either the [LETHAL HITS] or [SUSTAINED HITS 1] ability. Until the end of the phase, weapons equipped by models in your unit have the selected ability."
@@ -28983,7 +28983,7 @@
           "Name": "Vengeful Destruction",
           "Category": "Renegade Warband Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One HERETIC ASTARTES INFANTRY (excluding DAMNED units) or HERETIC ASTARTES MOUNTED unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time your unit makes an attack that targets your Vendetta target, add 1 to the Wound roll."
@@ -28992,7 +28992,7 @@
           "Name": "Undying Hatred",
           "Category": "Renegade Warband Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play."
@@ -29001,7 +29001,7 @@
           "Name": "Renegade Claim",
           "Category": "Renegade Warband Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase",
           "Target": "One HERETIC ASTARTES unit from your army within range of an objective marker you control.",
           "Effect": "That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
@@ -29010,7 +29010,7 @@
           "Name": "Corrupted Munitions",
           "Category": "Renegade Warband Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase",
           "Target": "One HERETIC ASTARTES unit in your army that has just been selected to shoot.",
           "Effect": "Until the end of the phase, each time a model in this unit makes a ranged attack, improve the Armour Penetration of that attack by 1."
@@ -29019,7 +29019,7 @@
           "Name": "Reavers’ Reaction",
           "Category": "Renegade Warband Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has shot.",
           "Target": "One HERETIC ASTARTES unit (excluding MONSTERS and VEHICLES) from your army that was hit by one or more of those attacks.",
           "Effect": "Your unit can make a Normal move of up to D6\"."
@@ -29090,7 +29090,7 @@
           "Name": "Empyric Dislocation",
           "Category": "Warpstrike Champions Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES unit from your army (excluding DAMNED units) that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
@@ -29100,7 +29100,7 @@
           "Name": "Armour of Corruption",
           "Category": "Warpstrike Champions Stratagem",
           "CPCost": 2,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit from your army  that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the turn, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.",
@@ -29110,7 +29110,7 @@
           "Name": "Warp Flicker",
           "Category": "Warpstrike Champions Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit from your army.",
           "Effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced."
@@ -29119,7 +29119,7 @@
           "Name": "Warp-Tainted",
           "Category": "Warpstrike Champions Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One HERETIC ASTARTES TERMINATOR, OBLITERATORS or MUTILATORS unit from your army, within range of an objective marker you control.",
           "Effect": "That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
@@ -29128,7 +29128,7 @@
           "Name": "Siegebreaker Strike",
           "Category": "Warpstrike Champions Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "Up to two HERETIC ASTARTES units from your army that were set up using the Deep Strike ability this turn and have not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, ranged weapons equipped by models in your units have the [IGNORES COVER] ability."
@@ -29137,7 +29137,7 @@
           "Name": "Portal of Spite",
           "Category": "Warpstrike Champions Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase.",
           "Target": "One HERETIC ASTARTES unit from your army that was set up using the Deep Strike ability this turn and has not declared a charge this phase.",
           "Effect": "Your unit has +2 to charge rolls."
@@ -29208,7 +29208,7 @@
           "Name": "Touch of the Arkifane",
           "Category": "Cult of the Arkifane Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase.",
           "Target": "One HERETIC ASTARTES unit from your army (excluding DAMNED units) that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, if your unit is selected to make a Dark Pact, you can select both abilities for that unit’s weapons to gain."
@@ -29217,7 +29217,7 @@
           "Name": "Balefire Boon",
           "Category": "Cult of the Arkifane Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One SOUL FORGE unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack, improve the Armour Penetration characteristic of that attack by 1."
@@ -29226,7 +29226,7 @@
           "Name": "Soul-Tally Offerings",
           "Category": "Cult of the Arkifane Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One SOUL FORGE unit from your army that has not been selected to shoot or fight this phase.",
           "Effect": "Until the end of the phase, each time a model in your unit makes an attack that targets a CHARACTER, MONSTER or VEHICLE unit, you can re-roll the Wound roll."
@@ -29235,7 +29235,7 @@
           "Name": "Biomechanoid Regeneration",
           "Category": "Cult of the Arkifane Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One HERETIC ASTARTES unit from your army (excluding DAMNED units).",
           "Effect": "One model in your unit regains up to D3 lost wounds. If your unit has the SOUL FORGE keyword, one model in your unit regains up to 3 lost wounds instead."
@@ -29244,7 +29244,7 @@
           "Name": "Forge-Fire Surge",
           "Category": "Cult of the Arkifane Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, just after a HERETIC ASTARTES unit from your army Advances.&#x20;",
           "Target": "That HERETIC ASTARTES unit.",
           "Effect": "Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced. If your unit has the SOUL FORGE keyword, until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced instead."
@@ -29253,7 +29253,7 @@
           "Name": "Unholy Fortitude",
           "Category": "Cult of the Arkifane Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One SOUL FORGE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, add 1 to the Toughness characteristic of models in your unit."
@@ -29330,7 +29330,7 @@
           "Name": "Ruination’s Bounty",
           "Category": "Devotees of Destruction Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly <k>Havocs/Obliterators</k> unit is <b>selected to shoot</b>.",
           "Target": "That <k>Havocs/Obliterators</k> unit.",
           "Effect": "When your unit uses the <b>Dark Pacts</b> ability, your unit’s ranged attacks have:\r<ul><li><k>[Lethal Hits]</k>.</li>\r<li><k>[Sustained Hits 1]</k>.</li></ul>"
@@ -29339,7 +29339,7 @@
           "Name": "Snare of Fire",
           "Category": "Devotees of Destruction Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly <b>unengaged</b> <k>Havocs</k> unit.",
           "Target": "That <k>Havocs</k> unit.",
           "Effect": "Your unit can make a <b>normal move</b> of up to D3+3\"."
@@ -29348,7 +29348,7 @@
           "Name": "Undying Hatred",
           "Category": "Devotees of Destruction Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly <k>Havocs/Obliterators</k> unit.",
           "Target": "That <k>Havocs/Obliterators</k> unit.",
           "Effect": "Attacks that target your unit with a <b>S</b> greater than your unit’s <b>T</b> have -1 to <b>wound rolls</b>."
@@ -29402,7 +29402,7 @@
           "Name": "Plunging Talons",
           "Category": "Murdertalon Raiders Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly <k>Heretic Astartes Infantry Fly</k> unit that made a <b>charge move</b> this turn is <b>selected to fight</b>.",
           "Target": "That <k>Heretic Astartes Infantry Fly</k> unit.",
           "Effect": "Your unit’s melee attacks have <k>[Lance]</k>."
@@ -29411,7 +29411,7 @@
           "Name": "Raking Pass",
           "Category": "Murdertalon Raiders Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly <k>Heretic Astartes Infantry Fly</k> unit is selected to make a <b>fall-back move</b>.",
           "Target": "That <k>Heretic Astartes Infantry Fly</k> unit.",
           "Effect": "That move does not prevent your unit from being <b>eligible to declare a charge</b>."
@@ -29420,7 +29420,7 @@
           "Name": "Warp-twisted Terrors",
           "Category": "Murdertalon Raiders Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly <k>Warp Talons</k> unit ends a move.",
           "Target": "That <k>Warp Talons</k> unit.",
           "Effect": "Select one <b>visible</b> enemy unit (excluding <k>Monster/Vehicle</k> units) within 9\" of your unit. That enemy unit makes a <b>battle-shock roll</b>, with -1 to that <b>battle-shock roll</b>."

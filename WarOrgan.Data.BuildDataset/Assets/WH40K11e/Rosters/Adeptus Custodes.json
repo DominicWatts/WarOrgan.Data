@@ -7255,7 +7255,7 @@
           "Name": "Anathema Blademastery",
           "Category": "Null Maiden Vigil Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly VIGILATOR SQUAD unit is selected to fight.",
           "Target": "That VIGILATOR SQUAD unit.",
           "Effect": "Your unit’s attacks have: [Sustained Hits 1] Or: [Lethal Hits]."
@@ -7264,7 +7264,7 @@
           "Name": "PSY-CHAFF VOLLEY",
           "Category": "Null Maiden Vigil Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly PROSECUTOR SQUAD unit has shot.",
           "Target": "That PROSECUTOR SQUAD unit.",
           "Effect": "Select one enemy unit hit by those attacks. That unit is prosecuted until the end of the turn: Attacks that target a prosecuted unit have +1 AP."
@@ -7273,7 +7273,7 @@
           "Name": "Purgation Sweep",
           "Category": "Null Maiden Vigil Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly WITCHSEEKER SQUAD unit is selected to shoot.",
           "Target": "That WITCHSEEKER SQUAD unit.",
           "Effect": "Your unit’s [Torrent] attacks have: +1 A. Or: If those attacks target a PSYKER/battle-shocked unit, +2 A."
@@ -7324,7 +7324,7 @@
           "Name": "GILDED CHAMPION",
           "Category": "Auric Champions Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a friendly ADEPTUS CUSTODES CHARACTER model has used a (Once per battle, per unit) datasheet ability.",
           "Target": "That ADEPTUS CUSTODES CHARACTER model.",
           "Effect": "Your model can use that (Once per battle, per unit) datasheet ability one additional time, but not in the same phase.",
@@ -7334,7 +7334,7 @@
           "Name": "DUTY UNTO DEATH",
           "Category": "Auric Champions Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES unit.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if that model is a CHARACTER model: On a 3+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
@@ -7402,7 +7402,7 @@
           "Name": "VIGIL UNENDING",
           "Category": "Lions of the Emperor Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES TERMINATOR unit.",
           "Target": "That ADEPTUS CUSTODES TERMINATOR unit.",
           "Effect": "Attacks that target your unit have -1 D until that enemy unit has attacked."
@@ -7411,7 +7411,7 @@
           "Name": "UNLEASH THE LIONS",
           "Category": "Lions of the Emperor Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One friendly ADEPTUS CUSTODES TERMINATOR unit that has 2+ models.",
           "Effect": "One model remains in your unit (that model must be a CHARACTER model if your unit is an attached unit), and the remaining models in your unit are split into separate new units, each containing one model. These units (including your original unit) each have a starting strength of 1. Any ‘once per battle’ abilities your original unit has already used cannot be used again by the new units.\nThe new units do not have any of the persisting effects of your original unit (e.g. if your unit was selected as an enemy Blade Champion’s mark, only your original unit is that unit's mark). Models from your original unit that had lost any wounds do not regain any lost wounds, models with enhancements still have those enhancements, and if one of those models was your WARLORD, that model is still your WARLORD."
@@ -7420,7 +7420,7 @@
           "Name": "FURY OF THE EMPEROR",
           "Category": "Lions of the Emperor Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Charge phase, when a friendly ADEPTUS CUSTODES TERMINATOR unit that made an ingress move this turn is selected to declare a charge.",
           "Target": "That ADEPTUS CUSTODES TERMINATOR unit.",
           "Effect": "Your unit has +2 to charge rolls."
@@ -7471,7 +7471,7 @@
           "Name": "HONOURED INTERRED",
           "Category": "Might of the Moritoi Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your Shooting phase or the Fight phase.",
           "Target": "One friendly ADEPTUS CUSTODES DREADNOUGHT unit.",
           "Effect": "Your unit has the following ability: Honoured Interred (Aura): Friendly ADEPTUS CUSTODES units within 6\" of this unit can re-roll hit rolls of 1."
@@ -7480,7 +7480,7 @@
           "Name": "UNCEASING ONSLAUGHT",
           "Category": "Might of the Moritoi Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ADEPTUS CUSTODES DREADNOUGHT unit ends an advance move.",
           "Target": "That ADEPTUS CUSTODES DREADNOUGHT unit.",
           "Effect": "Your unit’s ranged attacks have [Assault] until the end of the turn. That move does not prevent your unit from being eligible to declare a charge."
@@ -7489,7 +7489,7 @@
           "Name": "UNSTOPPABLE MOMENTUM",
           "Category": "Might of the Moritoi Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "friendly",
           "When": "Your Movement/Charge phase, when a friendly ADEPTUS CUSTODES DREADNOUGHT unit is selected to move or declares a charge.",
           "Target": "That ADEPTUS CUSTODES DREADNOUGHT unit.",
           "Effect": "Your unit has MOBILE."
@@ -7541,7 +7541,7 @@
           "Name": "SHIELD OF HONOUR",
           "Category": "Guardians of the Throne Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Start of the Fight phase.",
           "Target": "One friendly ADEPTUS CUSTODES INFANTRY/MOUNTED unit.",
           "Effect": "When an enemy model engaged with your unit selects targets, if that enemy model does not select your unit as the target of all of its attacks, that enemy model’s attacks have: -1 to hit rolls. -1 to wound rolls."
@@ -7550,7 +7550,7 @@
           "Name": "SUPERHUMAN FOCUS",
           "Category": "Guardians of the Throne Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "End of any phase.",
           "Target": "One friendly ADEPTUS CUSTODES unit that is not readied.",
           "Effect": "Your unit is readied.",
@@ -7560,7 +7560,7 @@
           "Name": "IN AURAMITE CLAD",
           "Category": "Guardians of the Throne Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES unit (excluding CUSTODIAN WARDENS units).",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
@@ -7569,7 +7569,7 @@
           "Name": "PRIME TARGET",
           "Category": "Guardians of the Throne Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ADEPTUS CUSTODES unit is selected to shoot.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "Your unit’s ranged attacks can: Re-roll one hit roll. Re-roll one wound roll. Re-roll one damage roll."
@@ -7578,7 +7578,7 @@
           "Name": "UNLIMITED ENDURANCE",
           "Category": "Guardians of the Throne Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ADEPTUS CUSTODES unit ends an advance move.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "Until the end of the turn: Your unit’s ranged attacks have [Assault]. That advance move does not prevent your unit from being eligible to declare a charge."
@@ -7587,7 +7587,7 @@
           "Name": "SWIFT AS THE EAGLE",
           "Category": "Guardians of the Throne Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged TRUSTED SENTINEL unit.",
           "Target": "That TRUSTED SENTINEL unit.",
           "Effect": "Your unit can make a normal move of up to D3+3\"."
@@ -7664,7 +7664,7 @@
           "Name": "EMPEROR'S DOMAIN",
           "Category": "Honoured Companions Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly TRUSTED SENTINEL unit is selected to make a consolidation move.",
           "Target": "That TRUSTED SENTINEL unit.",
           "Effect": "You can select the objective consolidation mode for that consolidation move, regardless of that consolidation move’s Before Moving restrictions. This means your unit can move out of engagement range with enemy units, provided it meets the conditions of the objective consolidation mode."
@@ -7673,7 +7673,7 @@
           "Name": "AVENGE THE FALLEN",
           "Category": "Honoured Companions Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly TRUSTED SENTINEL unit that is below starting strength is selected to fight.",
           "Target": "That TRUSTED SENTINEL unit.",
           "Effect": "Your unit’s melee attacks (excluding those made by CHARACTER models) have +2 A."
@@ -7682,7 +7682,7 @@
           "Name": "SWIFT AS THE EAGLE",
           "Category": "Honoured Companions Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged TRUSTED SENTINEL unit.",
           "Target": "That TRUSTED SENTINEL unit.",
           "Effect": "Your unit can make a normal move of up to D3+3\"."
@@ -7735,7 +7735,7 @@
           "Name": "VICTORY BEFORE DEATH",
           "Category": "Grav-Assault Force Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a friendly GRAV-ASSAULT unit within range of an objective is destroyed.",
           "Target": "That GRAV-ASSAULT unit. You can target that unit with this stratagem even though it is destroyed.",
           "Effect": "Select one objective that: Your unit was controlling when it was destroyed. Has no enemy units (excluding AIRCRAFT units) within range of it. That objective is secured."
@@ -7744,7 +7744,7 @@
           "Name": "ADVANCED STABILISERS",
           "Category": "Grav-Assault Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly GRAV-ASSAULT unit is selected to shoot.",
           "Target": "That GRAV-ASSAULT unit.",
           "Effect": "Your unit’s ranged attacks have [Assault]."
@@ -7753,7 +7753,7 @@
           "Name": "INEVITABLE ANNIHILATION",
           "Category": "Grav-Assault Force Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly GRAV-ASSAULT unit is selected to shoot.",
           "Target": "That GRAV-ASSAULT unit.",
           "Effect": "Your unit can ignore modifiers to your unit’s: BS. Hit rolls."
@@ -7805,7 +7805,7 @@
           "Name": "GOLDEN LIGHT OF THE MOIRAIDES",
           "Category": "Dread Host Stratagem",
           "CPCost": 2,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to make an ingress move.",
           "Target": "That ADEPTUS CUSTODES Unit.",
           "Effect": "Until the start of your next turn:\n- Attacks that target your unit have -1 to hit rolls.\n- Enemy units cannot target your unit with snap shooting attacks."
@@ -7814,7 +7814,7 @@
           "Name": "PRETERNATURAL RAPIDITY",
           "Category": "Dread Host Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ADEPTUS CUSTODES unit ends an advance move.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "That advance move does not prevent your unit from being eligible to declare a charge."
@@ -7823,7 +7823,7 @@
           "Name": "LIGHTNING WRATH",
           "Category": "Dread Host Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly ADEPTUS CUSTODES unit is selected to make a pile-in move.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "When making that pile-in move, your unit can move up to D3+3\"."
@@ -7874,7 +7874,7 @@
           "Name": "RAPID REACTIONS",
           "Category": "Aquilan Shield Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit ends a fall-back move.",
           "Target": "One friendly ADEPTUS CUSTODES INFANTRY unit that was engaged with that enemy unit at the start of the phase.",
           "Effect": "Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit."
@@ -7883,7 +7883,7 @@
           "Name": "MANOEUVRE AND FIRE",
           "Category": "Aquilan Shield Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to make a fall-back move.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "That move does not prevent your unit from being eligible to shoot/declare a charge."
@@ -7892,7 +7892,7 @@
           "Name": "TIP OF THE TALON",
           "Category": "Aquilan Shield Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly ADEPTUS CUSTODES unit is selected to shoot.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "Your unit’s ranged attacks that target an enemy unit within 9\" of your unit have +1 S."
@@ -7945,7 +7945,7 @@
           "Name": "BEARERS OF HIS LIGHT",
           "Category": "Emissaries Imperatus Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly ADEPTUS CUSTODES unit is selected to fight.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "Your unit’s melee attacks can ignore modifiers to hit rolls and wound rolls."
@@ -7954,7 +7954,7 @@
           "Name": "SLAYERS OF NIGHTMARES",
           "Category": "Emissaries Imperatus Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly ADEPTUS CUSTODES unit is selected to fight.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "Your unit’s melee attacks that target a unit with a T greater than this unit’s T have +1 to wound rolls."
@@ -7963,7 +7963,7 @@
           "Name": "SELFLESS SERVICE",
           "Category": "Emissaries Imperatus Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "opponent",
           "When": "End of your opponent’s Charge phase.",
           "Target": "One friendly unengaged ADEPTUS CUSTODES unit within 6\" of an enemy unit. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit.",
           "Effect": "Declare a charge with your unit:\n- When making the charge roll, if the result is greater than 6 (after modifiers), change it to 6.\n- When selecting charge targets, you can select any enemy units that are within 6\" of your unit and within the maximum distance."
@@ -8014,7 +8014,7 @@
           "Name": "IN AURAMITE CLAD",
           "Category": "Emperor's Chosen Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS CUSTODES unit (excluding CUSTODIAN WARDENS units).",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
@@ -8023,7 +8023,7 @@
           "Name": "IMPENETRABLE BASTION",
           "Category": "Emperor's Chosen Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "End of your Movement phase.",
           "Target": "One friendly ADEPTUS CUSTODES unit (excluding MONSTER/VEHICLE units).",
           "Effect": "Select one objective your unit is controlling. That objective is secured."
@@ -8032,7 +8032,7 @@
           "Name": "SUPERHUMAN FOCUS",
           "Category": "Emperor's Chosen Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "End of any phase.",
           "Target": "One friendly ADEPTUS CUSTODES unit that is not readied.",
           "Effect": "Your unit is readied.",
@@ -8086,7 +8086,7 @@
           "Name": "INEXORABLE",
           "Category": "Solar Watch Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to move.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "Until the end of the turn, your unit can ignore modifiers to your unit’s:\n- M.\n- Advance rolls and charge rolls."
@@ -8095,7 +8095,7 @@
           "Name": "AT SPEAR'S LENGTH",
           "Category": "Solar Watch Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly ADEPTUS CUSTODES unit is selected to make a fall-back move.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "That fall-back move does not prevent your unit from being eligible to shoot."
@@ -8104,7 +8104,7 @@
           "Name": "GRAVIMETRIC GRENADE",
           "Category": "Solar Watch Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "opponent",
           "When": "Start of your opponent’s Charge phase.",
           "Target": "One friendly unengaged ADEPTUS CUSTODES unit.",
           "Effect": "Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls."
@@ -8161,7 +8161,7 @@
           "Name": "GRIM RESPONSIBILITY",
           "Category": "Shadowkeepers Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, when a friendly ADEPTUS CUSTODES INFANTRY unit is selected to fight.",
           "Target": "That ADEPTUS CUSTODES unit.",
           "Effect": "Your unit’s melee attacks have [Lethal Hits: Character/Monster]."
@@ -8170,7 +8170,7 @@
           "Name": "NO ESCAPE",
           "Category": "Shadowkeepers Stratagem",
           "CPCost": 2,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, when an enemy unit ends a fall-back move.",
           "Target": "One friendly unengaged ADEPTUS CUSTODES INFANTRY unit that is within 6\" of that enemy unit.",
           "Effect": "Declare a charge with your unit. When selecting charge targets, you can only select enemy units that made a fall-back move this phase and are within the maximum distance."
@@ -8179,7 +8179,7 @@
           "Name": "INDOMITABLE GUARDIANS",
           "Category": "Shadowkeepers Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "Your opponent’s Fight phase, when an enemy unit has fought.",
           "Target": "One friendly ADEPTUS CUSTODES unit that is within range of an objective and is eligible to fight.",
           "Effect": "Your unit has Fights First and must be the next unit you select to fight."

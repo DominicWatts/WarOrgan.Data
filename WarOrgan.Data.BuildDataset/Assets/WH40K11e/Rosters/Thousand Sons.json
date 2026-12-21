@@ -9183,7 +9183,7 @@
           "Name": "Warding Hex",
           "Category": "Hexwarp Thrallband Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "any",
           "When": "Command phase.",
           "Target": "One THOUSAND SONS PSYKER unit from your army within range of an objective marker you control, if that objective marker is wholly within your army’s Flow of Magic.",
           "Effect": "That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
@@ -9192,7 +9192,7 @@
           "Name": "Wrath of the Doomed",
           "Category": "Hexwarp Thrallband Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One THOUSAND SONS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is wholly within your army’s Flow of Magic: on a 4+, do not remove it from play. That destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
@@ -9201,7 +9201,7 @@
           "Name": "Strands of Time",
           "Category": "Hexwarp Thrallband Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, just after a THOUSAND SONS PSYKER unit from your army Falls Back.",
           "Target": "That THOUSAND SONS PSYKER unit.",
           "Effect": "Until the end of the turn, your unit is eligible to shoot or declare a charge in a turn in which it Fell Back. If your unit is wholly within your army’s Flow of Magic when it is targeted with this Stratagem, then until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
@@ -9210,7 +9210,7 @@
           "Name": "Through The Veil",
           "Category": "Hexwarp Thrallband Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Start of the Reinforcements step of your Movement phase.",
           "Target": "One RUBRIC MARINES or SCARAB OCCULT TERMINATORS unit from your army that is in Strategic Reserves.",
           "Effect": "If it is a RUBRIC MARINES unit, until the end of the phase, it has the Deep Strike ability. When your unit is set up on the battlefield using the Deep Strike ability, if it is a SCARAB OCCULT TERMINATOR unit it can be set up anywhere on the battlefield that is wholly within your army’s Flow of Magic and more than 6\" horizontally away from all enemy models.",
@@ -9220,7 +9220,7 @@
           "Name": "Scouring Warpflame",
           "Category": "Hexwarp Thrallband Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One THOUSAND SONS PSYKER unit from your army that has not been selected to shoot this phase and is wholly within your army’s Flow of Magic.",
           "Effect": "Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability. After your unit has shot this phase, select one enemy unit hit by one or more of those attacks. Until the end of the phase, models in that unit cannot have the Benefit of Cover."
@@ -9229,7 +9229,7 @@
           "Name": "Kaleidoscopic Tempest",
           "Category": "Hexwarp Thrallband Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One THOUSAND SONS PSYKER unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "▫ Your unit has Stealth.\n▫ If your unit is wholly within your army’s Flow of Magic, your unit has ‐3 detection range."
@@ -9299,7 +9299,7 @@
           "Name": "Psychic Dominion",
           "Category": "Grand Coven Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, just after an enemy unit has selected its targets.",
           "Target": "One THOUSAND SONS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, all attacks made against your unit with Psychic weapons have the [HAZARDOUS] ability and all models in your unit have the Feel No Pain 4+ ability against Psychic Attacks."
@@ -9308,7 +9308,7 @@
           "Name": "Destined by Fate",
           "Category": "Grand Coven Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, just after a saving throw is failed for a THOUSAND SONS PSYKER model from your army. If you are using fast dice rolling, this Stratagem can still be used after rolling multiple saving throws at once.",
           "Target": "That PSYKER model.",
           "Effect": "Change the Damage characteristic of that attack to 0. If you are using fast dice rolling, select one of those attacks you failed a saving throw for."
@@ -9317,7 +9317,7 @@
           "Name": "Egotistical Power",
           "Category": "Grand Coven Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One THOUSAND SONS PSYKER unit from your army.",
           "Effect": "Select the Imbued Manifestation, Psychic Maelstrom or Wrath of the Immaterium ability (see Kindred Sorcery). Until the start of your next Command phase, that ability applies to your unit instead of any other Kindred Sorcery ability, even if you have already selected that ability this battle."
@@ -9326,7 +9326,7 @@
           "Name": "Desecration of Worlds",
           "Category": "Grand Coven Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One THOUSAND SONS PSYKER unit from your army within range of an objective marker you control.",
           "Effect": "That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
@@ -9335,7 +9335,7 @@
           "Name": "Arcane Focus",
           "Category": "Grand Coven Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, just after you take a Psychic test for a THOUSAND SONS model from your army that Channelled the Warp (before resolving that Ritual).",
           "Target": "That THOUSAND SONS model.",
           "Effect": "Re-roll all of the D6 rolled for that Psychic test (including the additional D6 for Channelling the Warp)."
@@ -9344,7 +9344,7 @@
           "Name": "Devastating Sorcery",
           "Category": "Grand Coven Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One THOUSAND SONS PSYKER unit from your army that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, add 9\" to the Range characteristic of Psychic weapons equipped by models in your unit, and each time a model in your unit makes an attack with a Psychic weapon, you can re-roll the Hit roll and you can re-roll the Wound roll."
@@ -9415,7 +9415,7 @@
           "Name": "Sulphurous Veil",
           "Category": "Changehost of Deceit Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One THOUSAND SONS or SCINTILLATING LEGIONS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
@@ -9424,7 +9424,7 @@
           "Name": "Deceptive Glamour",
           "Category": "Changehost of Deceit Stratagem",
           "CPCost": 2,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Start of the Fight phase.",
           "Target": "One THOUSAND SONS unit from your army.",
           "Effect": "Until the end of the phase, each time an enemy model within Engagement Range of your unit selects targets for its attacks, it can only target your unit if there are no eligible SCINTILLATING LEGIONS targets for those attacks."
@@ -9433,7 +9433,7 @@
           "Name": "Ethereal Phantasm",
           "Category": "Changehost of Deceit Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "opponent",
           "When": "Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.",
           "Target": "One SCINTILLATING LEGIONS unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.",
           "Effect": "Your unit can make a Normal move of up to D6\", or a Normal move of up to 6\" instead if it is wholly within 6\" of one or more friendly THOUSAND SONS units."
@@ -9442,7 +9442,7 @@
           "Name": "Fractal Disjunction",
           "Category": "Changehost of Deceit Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One SCINTILLATING LEGIONS unit from your army (excluding MONSTERS) that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
@@ -9451,7 +9451,7 @@
           "Name": "Chronosorcerous Bleed",
           "Category": "Changehost of Deceit Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "opponent",
           "When": "Start of your opponent's Charge phase.",
           "Target": "One friendly unengaged THOUSAND SONS PSYKER/SCINTILLATING LEGIONS unit.",
           "Effect": "Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls."
@@ -9460,7 +9460,7 @@
           "Name": "Glimmershift Portal",
           "Category": "Changehost of Deceit Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "opponent",
           "When": "End of your opponent’s Fight phase.",
           "Target": "Up to two SCINTILLATING LEGIONS units from your army (excluding MONSTERS), or one SCINTILLATING LEGIONS MONSTER unit from your army, if all of those units are more than 3\" horizontally away from all enemy units.",
           "Effect": "Remove those units from the battlefield and place them into Strategic Reserves."
@@ -9540,7 +9540,7 @@
           "Name": "Gift of Change",
           "Category": "Warpmeld Pact Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase.",
           "Target": "One THOUSAND SONS CHARACTER model from your army (excluding MONSTERS) that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.",
           "Effect": "At the end of the phase, add one TZEENTCH CHAOS SPAWN unit containing one model to your army, and set it up as close as possible to where your model was destroyed and not within Engagement Range of one or more enemy units.",
@@ -9550,7 +9550,7 @@
           "Name": "Warped Vicissitude",
           "Category": "Warpmeld Pact Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One TZAANGORS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, models in your unit have a 4+ invulnerable save."
@@ -9559,7 +9559,7 @@
           "Name": "Deranged Ferocity",
           "Category": "Warpmeld Pact Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Fight phase, just after a TZEENTCH MUTANT unit from your army is selected to fight.",
           "Target": "That TZEENTCH MUTANT unit.",
           "Effect": "Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\", and when determining which models in it are eligible to fight, any models in it that are within 3\" of one or more enemy models are eligible to fight. When resolving those attacks, such models can target one of those enemy units that is within 3\" of them and within Engagement Range of their unit."
@@ -9568,7 +9568,7 @@
           "Name": "Blessed Transmutations",
           "Category": "Warpmeld Pact Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One THOUSAND SONS PSYKER model from your army, and one friendly TZAANGORS unit that is below its Starting Strength and within 12\" of that PSYKER model.",
           "Effect": "Return up to D3+1 destroyed models (excluding CHARACTERS) to your TZAANGORS unit."
@@ -9577,7 +9577,7 @@
           "Name": "Touched by Tzeentch",
           "Category": "Warpmeld Pact Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Start of your Movement phase.",
           "Target": "One TZEENTCH MUTANT unit from your army.",
           "Effect": "Until the end of the turn, your unit is eligible to shoot or declare a charge in a turn in which it Advanced.\n\nFAQ: You do not have to declare whether the unit will shoot or charge when you use this Stratagem; you may decide later in the turn."
@@ -9586,7 +9586,7 @@
           "Name": "Twisted Mirage",
           "Category": "Warpmeld Pact Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Reinforcements step of your Movement phase.",
           "Target": "One TZEENTCH MUTANT unit from your army that is arriving from Strategic Reserves this phase.",
           "Effect": "Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units, or anywhere on the battlefield that is more than 8\" horizontally away from all enemy units if it is a MONSTER unit. In either case, until the end of the turn, it is not eligible to declare a charge.\n\nFAQ: When going second, a Tzaangor unit that started the game on the battlefield and was placed into Strategic Reserves by its Ambushing Hunters ability cannot arrive during your first turn using this Stratagem."
@@ -9665,7 +9665,7 @@
           "Name": "Ardent Automata",
           "Category": "Rubricae Phalanx Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, just after a RUBRICAE unit from your army Falls Back.",
           "Target": "That RUBRICAE unit.",
           "Effect": "Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
@@ -9674,7 +9674,7 @@
           "Name": "Inexorable Advance",
           "Category": "Rubricae Phalanx Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase.",
           "Target": "One RUBRICAE unit from your army.",
           "Effect": "Until the end of the turn, your unit can ignore any or all modifiers to its Move characteristic and to Advance rolls made for it, and ranged weapons equipped by models in your unit have the [ASSAULT] ability."
@@ -9683,7 +9683,7 @@
           "Name": "Infernal Fusillade",
           "Category": "Rubricae Phalanx Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One THOUSAND SONS PSYKER unit from your army that has not been selected to shoot this phase.",
           "Effect": "Until the end of the phase, all inferno bolt pistols, inferno boltguns, inferno combi‑bolters and inferno combi‑weapons equipped by models in your unit have the [PSYCHIC] ability."
@@ -9692,7 +9692,7 @@
           "Name": "Revenge of the Rubricae",
           "Category": "Rubricae Phalanx Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after a THOUSAND SONS PSYKER model from your army is destroyed.",
           "Target": "One RUBRICAE unit from your army that was within 6\" of that PSYKER model when it was destroyed.",
           "Effect": "After the attacking unit has shot, your RUBRICAE unit can shoot as if it were your Shooting phase, but when resolving those attacks it can only target the enemy unit that just destroyed your PSYKER model (and only if it is an eligible target)."
@@ -9701,7 +9701,7 @@
           "Name": "Implacable Guardians",
           "Category": "Rubricae Phalanx Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, just after an enemy unit has selected its targets.",
           "Target": "One RUBRIC MARINES PSYKER unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the end of the phase, each time an attack is allocated to a model in your unit (excluding PSYKER models), subtract 1 from the Damage characteristic of that attack."
@@ -9710,7 +9710,7 @@
           "Name": "Unwavering Phalanx",
           "Category": "Rubricae Phalanx Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "opponent",
           "When": "Your opponent’s Charge phase, just after an enemy unit ends a Charge move.",
           "Target": "One RUBRIC MARINES unit from your army within Engagement Range of that enemy unit.",
           "Effect": "Until the end of the turn, attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
@@ -9781,7 +9781,7 @@
           "Name": "Hex-Marked Armour",
           "Category": "Warpforged Cabal Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting or Fight",
+          "Phase": "any",
           "When": "Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.",
           "Target": "One THOUSAND SONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.",
           "Effect": "Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
@@ -9790,7 +9790,7 @@
           "Name": "Mutate Landscape",
           "Category": "Warpforged Cabal Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase.",
           "Target": "One THOUSAND SONS PSYKER unit from your army within range of an objective marker you control.",
           "Effect": "That objective marker is mutated, and remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase. While an objective marker is mutated and under your control, each time an enemy unit ends a Normal, Advance, Fall Back or Charge move within range of that objective marker, roll one D6: on a 4+, that enemy unit suffers D3 mortal wounds."
@@ -9799,7 +9799,7 @@
           "Name": "Cyberspirit Machinations",
           "Category": "Warpforged Cabal Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, just after a THOUSAND SONS VEHICLE unit from your army Falls Back.",
           "Target": "That VEHICLE unit, and one friendly THOUSAND SONS PSYKER unit within 6\" of that VEHICLE unit.",
           "Effect": "Until the end of the turn, your VEHICLE unit is eligible to shoot and declare a charge in a turn in which it Fell Back."
@@ -9808,7 +9808,7 @@
           "Name": "Malevolent Animus",
           "Category": "Warpforged Cabal Stratagem",
           "CPCost": 1,
-          "Phase": "Command",
+          "Phase": "friendly",
           "When": "Your Command phase",
           "Target": "One THOUSAND SONS VEHICLE unit from your army within 6\" of one or more friendly THOUSAND SONS PSYKER units.",
           "Effect": "Until the start of your next Command phase, your VEHICLE unit is malevolent. While a unit is malevolent, it can ignore any or all modifiers to the following: the profile characteristics of its models; the Weapon Skill and Ballistic Skill characteristics of weapons equipped by its models; any roll or test made for it (excluding modifiers to saving throws)."
@@ -9817,7 +9817,7 @@
           "Name": "Ensorcelled Infusion",
           "Category": "Warpforged Cabal Stratagem",
           "CPCost": 2,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase.",
           "Target": "One THOUSAND SONS VEHICLE unit from your army that has not been selected to shoot this phase, that is within 6\" of one or more friendly THOUSAND SONS PSYKER units.",
           "Effect": "Until the end of the phase, ranged weapons equipped by VEHICLE models in your unit have the [PSYCHIC] ability and each time an attack is made with such a weapon, add 1 to the Wound roll."
@@ -9826,7 +9826,7 @@
           "Name": "Warpflame Gargoyles",
           "Category": "Warpforged Cabal Stratagem",
           "CPCost": 1,
-          "Phase": "Charge",
+          "Phase": "opponent",
           "When": "Your opponent’s Charge phase, just after an enemy unit ends a Charge move.",
           "Target": "One THOUSAND SONS VEHICLE unit from your army within Engagement Range of that enemy unit.",
           "Effect": "Roll six D6: for each 5+, that enemy unit suffers 1 mortal wound. That enemy unit must then take a Battle-shock test."
@@ -9897,7 +9897,7 @@
           "Name": "Relentless Rebirth",
           "Category": "Ritual of Regeneration Stratagem",
           "CPCost": 1,
-          "Phase": "Any",
+          "Phase": "any",
           "When": "Any phase, when a friendly INFANTRY/MOUNTED THOUSAND SONS PSYKER unit suffers a mortal wound.",
           "Target": "That INFANTRY/MOUNTED THOUSAND SONS PSYKER unit.",
           "Effect": "Your unit has Feel No Pain 5+ against mortal wounds."
@@ -9906,7 +9906,7 @@
           "Name": "Multitudinous Limbs",
           "Category": "Ritual of Regeneration Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly INFANTRY/MOUNTED THOUSAND SONS PSYKER unit is selected to make an advance/fall back move.",
           "Target": "That INFANTRY/MOUNTED THOUSAND SONS PSYKER unit.",
           "Effect": "That move does not prevent your unit from being eligible to start an action."
@@ -9915,7 +9915,7 @@
           "Name": "Mutagenic Magicks",
           "Category": "Ritual of Regeneration Stratagem",
           "CPCost": 1,
-          "Phase": "Fight",
+          "Phase": "any",
           "When": "Start of the Fight phase.",
           "Target": "One friendly engaged THOUSAND SONS PSYKER unit.",
           "Effect": "Select one enemy unit engaged with your unit. Roll six D6:\n- For each 4+, that enemy unit suffers 1 mortal wound."
@@ -9972,7 +9972,7 @@
           "Name": "Ectoplasmic Extrusion",
           "Category": "Sekhetar Cohort Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "friendly",
           "When": "Your Shooting phase, when a friendly SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit starts an action.",
           "Target": "That SEKHETAR ROBOTS unit.",
           "Effect": "That action does not prevent your unit from being eligible to shoot."
@@ -9981,7 +9981,7 @@
           "Name": "Warp Fields",
           "Category": "Sekhetar Cohort Stratagem",
           "CPCost": 1,
-          "Phase": "Shooting",
+          "Phase": "opponent",
           "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly SEKHETAR ROBOTS unit within 12\" of a friendly THOUSAND SONS PSYKER unit.",
           "Target": "That SEKHETAR ROBOTS unit.",
           "Effect": "Ranged attacks that target your unit with a S greater than your unit’s T have ‑1 to wound rolls."
@@ -9990,7 +9990,7 @@
           "Name": "Arcane Venting",
           "Category": "Sekhetar Cohort Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "End of your Movement phase.",
           "Target": "One friendly SEKHETAR ROBOTS unit.",
           "Effect": "Select one objective your unit is controlling. That objective is secured."
@@ -10046,7 +10046,7 @@
           "Name": "The Land Writhes",
           "Category": "Servants of Change Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly MONSTER MUTANT unit is selected to move.",
           "Target": "That MONSTER MUTANT unit.",
           "Effect": "Your unit has MOBILE."
@@ -10055,7 +10055,7 @@
           "Name": "Prismatic Displacement",
           "Category": "Servants of Change Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly INFANTRY/MOUNTED MUTANT unit is selected to make an advance/fall back move.",
           "Target": "That INFANTRY/MOUNTED MUTANT unit.",
           "Effect": "- Your unit’s ranged attacks have [ASSAULT] until the end of the turn.\n- That move does not prevent your unit from being eligible to shoot/declare a charge."
@@ -10064,7 +10064,7 @@
           "Name": "Temporal Instability",
           "Category": "Servants of Change Stratagem",
           "CPCost": 1,
-          "Phase": "Movement",
+          "Phase": "friendly",
           "When": "Your Movement phase, when a friendly INFANTRY/MOUNTED MUTANT unit is selected to make an advance/fall back move.",
           "Target": "That INFANTRY/MOUNTED MUTANT unit.",
           "Effect": "In a turn your unit made an advance/fall-back move, that move does not prevent your unit from being eligible to start an action."
