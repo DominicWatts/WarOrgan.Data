@@ -31152,7 +31152,7 @@
       "Cost": 2,
       "Rule": {
         "Title": "Squadron Command",
-        "Text": "Add SQUADRON to the list of units each OFFICER unit from your army can issue Orders to. Add the Order below to those listed in the Voice of Command ability.\n\n**Keywords**\n\nASTRA MILITARUM SQUADRON units from your army have the ARMOURED SKIRMISHER keyword (excluding ARTILLERY units and units containing one or more models with a Wounds characteristic of 13 or higher)."
+        "Text": "Add SQUADRON to the list of units each OFFICER unit from your army can issue Orders to. Add the Order below to those listed in the Voice of Command ability.\n\nOn My Signal\n\nThis Order can only be issued to ARMOURED SKIRMISHER units (see Keywords). Each time an enemy unit ends a Normal or Advance move within 8\" of this unit, this unit can make a Normal move of up to D6\". Each unit can only move in this way once per turn.\n\n**Keywords**\n\nASTRA MILITARUM SQUADRON units from your army have the ARMOURED SKIRMISHER keyword (excluding ARTILLERY units and units containing one or more models with a Wounds characteristic of 13 or higher)."
       },
       "ForceDispositions": [
         "Take and Hold"
