@@ -5008,7 +5008,7 @@
       "Cost": 3,
       "Rule": {
         "Title": "Legacy of the Angel",
-        "Text": "Friendly Blood Angels Character units:\n\n▪ Can re-roll hit rolls of 1.\n▪ Can re-roll wound rolls of 1.\n\nRestrictions: Your army can include Blood Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter."
+        "Text": "Friendly Adeptus Astartes Character units:\n\n▪ Can re-roll hit rolls of 1.\n▪ Can re-roll wound rolls of 1.\n\nRestrictions: Your army can include Blood Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter."
       },
       "Tags": [
         "GRACE"
