@@ -11715,7 +11715,7 @@
           "WeaponStatAdjustments": [
             {
               "Value": "1",
-              "Type": "Add",
+              "Type": "Subtract",
               "Scope": "Model",
               "TargetStatId": "WS",
               "WeaponSetId": "MELEE WEAPONS"
