@@ -7115,7 +7115,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "The Great Wolf Watches",
-        "Text": "Friendly Adeptus Astartes Character units have the following ability:\n\nCountercharge: (Once per battle round, per unit) When you target this unit with the Heroic Intervention stratagem, that use is -1CP."
+        "Text": "Friendly Adeptus Astartes Character units have the following ability:\n\nCountercharge: (Once per battle round, per unit) When you target this unit with the Heroic Intervention stratagem, that use is -1CP.\n\nRestrictions: Your army can include Space Wolves units, but it cannot include any Adeptus Astartes units drawn from any other Chapter."
       },
       "Tags": [
         "TERMINATOR DETACHMENT"
@@ -7204,7 +7204,7 @@
       "Cost": 1,
       "Rule": {
         "Title": "Legendary Slayers",
-        "Text": "Attacks made by friendly Blood Claws/Thunderwolf Cavalry/Wulfen units have [Lethal Hits: Character/Monster/Vehicle]."
+        "Text": "Attacks made by friendly Blood Claws/Thunderwolf Cavalry/Wulfen units have [Lethal Hits: Character/Monster/Vehicle].\n\nRestrictions: Your army can include Space Wolves units, but it cannot include any Adeptus Astartes units drawn from any other Chapter."
       },
       "ForceDispositions": [
         "Purge the Foe"
