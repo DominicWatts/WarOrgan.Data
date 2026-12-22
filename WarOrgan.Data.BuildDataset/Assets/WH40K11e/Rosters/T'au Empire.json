@@ -2269,6 +2269,29 @@
                     "Options": [
                       {
                         "Items": [
+                          "additional burst cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional burst cannon",
+                          "additional burst cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional burst cannon",
+                          "additional burst cannon",
+                          "additional burst cannon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
                           "twin pulse carbine"
                         ]
                       },
@@ -2326,30 +2349,6 @@
           }
         ],
         "WargearDefinitions": [
-          {
-            "Key": "additional burst cannon 1",
-            "DisplayName": "Burst Cannon",
-            "Cost": 0,
-            "GrantsWeapons": [
-              "burst cannon"
-            ]
-          },
-          {
-            "Key": "additional burst cannon 2",
-            "DisplayName": "Burst Cannon",
-            "Cost": 0,
-            "GrantsWeapons": [
-              "burst cannon"
-            ]
-          },
-          {
-            "Key": "additional burst cannon 3",
-            "DisplayName": "Burst Cannon",
-            "Cost": 0,
-            "GrantsWeapons": [
-              "burst cannon"
-            ]
-          },
           {
             "Key": "additional fusion blaster 1",
             "DisplayName": "Fusion Blaster",
@@ -2500,6 +2499,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Weapon Support System"
+            ]
+          },
+          {
+            "Key": "additional burst cannon",
+            "DisplayName": "Burst Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "burst cannon"
             ]
           }
         ]
@@ -3169,6 +3176,29 @@
                     "Options": [
                       {
                         "Items": [
+                          "additional burst cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional burst cannon",
+                          "additional burst cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional burst cannon",
+                          "additional burst cannon",
+                          "additional burst cannon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
                           "twin pulse carbine"
                         ]
                       },
@@ -3376,6 +3406,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Weapon Support System"
+            ]
+          },
+          {
+            "Key": "additional burst cannon",
+            "DisplayName": "Burst Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "burst cannon"
             ]
           }
         ]
