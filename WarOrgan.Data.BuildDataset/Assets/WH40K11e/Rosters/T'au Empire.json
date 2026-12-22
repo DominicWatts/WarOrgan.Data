@@ -2265,10 +2265,23 @@
                     ]
                   },
                   {
-                    "Max": 3,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
+                          "additional burst cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional burst cannon",
+                          "additional burst cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional burst cannon",
+                          "additional burst cannon",
                           "additional burst cannon"
                         ]
                       }
@@ -3159,10 +3172,23 @@
                     ]
                   },
                   {
-                    "Max": 3,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
+                          "additional burst cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional burst cannon",
+                          "additional burst cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "additional burst cannon",
+                          "additional burst cannon",
                           "additional burst cannon"
                         ]
                       }
