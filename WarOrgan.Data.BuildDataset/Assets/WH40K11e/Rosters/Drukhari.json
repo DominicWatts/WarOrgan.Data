@@ -2157,28 +2157,6 @@
                         ]
                       }
                     ]
-                  },
-                  {
-                    "Max": 1,
-                    "PerXModels": 5,
-                    "Options": [
-                      {
-                        "Items": [
-                          "incubi shrine token"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "PerXModels": 5,
-                    "Options": [
-                      {
-                        "Items": [
-                          "incubi shrine token"
-                        ]
-                      }
-                    ]
                   }
                 ]
               }
@@ -2197,7 +2175,19 @@
                 "InitialWargear": [
                   "klaive"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Options": [
+                      {
+                        "Items": [
+                          "incubi shrine token"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -2207,7 +2197,9 @@
             "Key": "incubi shrine token",
             "DisplayName": "Incubi Shrine Token",
             "Cost": 0,
-            "GrantsAbilities": []
+            "GrantsAbilities": [
+              "Incubi Shrine Token"
+            ]
           }
         ]
       },

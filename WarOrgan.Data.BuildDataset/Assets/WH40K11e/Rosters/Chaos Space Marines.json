@@ -785,6 +785,16 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos icon"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -937,6 +947,14 @@
                   "Slaanesh"
                 ]
               }
+            ]
+          },
+          {
+            "Key": "chaos icon",
+            "DisplayName": "Chaos icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Chaos icon"
             ]
           }
         ]
@@ -6616,6 +6634,16 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos icon"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -6773,6 +6801,14 @@
                   "Slaanesh"
                 ]
               }
+            ]
+          },
+          {
+            "Key": "chaos icon",
+            "DisplayName": "Chaos icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Chaos icon"
             ]
           }
         ]
@@ -9324,22 +9360,77 @@
                     "Max": 1,
                     "Replaces": [
                       "heavy missile launcher - frag",
-                      "heavy missile launcher - krak"
+                      "heavy missile launcher - krak",
+                      "heavy baleflamer"
                     ],
                     "Options": [
                       {
                         "Items": [
+                          "heavy missile launcher - frag",
+                          "heavy missile launcher - krak",
                           "electroscourge"
                         ]
                       },
                       {
                         "Items": [
+                          "heavy missile launcher - frag",
+                          "heavy missile launcher - krak",
                           "hades lascannon"
                         ]
                       },
                       {
                         "Items": [
+                          "heavy missile launcher - frag",
+                          "heavy missile launcher - krak",
                           "heavy reaper autocannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "electroscourge",
+                          "heavy baleflamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "electroscourge",
+                          "hades lascannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "electroscourge",
+                          "heavy reaper autocannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "hades lascannon",
+                          "heavy baleflamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "hades lascannon",
+                          "additional hades lascannon 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "hades lascannon",
+                          "heavy reaper autocannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "heavy reaper autocannon",
+                          "heavy baleflamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "heavy reaper autocannon",
+                          "additional heavy reaper autocannon 2"
                         ]
                       }
                     ]
@@ -9353,29 +9444,6 @@
                       {
                         "Items": [
                           "ectoplasma destructor"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Replaces": [
-                      "heavy baleflamer"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "electroscourge"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "additional hades lascannon 2"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "additional heavy reaper autocannon 2"
                         ]
                       }
                     ]
@@ -14524,6 +14592,16 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "icon of khorne"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -14535,6 +14613,14 @@
             "Key": "unholy patronage upgrade",
             "DisplayName": "Unholy Patronage upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "icon of khorne",
+            "DisplayName": "Icon of Khorne",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Icon of Khorne"
+            ]
           }
         ]
       },
@@ -15661,6 +15747,16 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos icon"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -15770,6 +15866,14 @@
             "Cost": 0,
             "GrantsWeapons": [
               "heavy melee weapon"
+            ]
+          },
+          {
+            "Key": "chaos icon",
+            "DisplayName": "Chaos icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Chaos icon"
             ]
           }
         ]
@@ -21838,6 +21942,16 @@
                       }
                     ],
                     "RequiredDetachment": "Pactbound Zealots"
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos icon"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -21923,6 +22037,14 @@
                   "Slaanesh"
                 ]
               }
+            ]
+          },
+          {
+            "Key": "chaos icon",
+            "DisplayName": "Chaos icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Chaos icon"
             ]
           }
         ]
@@ -23892,6 +24014,16 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "icon of flame"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -23903,6 +24035,14 @@
             "Key": "unholy patronage upgrade",
             "DisplayName": "Unholy Patronage upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "icon of flame",
+            "DisplayName": "Icon of Flame",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Icon of Flame"
+            ]
           }
         ]
       },

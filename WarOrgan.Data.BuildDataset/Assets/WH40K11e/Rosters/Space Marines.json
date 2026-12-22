@@ -13059,7 +13059,18 @@
                   "bolt pistol",
                   "ceramite fists"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "helix gauntlet"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           },
@@ -13099,6 +13110,14 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "helix gauntlet",
+            "DisplayName": "Helix Gauntlet",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Helix Gauntlet"
+            ]
           }
         ]
       },
@@ -13334,11 +13353,6 @@
                       {
                         "Items": [
                           "chainsword"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "thunder hammer"
                         ]
                       }
                     ]
@@ -19011,7 +19025,28 @@
                   "monomolecular combat knife",
                   "bolt carbine"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "grapnel launchers"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "grav-chutes"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -19021,6 +19056,22 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "grapnel launchers",
+            "DisplayName": "Grapnel Launchers",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Grapnel Launchers"
+            ]
+          },
+          {
+            "Key": "grav-chutes",
+            "DisplayName": "Grav-chutes",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Grav-chute"
+            ]
           }
         ]
       },

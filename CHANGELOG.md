@@ -1,5 +1,9 @@
 # Dataset changelog
 
+2026-12-22 : 1.7.5.0 - Incubi can take one Shrine token per five models (#547). The Intercessor Sergeant’s thunder hammer replaces only Knives and Fists (#548). Canoptek Wraiths now start with vicious claws and can add a ranged weapon independently (#549). The Knight Destrier (#550) and Defilers in Chaos Space Marines, Death Guard, Emperor’s Children and World Eaters (#551) now offer legal weapon pairs in a single choice.
+
+2026-12-22 : 1.7.4.0 - Added free wargear options for 33 units. Aeldari can take Aspect Shrine tokens and Drakolithe (#538), Custodes can take Vexilla (#539), and Imperial Agents can take Tome-skulls or a Simulacrum Imperialis on the appropriate squad (#540). Added Daemon icons and instruments (#541), Chaos Space Marine and World Eater icons (#542, #543), the Thousand Sons Chaos Familiar (#544), the Infiltrator Helix Gauntlet and Reiver Grapnel Launchers and Grav-chutes (#545), and the Legends Wolf Scouts Haywire Mine with a plasma pistol (#546).
+
 2026-12-21 : 1.7.3.0 - Faction weapon keywords Linked Fire, Psychic Assassin, Overcharge, Harpooned, Reverberating Summons and Conversion now explain their rule (#533). Necrons: Skorpekh and Ophydian Destroyers can take 1 Plasmacyte per 3 models (#537). Orks Legends: Grot Mega-tank Dual Big Shoota has Lethal Hits: non-Monster/Vehicle and Rapid Fire 4 (#534). Black Templars: Twin Heavy Onslaught Gatling Cannon shows Twin-linked as its own keyword (#535). Agents of the Imperium: Animus speculum shows Psychic Assassin (#536).
 
 2026-12-21 : 1.7.2.0 - Conditional weapon keywords such as Lethal Hits: non-Monster/Vehicle, Devastating Wounds: Infantry and Sustained Hits 1: non-Monster/Vehicle now explain the full rule and that it only applies against the keywords shown, instead of a one-line placeholder (#532).
