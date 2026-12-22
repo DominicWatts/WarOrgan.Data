@@ -35,13 +35,32 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "vexilla"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "vexilla",
+            "DisplayName": "Vexilla",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Vexilla"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -2553,12 +2572,32 @@
                 "InitialWargear": [
                   "guardian spear"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "vexilla"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "vexilla",
+            "DisplayName": "Vexilla",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Vexilla"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -2764,13 +2803,32 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "vexilla"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "vexilla",
+            "DisplayName": "Vexilla",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Vexilla"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -3824,7 +3882,18 @@
                   "sentinel blade",
                   "praesidium shield"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "vexilla"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -3836,6 +3905,14 @@
             "Cost": 0,
             "GrantsAbilities": [
               "Praesidium Shield"
+            ]
+          },
+          {
+            "Key": "vexilla",
+            "DisplayName": "Vexilla",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Vexilla"
             ]
           }
         ]
