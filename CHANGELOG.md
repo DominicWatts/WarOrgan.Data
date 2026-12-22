@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-22 : 1.7.7.0 - Coldstar and Enforcer Commanders choose one, two or three additional burst cannons from a single list, as the app allowed only one before (#554).
+
 2026-12-22 : 1.7.6.0 - The Hive Tyrant can take only one cannon, keeping all six legal loadouts (#552). Coldstar and Enforcer Commanders can take up to three additional burst cannons (#554).
 
 2026-12-22 : 1.7.5.0 - Incubi can take one Shrine token per five models (#547). The Intercessor Sergeant’s thunder hammer replaces only Knives and Fists (#548). Canoptek Wraiths now start with vicious claws and can add a ranged weapon independently (#549). The Knight Destrier (#550) and Defilers in Chaos Space Marines, Death Guard, Emperor’s Children and World Eaters (#551) now offer legal weapon pairs in a single choice.
