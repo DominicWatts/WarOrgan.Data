@@ -4386,31 +4386,34 @@
                   {
                     "Max": 1,
                     "Replaces": [
-                      "chastiser gatling cannon"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "bellatus reaper chainsword - strike",
-                          "bellatus reaper chainsword - sweep"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "thundershock spear - strike",
-                          "thundershock spear - sweep"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Replaces": [
+                      "chastiser gatling cannon",
                       "frag bombard"
                     ],
                     "Options": [
                       {
                         "Items": [
+                          "chastiser gatling cannon",
+                          "bellatus reaper chainsword - strike",
+                          "bellatus reaper chainsword - sweep"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "chastiser gatling cannon",
+                          "thundershock spear - strike",
+                          "thundershock spear - sweep"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "frag bombard",
+                          "bellatus reaper chainsword - strike",
+                          "bellatus reaper chainsword - sweep"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "frag bombard",
                           "thundershock spear - strike",
                           "thundershock spear - sweep"
                         ]
@@ -4418,7 +4421,9 @@
                       {
                         "Items": [
                           "bellatus reaper chainsword - strike",
-                          "bellatus reaper chainsword - sweep"
+                          "bellatus reaper chainsword - sweep",
+                          "thundershock spear - strike",
+                          "thundershock spear - sweep"
                         ]
                       }
                     ]
