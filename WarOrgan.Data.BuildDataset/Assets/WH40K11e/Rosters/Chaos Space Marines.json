@@ -785,6 +785,16 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos icon"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -937,6 +947,14 @@
                   "Slaanesh"
                 ]
               }
+            ]
+          },
+          {
+            "Key": "chaos icon",
+            "DisplayName": "Chaos icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Chaos icon"
             ]
           }
         ]
@@ -6616,6 +6634,16 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos icon"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -6773,6 +6801,14 @@
                   "Slaanesh"
                 ]
               }
+            ]
+          },
+          {
+            "Key": "chaos icon",
+            "DisplayName": "Chaos icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Chaos icon"
             ]
           }
         ]
@@ -14524,6 +14560,16 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "icon of khorne"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -14535,6 +14581,14 @@
             "Key": "unholy patronage upgrade",
             "DisplayName": "Unholy Patronage upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "icon of khorne",
+            "DisplayName": "Icon of Khorne",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Icon of Khorne"
+            ]
           }
         ]
       },
@@ -15661,6 +15715,16 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos icon"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -15770,6 +15834,14 @@
             "Cost": 0,
             "GrantsWeapons": [
               "heavy melee weapon"
+            ]
+          },
+          {
+            "Key": "chaos icon",
+            "DisplayName": "Chaos icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Chaos icon"
             ]
           }
         ]
@@ -21838,6 +21910,16 @@
                       }
                     ],
                     "RequiredDetachment": "Pactbound Zealots"
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "chaos icon"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -21923,6 +22005,14 @@
                   "Slaanesh"
                 ]
               }
+            ]
+          },
+          {
+            "Key": "chaos icon",
+            "DisplayName": "Chaos icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Chaos icon"
             ]
           }
         ]
@@ -23892,6 +23982,16 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "icon of flame"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
@@ -23903,6 +24003,14 @@
             "Key": "unholy patronage upgrade",
             "DisplayName": "Unholy Patronage upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "icon of flame",
+            "DisplayName": "Icon of Flame",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Icon of Flame"
+            ]
           }
         ]
       },
