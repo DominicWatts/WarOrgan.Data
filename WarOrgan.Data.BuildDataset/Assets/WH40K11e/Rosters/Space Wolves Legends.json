@@ -4804,6 +4804,13 @@
                           "plasma pistol - supercharge",
                           "plasma pistol - standard"
                         ]
+                      },
+                      {
+                        "Items": [
+                          "plasma pistol - supercharge",
+                          "plasma pistol - standard",
+                          "haywire mine"
+                        ]
                       }
                     ]
                   },
@@ -4883,6 +4890,14 @@
             "Key": "terminator honours upgrade",
             "DisplayName": "Terminator Honours upgrade",
             "Cost": 0
+          },
+          {
+            "Key": "haywire mine",
+            "DisplayName": "Haywire Mine",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Haywire Mine (Once per battle, per unit)"
+            ]
           }
         ]
       },
@@ -4890,6 +4905,10 @@
         {
           "Title": "Guerrilla Tactics",
           "Text": "At the end of your opponent’s turn, if this unit is more than 6\" away from all enemy models, you can remove this unit from the battlefield and place it into\nStrategic Reserves."
+        },
+        {
+          "Title": "Haywire Mine (Once per battle, per unit)",
+          "Text": "In your Shooting phase, select up to one visible enemy unit within 6\" of this unit and roll one D6. On a 2+:\n▪ That enemy unit suffers D3 mortal wounds.\n▪ Or: If that enemy unit is a Vehicle unit, that enemy unit suffers 2D3 mortal wounds."
         }
       ],
       "Infos": [],
