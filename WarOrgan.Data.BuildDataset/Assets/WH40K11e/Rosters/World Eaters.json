@@ -5169,13 +5169,33 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "PerXModels": 10,
+                    "Options": [
+                      {
+                        "Items": [
+                          "icon of khorne"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "icon of khorne",
+            "DisplayName": "Icon of Khorne",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Icon of Khorne"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -5514,13 +5534,32 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "icon of khorne"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "icon of khorne",
+            "DisplayName": "Icon of Khorne",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Icon of Khorne"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
