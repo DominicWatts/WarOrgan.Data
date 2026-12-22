@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-22 : 1.7.6.0 - The Hive Tyrant can take only one cannon, keeping all six legal loadouts (#552). Coldstar and Enforcer Commanders can take up to three additional burst cannons (#554).
+
 2026-12-22 : 1.7.5.0 - Incubi can take one Shrine token per five models (#547). The Intercessor Sergeant’s thunder hammer replaces only Knives and Fists (#548). Canoptek Wraiths now start with vicious claws and can add a ranged weapon independently (#549). The Knight Destrier (#550) and Defilers in Chaos Space Marines, Death Guard, Emperor’s Children and World Eaters (#551) now offer legal weapon pairs in a single choice.
 
 2026-12-22 : 1.7.4.0 - Added free wargear options for 33 units. Aeldari can take Aspect Shrine tokens and Drakolithe (#538), Custodes can take Vexilla (#539), and Imperial Agents can take Tome-skulls or a Simulacrum Imperialis on the appropriate squad (#540). Added Daemon icons and instruments (#541), Chaos Space Marine and World Eater icons (#542, #543), the Thousand Sons Chaos Familiar (#544), the Infiltrator Helix Gauntlet and Reiver Grapnel Launchers and Grav-chutes (#545), and the Legends Wolf Scouts Haywire Mine with a plasma pistol (#546).
