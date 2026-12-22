@@ -4108,12 +4108,33 @@
                   "reaper launcher - starswarm",
                   "close combat weapon"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Options": [
+                      {
+                        "Items": [
+                          "aspect shrine token"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "aspect shrine token",
+            "DisplayName": "Aspect Shrine Token",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Aspect Shrine Token"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -4734,7 +4755,19 @@
                   "close combat weapon",
                   "avenger shuriken catapult"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Options": [
+                      {
+                        "Items": [
+                          "aspect shrine token"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -4754,6 +4787,14 @@
                 "Scope": "Model",
                 "Value": "4+"
               }
+            ]
+          },
+          {
+            "Key": "aspect shrine token",
+            "DisplayName": "Aspect Shrine Token",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Aspect Shrine Token"
             ]
           }
         ]
@@ -5093,12 +5134,33 @@
                   "laser lance",
                   "solar carbine"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 2,
+                    "PerXModels": 3,
+                    "Options": [
+                      {
+                        "Items": [
+                          "drakolithe"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "drakolithe",
+            "DisplayName": "Drakolithe",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Drakolithe (Once per battle, per token)"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -6724,12 +6786,33 @@
                   "dragon fusion gun",
                   "close combat weapon"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Options": [
+                      {
+                        "Items": [
+                          "aspect shrine token"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "aspect shrine token",
+            "DisplayName": "Aspect Shrine Token",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Aspect Shrine Token"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -8301,12 +8384,33 @@
                   "banshee blade",
                   "shuriken pistol"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Options": [
+                      {
+                        "Items": [
+                          "aspect shrine token"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "aspect shrine token",
+            "DisplayName": "Aspect Shrine Token",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Aspect Shrine Token"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -14099,12 +14203,33 @@
                   "scorpion chainsword",
                   "shuriken pistol"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Options": [
+                      {
+                        "Items": [
+                          "aspect shrine token"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "aspect shrine token",
+            "DisplayName": "Aspect Shrine Token",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Aspect Shrine Token"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -14496,12 +14621,33 @@
                   "lasblaster",
                   "close combat weapon"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Options": [
+                      {
+                        "Items": [
+                          "aspect shrine token"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "aspect shrine token",
+            "DisplayName": "Aspect Shrine Token",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Aspect Shrine Token"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -17911,12 +18057,33 @@
                   "death spinner",
                   "close combat weapon"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Options": [
+                      {
+                        "Items": [
+                          "aspect shrine token"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "aspect shrine token",
+            "DisplayName": "Aspect Shrine Token",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Aspect Shrine Token"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
