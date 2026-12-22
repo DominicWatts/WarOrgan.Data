@@ -2291,43 +2291,9 @@
             "Wargear": [
               {
                 "InitialWargear": [
-                  "vicious claws",
-                  "transdimensional beamer"
+                  "vicious claws"
                 ],
                 "Options": [
-                  {
-                    "Max": 6,
-                    "Replaces": [
-                      "transdimensional beamer"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "particle caster"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 6,
-                    "Replaces": [
-                      "vicious claws",
-                      "transdimensional beamer"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "whip coils"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "particle caster",
-                          "whip coils"
-                        ]
-                      }
-                    ]
-                  },
                   {
                     "Max": 6,
                     "Replaces": [
@@ -2337,6 +2303,21 @@
                       {
                         "Items": [
                           "whip coils"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 6,
+                    "Options": [
+                      {
+                        "Items": [
+                          "particle caster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "transdimensional beamer"
                         ]
                       }
                     ]
