@@ -5918,13 +5918,33 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "PerXModels": 5,
+                    "Options": [
+                      {
+                        "Items": [
+                          "tome-skull"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "tome-skull",
+            "DisplayName": "Tome-skull",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Tome-skull"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -8914,13 +8934,32 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "simulacrum imperialis"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "simulacrum imperialis",
+            "DisplayName": "Simulacrum Imperialis",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Simulacrum Imperialis"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
