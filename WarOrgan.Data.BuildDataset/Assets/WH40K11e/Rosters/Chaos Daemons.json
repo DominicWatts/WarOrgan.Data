@@ -462,12 +462,50 @@
                   "hellblade",
                   "juggernaut's bladed horn"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "daemonic icon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "instrument of chaos"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "daemonic icon",
+            "DisplayName": "Daemonic Icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Daemonic Icon"
+            ]
+          },
+          {
+            "Key": "instrument of chaos",
+            "DisplayName": "Instrument of Chaos",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Instrument of Chaos"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -690,12 +728,50 @@
                 "InitialWargear": [
                   "hellblade"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "daemonic icon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "instrument of chaos"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "daemonic icon",
+            "DisplayName": "Daemonic Icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Daemonic Icon"
+            ]
+          },
+          {
+            "Key": "instrument of chaos",
+            "DisplayName": "Instrument of Chaos",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Instrument of Chaos"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -2835,12 +2911,50 @@
                 "InitialWargear": [
                   "slashing claws"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "daemonic icon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "instrument of chaos"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "daemonic icon",
+            "DisplayName": "Daemonic Icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Daemonic Icon"
+            ]
+          },
+          {
+            "Key": "instrument of chaos",
+            "DisplayName": "Instrument of Chaos",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Instrument of Chaos"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -7570,12 +7684,50 @@
                   "coruscating pink flames",
                   "pink claws"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "daemonic icon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "instrument of chaos"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "daemonic icon",
+            "DisplayName": "Daemonic Icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Daemonic Icon"
+            ]
+          },
+          {
+            "Key": "instrument of chaos",
+            "DisplayName": "Instrument of Chaos",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Instrument of Chaos"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -7786,12 +7938,50 @@
                   "foul mouthparts",
                   "plaguesword"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "daemonic icon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "instrument of chaos"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "daemonic icon",
+            "DisplayName": "Daemonic Icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Daemonic Icon"
+            ]
+          },
+          {
+            "Key": "instrument of chaos",
+            "DisplayName": "Instrument of Chaos",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Instrument of Chaos"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -8032,12 +8222,50 @@
                 "InitialWargear": [
                   "plaguesword"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "daemonic icon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "instrument of chaos"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "daemonic icon",
+            "DisplayName": "Daemonic Icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Daemonic Icon"
+            ]
+          },
+          {
+            "Key": "instrument of chaos",
+            "DisplayName": "Instrument of Chaos",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Instrument of Chaos"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -8955,12 +9183,50 @@
                   "lashing tongues",
                   "slashing claws"
                 ],
-                "Options": []
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "daemonic icon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "instrument of chaos"
+                        ]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "daemonic icon",
+            "DisplayName": "Daemonic Icon",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Daemonic Icon"
+            ]
+          },
+          {
+            "Key": "instrument of chaos",
+            "DisplayName": "Instrument of Chaos",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Instrument of Chaos"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
