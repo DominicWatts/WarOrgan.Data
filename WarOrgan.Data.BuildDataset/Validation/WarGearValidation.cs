@@ -214,7 +214,8 @@ public static class WarGearValidation
             if (weapon.Id == null || !selectable.Contains(weapon.Id))
                 LoggingBuffer.Error($"{context}: unselectable weapon '{weapon.Id}'");
 
-        if (!unit.Weapons.Any())
+        // Fortifications such as the Aegis Defence Line or Webway Gate have no weapons by design.
+        if (!unit.Weapons.Any() && !unit.Keywords.Contains("Fortification", StringComparer.OrdinalIgnoreCase))
             LoggingBuffer.Warn($"No weapons found for '{context}'");
     }
 
