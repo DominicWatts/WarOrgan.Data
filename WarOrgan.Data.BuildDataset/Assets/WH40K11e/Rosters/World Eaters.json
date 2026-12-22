@@ -2755,22 +2755,77 @@
                     "Max": 1,
                     "Replaces": [
                       "heavy missile launcher - frag",
-                      "heavy missile launcher - krak"
+                      "heavy missile launcher - krak",
+                      "heavy baleflamer"
                     ],
                     "Options": [
                       {
                         "Items": [
+                          "heavy missile launcher - frag",
+                          "heavy missile launcher - krak",
                           "electroscourge"
                         ]
                       },
                       {
                         "Items": [
+                          "heavy missile launcher - frag",
+                          "heavy missile launcher - krak",
                           "hades lascannon"
                         ]
                       },
                       {
                         "Items": [
+                          "heavy missile launcher - frag",
+                          "heavy missile launcher - krak",
                           "heavy reaper autocannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "electroscourge",
+                          "heavy baleflamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "electroscourge",
+                          "hades lascannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "electroscourge",
+                          "heavy reaper autocannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "hades lascannon",
+                          "heavy baleflamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "hades lascannon",
+                          "additional hades lascannon 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "hades lascannon",
+                          "heavy reaper autocannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "heavy reaper autocannon",
+                          "heavy baleflamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "heavy reaper autocannon",
+                          "additional heavy reaper autocannon 2"
                         ]
                       }
                     ]
@@ -2784,29 +2839,6 @@
                       {
                         "Items": [
                           "ectoplasma destructor"
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "Max": 1,
-                    "Replaces": [
-                      "heavy baleflamer"
-                    ],
-                    "Options": [
-                      {
-                        "Items": [
-                          "additional heavy reaper autocannon 2"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "electroscourge"
-                        ]
-                      },
-                      {
-                        "Items": [
-                          "additional hades lascannon 2"
                         ]
                       }
                     ]
