@@ -2,7 +2,7 @@
 
 Unofficial, fan-maintained data for personal and community use. Warhammer 40,000 and all associated names, rules and points values are the intellectual property of Games Workshop. This dataset is not affiliated with, licensed by or endorsed by Games Workshop.
 
-## Coverage in 1.7.7.0
+## Coverage in 1.7.8.0
 - 1.7.5 Incubi can take one Shrine token per five models (#547). The Intercessor Sergeant’s thunder hammer replaces only Knives and Fists (#548). Canoptek Wraiths now start with vicious claws and can add a ranged weapon independently (#549). The Knight Destrier (#550) and Defilers in Chaos Space Marines, Death Guard, Emperor’s Children and World Eaters (#551) now offer legal weapon pairs in a single choice.
 - 1.7.4 Added free wargear options for 33 units. Aeldari can take Aspect Shrine tokens and Drakolithe (#538), Custodes can take Vexilla (#539), and Imperial Agents can take Tome-skulls or a Simulacrum Imperialis on the appropriate squad (#540). Added Daemon icons and instruments (#541), Chaos Space Marine and World Eater icons (#542, #543), the Thousand Sons Chaos Familiar (#544), the Infiltrator Helix Gauntlet and Reiver Grapnel Launchers and Grav-chutes (#545), and the Legends Wolf Scouts Haywire Mine with a plasma pistol (#546).
 - 1.7.3 Faction weapon keywords Linked Fire, Psychic Assassin, Overcharge, Harpooned, Reverberating Summons and Conversion now explain their rule (#533). Necrons: Skorpekh and Ophydian Destroyers can take 1 Plasmacyte per 3 models (#537). Orks Legends: Grot Mega-tank Dual Big Shoota has Lethal Hits: non-Monster/Vehicle and Rapid Fire 4 (#534). Black Templars: Twin Heavy Onslaught Gatling Cannon shows Twin-linked as its own keyword (#535). Agents of the Imperium: Animus speculum shows Psychic Assassin (#536).

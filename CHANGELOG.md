@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2026-12-23 : 1.7.8.0 - Imperial Knights now show their Bondsman abilities on the 13 Knights that have one, such as Paladin’s Duty and the Knight Preceptor’s Mentor (#555).
+
 2026-12-22 : 1.7.7.0 - Coldstar and Enforcer Commanders choose one, two or three additional burst cannons from a single list, as the app allowed only one before (#554).
 
 2026-12-22 : 1.7.6.0 - The Hive Tyrant can take only one cannon, keeping all six legal loadouts (#552). Coldstar and Enforcer Commanders can take up to three additional burst cannons (#554).
