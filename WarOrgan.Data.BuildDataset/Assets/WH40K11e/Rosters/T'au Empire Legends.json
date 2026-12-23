@@ -2973,6 +2973,10 @@
         {
           "Title": "Harnessed Alien Instincts",
           "Text": "In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
+        },
+        {
+          "Title": "Thunderous Pounce",
+          "Text": "Each time this unit ends a Charge move, until the end of the turn, Knarloc beak and talons equipped by models in this unit have the [LANCE] ability."
         }
       ],
       "Infos": [],
@@ -3229,6 +3233,10 @@
         {
           "Title": "Targeting Array",
           "Text": "Each time this model is selected to shoot, you can re-roll one Hit roll or you can re-roll one Wound roll when resolving those attacks."
+        },
+        {
+          "Title": "XV02 Pilot Battlesuit",
+          "Text": "In your Command phase, you can select one friendly HAMMERHEAD GUNSHIP unit within 12\". Until the start of your next Command phase, ranged weapons equipped by models in that unit have the [LETHAL HITS] ability."
         }
       ],
       "Infos": [],

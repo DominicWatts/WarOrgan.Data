@@ -79,6 +79,51 @@ public static class WarGearValidation
     }
 
     /// <summary>
+    /// Shared choices that GW intends to be single-use: the Coldstar and Enforcer Commanders can swap
+    /// their starting weapon for one of these or take it as an additional item, but each only once,
+    /// so the app blocking it in the other group is correct (#370, #553). Keyed by faction, unit id,
+    /// the wargear the swap group replaces, and the choice's items; the other group must have no
+    /// Replaces (the standalone option).
+    /// </summary>
+    private static readonly HashSet<string> _intendedSharedChoices = BuildIntendedSharedChoices();
+
+    private static HashSet<string> BuildIntendedSharedChoices()
+    {
+        string[][] singleUse =
+        [
+            ["battlesuit support system"],
+            ["shield generator"],
+            ["weapon support system"],
+            ["airbursting fragmentation projector"],
+            ["cyclic ion blaster - standard", "cyclic ion blaster - overcharge"],
+        ];
+        (string Unit, string Replaces)[] swaps =
+        [
+            ("COMMANDER IN COLDSTAR BATTLESUIT", "high-output burst cannon"),
+            ("COMMANDER IN ENFORCER BATTLESUIT", "burst cannon"),
+        ];
+
+        return swaps
+            .SelectMany(s => singleUse.Select(items => SharedChoiceKey("T'au Empire", s.Unit, [s.Replaces], items)))
+            .ToHashSet(StringComparer.Ordinal);
+    }
+
+    private static string SharedChoiceKey(string factionName, string unitId, IEnumerable<string> replaces, IEnumerable<string> items) =>
+        string.Join("\u001e",
+            factionName,
+            unitId,
+            string.Join("\u001f", replaces.OrderBy(i => i, StringComparer.Ordinal)),
+            string.Join("\u001f", items.OrderBy(i => i, StringComparer.Ordinal)));
+
+    private static bool IsIntendedSharedChoice(string factionName, Unit unit, WargearOption swap, WargearOption standalone, WargearChoice choice)
+    {
+        if (swap.Replaces is not { Count: > 0 } || standalone.Replaces is { Count: > 0 })
+            return false;
+
+        return _intendedSharedChoices.Contains(SharedChoiceKey(factionName, unit.Id, swap.Replaces, choice.Items));
+    }
+
+    /// <summary>
     /// The app blocks a choice in one option group once the identical choice is picked in another
     /// group on the same model, even when the groups replace different wargear. Sometimes that is
     /// intended (GW allows only one of the item), so warn rather than error; per-slot alias keys fix
@@ -102,6 +147,13 @@ public static class WarGearValidation
                     if (option.Replaces != null
                         && option.Replaces.SequenceEqualUnordered(otherOption.Replaces)
                         && !option.AreEqual(otherOption))
+                        continue;
+
+                    matches = matches
+                        .Where(c => !IsIntendedSharedChoice(factionName, unit, option, otherOption, c)
+                                    && !IsIntendedSharedChoice(factionName, unit, otherOption, option, c))
+                        .ToList();
+                    if (!matches.Any())
                         continue;
 
                     LoggingBuffer.Warn($"{factionName}.{unit.Id}.{modelComp.ModelName}: identical wargear choices in more than one option group [{string.Join(", ", option.Replaces ?? [])}] and [{string.Join(", ", otherOption.Replaces ?? [])}] => [{string.Join("; ", matches)}]");
@@ -162,7 +214,8 @@ public static class WarGearValidation
             if (weapon.Id == null || !selectable.Contains(weapon.Id))
                 LoggingBuffer.Error($"{context}: unselectable weapon '{weapon.Id}'");
 
-        if (!unit.Weapons.Any())
+        // Fortifications such as the Aegis Defence Line or Webway Gate have no weapons by design.
+        if (!unit.Weapons.Any() && !unit.Keywords.Contains("Fortification", StringComparer.OrdinalIgnoreCase))
             LoggingBuffer.Warn($"No weapons found for '{context}'");
     }
 

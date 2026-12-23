@@ -7650,6 +7650,10 @@
         {
           "Title": "Pech'ra",
           "Text": "Ranged weapons equipped by the bearer’s unit have the [IGNORES COVER] ability."
+        },
+        {
+          "Title": "Bounty Hunters",
+          "Text": "At the start of the battle, select one unit from your opponent’s army. Each time a model in this unit makes an attack that targets that unit, that attack has the [LETHAL HITS] and [PRECISION] abilities."
         }
       ],
       "Infos": [],
