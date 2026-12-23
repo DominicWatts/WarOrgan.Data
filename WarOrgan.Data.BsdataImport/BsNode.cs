@@ -65,12 +65,19 @@ public record BsNode(JsonObject Link, JsonObject Target)
         }
     }
 
-    public IEnumerable<JsonObject> Profiles(BsData data)
+    public IEnumerable<JsonObject> Profiles(BsData data) => ProfilesOf(Target, data);
+
+    // Profiles sit directly on an entry, behind profile links, or inside (possibly nested) infoGroups,
+    // which BSData uses for tagged abilities such as Imperial Knights' "(Bondsman)" duties
+    private static IEnumerable<JsonObject> ProfilesOf(JsonObject node, BsData data)
     {
-        foreach (var profile in Target.Arr("profiles"))
+        foreach (var profile in node.Arr("profiles"))
             yield return profile;
-        foreach (var info in Target.Arr("infoLinks").Where(i => i.Str("type") == "profile"))
+        foreach (var info in node.Arr("infoLinks").Where(i => i.Str("type") == "profile"))
             if (data.Resolve(info) is { } profile)
+                yield return profile;
+        foreach (var group in node.Arr("infoGroups"))
+            foreach (var profile in ProfilesOf(group, data))
                 yield return profile;
     }
 

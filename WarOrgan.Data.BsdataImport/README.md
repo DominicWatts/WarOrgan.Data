@@ -30,7 +30,7 @@ Run it from the repository root so it finds `DataSetDefinition.json`, or pass `-
 
 - Statlines (identical ones merged), compact base sizes, and an `Inv` characteristic plus ability text for invulnerable saves.
 - Weapons, with keywords sorted and checked against the registry.
-- Abilities, Transport capacity and the Unit Composition note.
+- Abilities, Transport capacity and the Unit Composition note, including abilities BSData keeps in `infoGroups` (for example the Imperial Knights "(Bondsman)" duties).
 - Core abilities, checked against the registry. Rules that only apply under a unit condition are reported, not added.
 - Leader and Support attachments, matched to unit IDs in the same roster.
 - Points by unit size, and the extra cost for later copies of a unit.
