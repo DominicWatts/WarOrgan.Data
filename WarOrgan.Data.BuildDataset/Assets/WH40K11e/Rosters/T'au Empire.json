@@ -4183,7 +4183,7 @@
                       {
                         "Items": [
                           "missile pod",
-                          "missile pod"
+                          "additional missile pod 2"
                         ]
                       }
                     ]
@@ -4272,7 +4272,7 @@
                       {
                         "Items": [
                           "missile pod",
-                          "missile pod"
+                          "additional missile pod 2"
                         ]
                       }
                     ]
@@ -4321,6 +4321,19 @@
           }
         ],
         "WargearDefinitions": [
+          {
+            "Key": "missile pod",
+            "DisplayName": "Missile Pod",
+            "Cost": 5
+          },
+          {
+            "Key": "additional missile pod 2",
+            "DisplayName": "Missile Pod",
+            "Cost": 5,
+            "GrantsWeapons": [
+              "missile pod"
+            ]
+          },
           {
             "Key": "marker drone",
             "DisplayName": "Marker Drone",
@@ -4611,7 +4624,7 @@
                       {
                         "Items": [
                           "t'au flamer",
-                          "t'au flamer"
+                          "additional t'au flamer 2"
                         ]
                       }
                     ]
@@ -4700,7 +4713,7 @@
                       {
                         "Items": [
                           "t'au flamer",
-                          "t'au flamer"
+                          "additional t'au flamer 2"
                         ]
                       }
                     ]
@@ -4749,6 +4762,19 @@
           }
         ],
         "WargearDefinitions": [
+          {
+            "Key": "t'au flamer",
+            "DisplayName": "T'au Flamer",
+            "Cost": 5
+          },
+          {
+            "Key": "additional t'au flamer 2",
+            "DisplayName": "T'au Flamer",
+            "Cost": 5,
+            "GrantsWeapons": [
+              "t'au flamer"
+            ]
+          },
           {
             "Key": "marker drone",
             "DisplayName": "Marker Drone",
