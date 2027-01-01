@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2027-01-01 : 1.7.10.0 - Tyrannofex weapon swaps now cost points: rupture cannon 20 and acid spray 10 (#557).
+
 2026-12-23 : 1.7.9.0 - Kroot Farstalkers have Bounty Hunters, and in T’au Legends Longstrike has XV02 Pilot Battlesuit and Knarloc Riders have Thunderous Pounce (#556).
 
 2026-12-23 : 1.7.8.0 - Imperial Knights now show their Bondsman abilities on the 13 Knights that have one, such as Paladin’s Duty and the Knight Preceptor’s Mentor (#555).
