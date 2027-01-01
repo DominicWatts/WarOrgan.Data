@@ -9997,7 +9997,18 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "rupture cannon",
+            "DisplayName": "Rupture cannon",
+            "Cost": 20
+          },
+          {
+            "Key": "acid spray",
+            "DisplayName": "Acid spray",
+            "Cost": 10
+          }
+        ]
       },
       "UnitAbilities": [
         {
