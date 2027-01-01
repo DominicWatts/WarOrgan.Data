@@ -1,5 +1,7 @@
 # Dataset changelog
 
+2027-01-01 : 1.7.11.0 - T’au Crisis Fireknife missile pods and Crisis Starscythe T’au flamers now cost 5 points each, including the default ones, so both units start at 115 points and existing lists will go up (#558). Astra Militarum bombast field guns cost 10 points and Krieg heavy flamers 5 (#559).
+
 2027-01-01 : 1.7.10.0 - Tyrannofex weapon swaps now cost points: rupture cannon 20 and acid spray 10 (#557).
 
 2026-12-23 : 1.7.9.0 - Kroot Farstalkers have Bounty Hunters, and in T’au Legends Longstrike has XV02 Pilot Battlesuit and Knarloc Riders have Thunderous Pounce (#556).
