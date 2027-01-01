@@ -9674,7 +9674,13 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "bombast field gun",
+            "DisplayName": "Bombast field gun",
+            "Cost": 10
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -13832,7 +13838,13 @@
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "krieg heavy flamer",
+            "DisplayName": "Krieg heavy flamer",
+            "Cost": 5
+          }
+        ]
       },
       "UnitAbilities": [
         {
